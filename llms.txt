@@ -6,6 +6,7 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 
 ## Services
 
+- [AI Readiness Assessment](https://www.americanglobalit.com/ai-readiness): ten-question self-assessment with an instant score out of 20 across approved tools, access, data protection, governance and use cases; full report by email.
 - [Get a Quote](https://www.americanglobalit.com/quote): the request form (competing quotes, bill review, renewal benchmarking, AI readiness review, managed LEO, new location).
 - [Business Internet Quotes](https://www.americanglobalit.com/business-internet-quotes): free competing quotes for fiber, cable, fixed wireless, dedicated internet and managed LEO, compared on price, term, service level and backup; the chosen provider pays the advisor.
 - [Free Bill Review](https://www.americanglobalit.com/bill-review): one-page findings on expired promotions, ghost lines, equipment fees and auto-renewals in business internet, phone and mobile bills, with disputes and rebids handled at no cost.
