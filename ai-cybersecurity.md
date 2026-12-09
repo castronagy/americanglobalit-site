@@ -1,13 +1,14 @@
 # AI Cybersecurity for South Florida Businesses
 
-[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 9, 2026
+[Home](https://www.americanglobalit.com/index.html) · AI Cybersecurity · Updated December 9, 2026
 
+## AI cybersecurity for your business: AI that defends you, and security for the AI you use
 
 AI cybersecurity has two sides. One is using AI to catch attacks faster than people can: behavioral endpoint detection, AI email security and a 24/7 SOC. The other is securing the AI your team already uses: finding shadow AI, stopping company data from leaving in a prompt, and setting access rules. We are independent advisors who source and manage both from 500+ providers, and the provider you choose pays us.
 
 ## Why this moved to the top of the list
 
-Attackers adopted AI first. The FBI's 2025 Internet Crime Report added a section on AI for the first time: more than 22,000 complaints referenced AI, with adjusted losses above $893 million, and business email compromise alone cost over $3 billion [(SecurityWeek on the FBI IC3 2025 report)](https://www.securityweek.com/fbi-cybercrime-losses-neared-21-billion-in-2025). On the defense side, IBM's 2026 Cost of a Data Breach study found AI-driven attacks up 56% year over year, security incidents involving unapproved "shadow AI" at 43% of breached organizations, and 92% of AI-related breaches at organizations with no proper AI access controls [(IBM, Cost of a Data Breach 2026)](https://www.ibm.com/reports/data-breach). The same study puts the average breach at a record $4.99 million, with US breaches running far higher [(Help Net Security)](https://www.helpnetsecurity.com/2026/07/30/ibm-cost-of-a-data-breach-2026/).
+Attackers adopted AI first. The FBI's 2025 Internet Crime Report added a section on AI for the first time: more than 22,000 complaints referenced AI, with adjusted losses above $893 million, and business email compromise alone cost over $3 billion [(FBI IC3, 2025 Internet Crime Report, April 2026)](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf). On the defense side, IBM's 2026 Cost of a Data Breach study found AI-driven attacks up 56% year over year, security incidents involving unapproved "shadow AI" at 43% of breached organizations, and 92% of AI-related breaches at organizations with no proper AI access controls [(IBM, Cost of a Data Breach 2026, July 2026)](https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average). The same study puts the average breach at a record $4.99 million, with US breaches running far higher [(Help Net Security)](https://www.helpnetsecurity.com/2026/07/30/ibm-cost-of-a-data-breach-2026/).
 
 The pattern in both reports is the same: the losses trace back to people and process gaps, and those have known fixes. That is good news for a 20 to 500 person business, because most of those fixes are managed services you can buy today.
 
@@ -18,13 +19,13 @@ These are the four services where AI changes the result, and what to ask for in 
 | Service | What AI adds | What to require |
 | --- | --- | --- |
 | Endpoint detection and response (EDR) with managed detection (MDR) | Flags behavior that signature tools miss: a login at 3 am from a new country, a script quietly encrypting files | A human SOC behind the alerts, 24/7, with a written response time and isolation authority |
-| AI email security | Reads tone, context and sender history to catch invoice fraud and executive impersonation that pass spam filters | Protection for the finance and executive mailboxes first, payment-change verification built into process |
-| Identity and zero trust | Risk-based sign-in that steps up verification when something looks off | Phishing-resistant MFA for admins and finance, conditional access on every cloud app |
+| AI email security | Reads tone, context and sender history to catch invoice fraud and executive impersonation that pass spam filters; pair it with a callback rule, since voice phishing was the second most common way in during 2025 [(Mandiant)](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf) | Protection for the finance and executive mailboxes first, payment-change verification built into process |
+| Identity and zero trust | Risk-based sign-in that steps up verification when something looks off | Phishing-resistant MFA for admins and finance, conditional access on every cloud app. Microsoft reports the share of adversary-in-the-middle phishing and token theft more than doubled in the first half of 2026, which plain push-notification MFA does not stop [(Microsoft Digital Defense Report 2026)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf) |
 | SOC-as-a-service | Correlates signals across endpoint, email, identity and network so one person sees the whole attack | Coverage for the tools you already own, with any replacement on your schedule |
 
 ## Side two: security for the AI your team uses
 
-Your people are already pasting customer lists, contracts and code into public AI tools. Blocking pushes use underground; governing it keeps the data in view. The working set is five controls.
+Your people are already pasting customer lists, contracts and code into public AI tools. Verizon's 2026 DBIR found 45% of employees are now regular AI users on company devices, up from 15% a year earlier, and 67% of them use personal accounts the company cannot see; shadow AI is now the third most common non-malicious insider action in its data loss dataset [(Verizon 2026 DBIR executive summary)](https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf). Blocking pushes use underground; governing it keeps the data in view. The working set is five controls.
 
 1. **Discovery.** Find which AI tools are in use and what data is going into them, from network and browser telemetry, before writing any policy.
 2. **One approved workspace.** A governed AI workspace behind your single sign-on, with audit logs, so the approved path is the easy path.
@@ -34,7 +35,7 @@ Your people are already pasting customer lists, contracts and code into public A
 
 ## Agentic AI cybersecurity: what it is, and how to buy it without the hype
 
-In 2026 most security vendors sell "agentic" features: AI agents that triage alerts, investigate across your logs, contain a compromised laptop or reset a risky credential without waiting for a person. Used well, an agentic SOC turns a 45-minute investigation into a two-minute one and lets a small team cover nights and weekends. The buying mistake is treating the word as a feature checkbox. Ask three things of any agentic offer: which actions the agent may take on its own and which need a human click; how every action is logged and reversed; and what data the agent reads to make its decisions, and where that data goes. An agent that can isolate a laptop is useful. An agent that can delete mailboxes with no approval step is a new risk you paid for.
+In 2026 many security vendors sell "agentic" features: AI agents that triage alerts, investigate across your logs, contain a compromised laptop or reset a risky credential without waiting for a person. The reason this matters is speed. CrowdStrike measured the average time from first access to lateral movement at 29 minutes in 2025, with the fastest case at 27 seconds [(CrowdStrike 2026 Global Threat Report)](https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/), and Mandiant found the median hand-off from an initial access broker to a ransomware crew collapsed to 22 seconds [(Mandiant M-Trends 2026)](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf). No human-only SOC answers in that window, so machine-speed containment with human approval on the risky steps is the realistic model for a small team covering nights and weekends. The buying mistake is treating the word as a feature checkbox. Ask three things of any agentic offer: which actions the agent may take on its own and which need a human click; how every action is logged and reversed; and what data the agent reads to make its decisions, and where that data goes. An agent that can isolate a laptop is useful. An agent that can delete mailboxes with no approval step is a new risk you paid for.
 
 The same questions apply in reverse to the AI agents your own business deploys for sales, support or operations. Each one holds credentials, calls systems and acts at machine speed, so it needs an identity of its own, least-privilege access, and monitoring like any privileged user. The IBM data above makes the point: the AI-related breaches cluster where nobody set access controls on models and agents.
 
@@ -44,7 +45,7 @@ Every AI agent, mobile app, payment integration and partner connection talks to 
 
 ## What fits by business size
 
-Managed EDR with someone watching it is the floor at every size, including a five-person office. Cyber insurers now ask for MFA on external and admin access and EDR on every endpoint before they bind or renew a policy ([The Register, Nov 2026](https://theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325)), and some give better terms when the EDR is managed ([Kaseya](https://www.kaseya.com/blog/cyber-insurance-guide/)). What changes with size is how much sits on top of that floor.
+Managed EDR with someone watching it is the floor at every size, including a five-person office. Cyber insurers now ask for MFA on external and admin access and EDR on every endpoint before they bind or renew a policy [(The Register, Nov 2026)](https://theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325), and some give better terms when the EDR is managed [(Kaseya)](https://www.kaseya.com/blog/cyber-insurance-guide/). What changes with size is how much sits on top of that floor. Size also cuts against you: in Sophos's 2026 ransomware survey only 34% of organizations with 100 to 250 people stopped an attack before encryption or extortion, against 46% for organizations with 3,001 to 5,000, and 79% of attacks started with a compromised identity [(Sophos, State of Ransomware 2026)](https://www.sophos.com/en-us/press/press-releases/2026/07/79-percent-ransomware-attacks-originate-from-compromised-identities). That is why MFA and watched endpoints sit in the first column for every size.
 
 | Business | Start here | Add next |
 | --- | --- | --- |
@@ -85,6 +86,17 @@ Vendors sell one piece each: an endpoint platform, an email filter, a managed SO
 
 We map what you have, write the requirements, and bring back options from the providers that fit your size and industry. The provider you choose pays us, so there is no fee to you.
 
-[Get a security quote](https://www.americanglobalit.com/#contact)   [Request an AI readiness review](https://www.americanglobalit.com/#contact)
+[Get a security quote](index.html#contact)   [Request an AI readiness review](index.html#contact)
+
+## Reports this page draws on
+
+- FBI Internet Crime Complaint Center, 2025 Internet Crime Report (April 2026)
+- IBM and Ponemon Institute, Cost of a Data Breach Report 2026 (July 2026)
+- Verizon, 2026 Data Breach Investigations Report (May 2026)
+- CrowdStrike, 2026 Global Threat Report (February 2026)
+- Google Mandiant, M-Trends 2026 (April 2026)
+- Microsoft, Digital Defense Report 2026 (October 2026)
+- Sophos, State of Ransomware 2026 (July 2026)
+- Cyber insurance control requirements as reported by The Register (November 2026) and Kaseya (2026)
 
 Statistics are as published by the sources linked above and change with each annual report. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
