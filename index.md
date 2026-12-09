@@ -1,10 +1,10 @@
 # American Global IT Consultants: Carrier-Agnostic IT Advisor
 
-Independent Advisors · South Florida · Northeast · SoCal
+South Florida · Northeast · SoCal · Worldwide
 
 ## Carrier Agnostic. Client First.
 
-One independent advisor for AI, data center solutions, cybersecurity, cloud, connectivity, managed LEO satellite & voice.
+Independent advisors for AI, data center solutions, cybersecurity, cloud, connectivity, managed LEO satellite & voice.
 
 Get a Quote · [Book a Consultation](https://calendar.app.google/61kEGv56o4iugtFS7)
 
