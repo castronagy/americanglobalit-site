@@ -22,7 +22,15 @@ We share your information only as needed to do what you asked: with technology p
 
 ## Cookies and Do Not Track
 
-We do not use advertising or analytics cookies. Because we do not track visitors across other websites, the site does not change its behavior in response to browser Do Not Track signals. If we add analytics in the future, we will update this policy and ask for consent where required.
+We group cookies and similar technologies into three kinds, and this section states which are in use. We update it before any kind is added.
+
+- **Strictly necessary.** Used to run the site: remembering your cookie choice, protecting the quote form from spam, and basic security on our hosting platform. These are always on and do not identify you.
+- **Analytics.** Google Analytics, used only to count visits and see which pages are read. Advertising features (Google Signals and ad personalization) are turned off. In use now.
+- **Marketing and advertising.** Tags from advertising platforms that measure ad results or build audiences. **Not in use.** If we add any, this section will list them, and they will stay off until you allow them.
+
+**Your choice.** Visitors in the European Economic Area, the United Kingdom and Switzerland see a choice before analytics or marketing cookies load, and they stay off until allowed. Visitors elsewhere can decline at any time. Either way, you can change your choice with the "reset your cookie choice" link on https://www.americanglobalit.com/privacy#cookies, or by blocking cookies in your browser; the site works without them.
+
+**Do Not Track and Global Privacy Control.** We do not sell personal information and do not track visitors across other websites. Because of that, the site does not change its behavior in response to a browser Do Not Track signal. If we ever add marketing cookies that share data with advertising platforms, we will treat a Global Privacy Control signal as a request to opt out of that sharing.
 
 ## Third-party services
 
