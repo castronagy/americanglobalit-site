@@ -1,6 +1,6 @@
 # American Global IT Consultants: Carrier-Agnostic IT Advisor
 
-South Florida · Northeast · SoCal · Worldwide
+Independent Advisors · South Florida · Northeast · SoCal
 
 ## Carrier Agnostic. Client First.
 
