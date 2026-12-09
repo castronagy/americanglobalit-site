@@ -688,6 +688,13 @@ footer .logo svg{height:72px}.copyr{grid-column:1/-1;border-top:1px solid rgba(2
   <p class="va-note">Uses your microphone. Conversations are handled by an AI assistant and may be reviewed to improve service.</p>
 </div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -1097,8 +1104,7 @@ function tourScene(){
   if(reduce)return;
   (function lp(now){if(vis&&!document.hidden)frame(now/1000);requestAnimationFrame(lp)})(performance.now());
 }
-if(window.THREE){try{init()}catch(er){console.warn('3D hero unavailable',er)}}
-if(window.THREE){try{tourScene()}catch(er){console.warn('3D tour unavailable',er)}}
+// hero and tour 3D scenes replaced by the photoreal videos; only the AI chip and globe scenes render
 if(window.THREE){try{mini($('aicv'),aiScene)}catch(er){console.warn(er)}try{mini($('globecv'),globeScene)}catch(er){console.warn(er)}}
 }
 </script>
