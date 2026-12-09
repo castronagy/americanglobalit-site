@@ -1,0 +1,10 @@
+{
+  "name": "american-global-it-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Marketing site for American Global IT Consultants",
+  "type": "module",
+  "devDependencies": {
+    "@netlify/functions": "^6.0.0"
+  }
+}

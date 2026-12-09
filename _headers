@@ -1,0 +1,14 @@
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+/privacy.md
+  Content-Type: text/markdown; charset=utf-8
+/terms.md
+  Content-Type: text/markdown; charset=utf-8
+/accessibility.md
+  Content-Type: text/markdown; charset=utf-8
+/insights/satellite-backup-south-florida-office.md
+  Content-Type: text/markdown; charset=utf-8
+/media/*
+  Cache-Control: public, max-age=31536000, immutable
+/img/*
+  Cache-Control: public, max-age=2592000
