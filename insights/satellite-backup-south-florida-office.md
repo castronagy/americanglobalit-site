@@ -65,4 +65,4 @@ We size the plan, design the failover and order it for you. The provider you cho
 
 [Get a managed LEO quote](https://www.americanglobalit.com/#contact)
 
-Availability and plan details are as published by the sources linked above on the dates shown and change often. We are an independent advisory firm and are not affiliated with or authorized by any provider named here.
+Availability and plan details are as published by the sources linked above on the dates shown and change often. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.

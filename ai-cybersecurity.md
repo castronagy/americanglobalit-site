@@ -44,6 +44,8 @@ Every AI agent, mobile app, payment integration and partner connection talks to 
 
 ## What fits by business size
 
+Managed EDR with someone watching it is the floor at every size, including a five-person office. Cyber insurers now ask for MFA on external and admin access and EDR on every endpoint before they bind or renew a policy ([The Register, Nov 2026](https://theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325)), and some give better terms when the EDR is managed ([Kaseya](https://www.kaseya.com/blog/cyber-insurance-guide/)). What changes with size is how much sits on top of that floor.
+
 | Business | Start here | Add next |
 | --- | --- | --- |
 | 1 to 49 people | Managed EDR with a SOC, AI email security on every mailbox, MFA everywhere | An approved AI workspace and a one-page policy |
@@ -85,4 +87,4 @@ We map what you have, write the requirements, and bring back options from the pr
 
 [Get a security quote](https://www.americanglobalit.com/#contact)   [Request an AI readiness review](https://www.americanglobalit.com/#contact)
 
-Statistics are as published by the sources linked above and change with each annual report. We are an independent advisory firm and are not affiliated with or authorized by any provider named here.
+Statistics are as published by the sources linked above and change with each annual report. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
