@@ -364,7 +364,7 @@ html.gta .tstage::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 <div class="tp on"><p class="k">What We Do</p><h3>One advisor for your whole stack.</h3><p>AI, security, network and satellite, sourced and managed for you.</p><p class="hint">Scroll to tour the city.</p></div>
 <div class="tp"><p class="k">AI &amp; Data Center</p><h3>Govern AI and host it where it's safe.</h3><ul><li>Managed AI workspace and custom AI builds</li><li>Private AI hosting &amp; GPU infrastructure</li><li>Data center, colocation &amp; public cloud</li><li>Cloud migration &amp; managed IT</li></ul><a href="#contact" data-need="AI readiness review" data-sol="AI Management & Security">Get an AI readiness review →</a></div>
 <div class="tp"><p class="k">Cybersecurity</p><h3>Stop threats before they cost you.</h3><ul><li>EDR &amp; MDR with a 24/7 SOC</li><li>Zero Trust, identity &amp; access</li><li>Managed firewall &amp; email security</li><li>Incident response, vCISO &amp; compliance</li></ul><a href="#contact" data-need="Competitive quotes / bid" data-sol="Cybersecurity">Get a security quote →</a></div>
-<div class="tp"><p class="k">Network · Internet · Voice · Mobility</p><h3>Every site connected, every call answered.</h3><ul><li>Fiber, broadband &amp; dedicated internet</li><li>SD-WAN &amp; SASE</li><li>UCaaS, Teams Voice &amp; contact center</li><li>4G/5G, mobile devices &amp; POTS replacement</li><li>In-building DAS &amp; neutral-host DAS</li></ul><a href="#contact" data-need="Competitive quotes / bid" data-sol="Connectivity & Network">Compare network quotes →</a></div>
+<div class="tp"><p class="k">Network · Internet · Voice · Mobility</p><h3>Every site connected, every call answered.</h3><ul><li>Fiber, broadband &amp; dedicated internet</li><li>SD-WAN &amp; SASE</li><li>UCaaS, Teams Voice &amp; contact center</li><li>4G/5G, mobile devices &amp; POTS replacement</li><li>In-building DAS &amp; neutral-host DAS</li></ul><a href="business-internet-quotes">Compare network quotes →</a></div>
 <div class="tp leo"><p class="k">Featured: Managed LEO</p><h3>Satellite internet, fully managed.</h3><p>LEO satellites orbit far closer than traditional satellite, so latency is low enough for voice, video and cloud apps.</p><ul><li>Primary internet or instant backup for any site</li><li>Failover built into your SD-WAN</li><li>Hardware, install, monitoring &amp; support handled</li><li>Remote, pop-up, construction and mobile sites</li></ul><a href="#contact" data-need="Managed LEO satellite" data-sol="Managed LEO">Get a managed LEO quote →</a></div>
 <div class="tdots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
 </div>
@@ -422,7 +422,7 @@ html.gta .tstage::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:36px max(5vw,18px)}
 .strip h3{font-size:clamp(22px,2.6vw,30px)}.strip p{opacity:.92;margin-top:4px}.strip .btn{background:#fff;color:var(--ink)}.strip .btn:hover{background:var(--dark);color:#fff}
 </style>
-<section class="strip" aria-label="Quote prompt"><div class="wrap"><div><h3>Contract renewing this year?</h3><p>Get competing quotes before you sign. It costs nothing to compare.</p></div><a class="btn" href="#contact" data-need="Competitive quotes / bid">Get Competing Quotes</a></div></section>
+<section class="strip" aria-label="Quote prompt"><div class="wrap"><div><h3>Contract renewing this year?</h3><p>Get competing quotes before you sign. It costs nothing to compare.</p></div><a class="btn" href="#contact" data-need="Competitive quotes / bid">Get Competing Quotes</a><p style="margin:10px 0 0;font-size:14px"><a href="business-internet-quotes" style="color:var(--blue);font-weight:700;text-decoration:none">How the comparison works →</a> &nbsp; <a href="bill-review" style="color:var(--blue);font-weight:700;text-decoration:none">Free bill review →</a></p></div></section>
 
 <style>
 .why{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,64px);align-items:center}
@@ -650,7 +650,7 @@ footer .logo svg{height:72px}.copyr{grid-column:1/-1;border-top:1px solid rgba(2
 <nav aria-label="Solutions"><h3>Solutions</h3>
 <a href="#ai">AI Management &amp; Security</a>
 <a href="#data-center">Data Center Solutions</a>
-<a href="ai-cybersecurity">AI Cybersecurity</a><a href="#solutions">Cybersecurity</a>
+<a href="business-internet-quotes">Business Internet Quotes</a><a href="bill-review">Free Bill Review</a><a href="ai-cybersecurity">AI Cybersecurity</a><a href="#solutions">Cybersecurity</a>
 <a href="#solutions">Cloud Solutions</a>
 <a href="#solutions">Connectivity</a>
 <a href="#leo">Managed LEO Satellite</a>
@@ -764,7 +764,7 @@ if(!reduce){
 const form=$('lead'),steps=[...form.querySelectorAll('.fstep')],err=$('err');
 const submitButton=form.querySelector('button[type=submit]'),backButton=$('back');
 function go(i){steps.forEach((s,k)=>s.hidden=k!==i);$('stepl').textContent=i?'Step 2 of 2: Where to reach you':'Step 1 of 2: What you need';$('bari').style.width=i?'100%':'50%';err.textContent='';if(i)steps[1].querySelector('input').focus()}
-document.querySelectorAll('[data-need]').forEach(a=>a.addEventListener('click',()=>{const r=form.querySelector(`input[name=need][value="${a.dataset.need}"]`);if(r)r.checked=true;if(a.dataset.sol){const c=form.querySelector(`input[name=solutions][value="${a.dataset.sol}"]`);if(c)c.checked=true}}));
+(function(){try{const p=new URLSearchParams(location.search);const n=p.get('need');if(n){const r=form.querySelector(`input[name=need][value="${n}"]`);if(r)r.checked=true;}const so=p.get('sol');if(so){const c=form.querySelector(`input[name=solutions][value="${so}"]`);if(c)c.checked=true;}}catch(e){}})();document.querySelectorAll('[data-need]').forEach(a=>a.addEventListener('click',()=>{const r=form.querySelector(`input[name=need][value="${a.dataset.need}"]`);if(r)r.checked=true;if(a.dataset.sol){const c=form.querySelector(`input[name=solutions][value="${a.dataset.sol}"]`);if(c)c.checked=true}}));
 $('next').addEventListener('click',()=>{if(!form.need.value){err.textContent='Pick what you need help with.';return}if(!form.size.value){err.textContent='Pick your company size.';return}go(1)});
 backButton.addEventListener('click',()=>go(0));
 form.addEventListener('submit',async e=>{

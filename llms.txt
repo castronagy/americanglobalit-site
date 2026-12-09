@@ -6,6 +6,8 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 
 ## Services
 
+- [Business Internet Quotes](https://www.americanglobalit.com/business-internet-quotes): free competing quotes for fiber, cable, fixed wireless, dedicated internet and managed LEO, compared on price, term, service level and backup; the chosen provider pays the advisor.
+- [Free Bill Review](https://www.americanglobalit.com/bill-review): one-page findings on expired promotions, ghost lines, equipment fees and auto-renewals in business internet, phone and mobile bills, with disputes and rebids handled at no cost.
 - [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity): AI-powered detection and 24/7 SOC, agentic SOC buying guidance, API security, shadow AI discovery, DLP for AI tools and AI governance, with what fits by business size.
 
 - [AI Management & Security](https://www.americanglobalit.com/#ai): Managed AI workspace, custom AI builds, AI readiness reviews, governance and data protection for generative AI tools.

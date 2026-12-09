@@ -104,7 +104,7 @@ Network · Internet · Voice · Mobility
 - 4G/5G, mobile devices & POTS replacement
 - In-building DAS & neutral-host DAS
 
-Compare network quotes →
+[Compare network quotes →](https://www.americanglobalit.com/business-internet-quotes)
 
 Featured: Managed LEO
 
@@ -242,6 +242,8 @@ Get competing quotes before you sign. It costs nothing to compare.
 
 Get Competing Quotes
 
+[How the comparison works →](https://www.americanglobalit.com/business-internet-quotes)   [Free bill review →](https://www.americanglobalit.com/bill-review)
+
 Our Advantage
 
 ## Why work with us instead of going direct?
@@ -366,13 +368,13 @@ Insights
 
 ## Straight answers, every other week.
 
-Short, sourced guides on the decisions South Florida businesses make about internet, phones, security and AI. New article every other Tuesday.
+Short, sourced guides on the decisions South Florida businesses make about internet, phones, security and AI. New article every other Tuesday. [All articles →](https://www.americanglobalit.com/insights/)
 
 December 9, 2026
 
 ### [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
-What you can order today, what it costs, and a six-point checklist before you put a dish on the roof.
+What you can order today, how each plan works, and a six-point checklist before you put a dish on the roof.
 
 [Read the article →](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
