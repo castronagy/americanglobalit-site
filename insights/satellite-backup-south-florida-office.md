@@ -3,7 +3,7 @@
 [Insights](https://www.americanglobalit.com/) · Published December 9, 2026 · 4 minute read · American Global IT Consultants
 
 
-**If you need a satellite backup line this month, Starlink Business is the one you can order and have running in a week.** Amazon Leo is worth watching for 2027. OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
+**If you need a satellite backup line this month, Starlink Business is the one you can order today; Starlink says kits typically arrive in one to two weeks and install in a few hours [(Starlink enterprise guide)](https://starlink-enterprise-guide.readme.io/docs/ordering-billing-payments).** Amazon Leo is worth watching for 2027. OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
 
 ## Why it matters
 
