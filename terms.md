@@ -1,6 +1,6 @@
 # Terms of Use
 
-Effective date: to be set at launch.
+Effective date: December 8, 2026.
 
 By using americanglobalit.com, you agree to these terms.
 

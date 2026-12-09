@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: to be set at launch.
+Effective date: December 8, 2026.
 
 American Global IT Consultants ("AGIT," "we," "us") runs americanglobalit.com. This policy explains what we collect, why, and the choices you have.
 
