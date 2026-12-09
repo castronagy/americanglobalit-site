@@ -89,7 +89,7 @@ Cybersecurity
 
 - EDR & MDR with a 24/7 SOC
 - Zero Trust, identity & access
-- Managed firewall & email security
+- Managed firewall
 - Incident response, vCISO & compliance
 
 Get a security quote →
@@ -172,7 +172,7 @@ Modern voice and customer engagement platforms that scale with your operation.
 End-to-end protection across users, networks, data, and compliance frameworks.
 
 - vCISO, vulnerability assessments, penetration testing
-- Managed firewall, email security, endpoint protection
+- Managed firewall, endpoint protection
 - EDR & MDR (managed detection & response)
 - Zero Trust, identity & access management
 - SIEM, intrusion detection, SOC-as-a-Service
