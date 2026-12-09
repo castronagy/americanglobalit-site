@@ -9,7 +9,7 @@
 
 Fiber and cable work all year, then one storm or one cut on a construction site takes the building offline. Cellular failover helps until the towers lose power or every phone in the county is on them. A low Earth orbit (LEO) link is the only backup that shares no cable, conduit or tower with your primary line.
 
-**Want it sized and ordered for your building?** [Get a managed LEO quote →](https://www.americanglobalit.com/#contact)
+**Want it sized and ordered for your business?** [Get a managed LEO quote →](https://www.americanglobalit.com/#contact)
 
 ## Starlink Business: available now, sized by data block
 
@@ -73,7 +73,7 @@ Heavy rain and wind affect any satellite link, and the dish must stay mounted an
 
 Ordering a terminal takes five minutes. Making it fail over cleanly does not: the firewall or SD-WAN edge has to detect the outage, move traffic, keep phones registered and switch back without dropping calls. We design that, size the plan and order it, and the provider you pick pays us.
 
-## Want a managed LEO backup quoted for your building?
+## Want a managed LEO backup quoted for your business?
 
 We size the plan, design the failover and order it for you. The provider you choose pays us, so there is no fee to you.
 
