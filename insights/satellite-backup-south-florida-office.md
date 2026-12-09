@@ -3,7 +3,7 @@
 [Insights](https://www.americanglobalit.com/) · Published December 9, 2026 · 4 minute read · American Global IT Consultants
 
 
-**If you need a satellite backup line this month, Starlink Business is the one you can order today; Starlink says kits typically arrive in one to two weeks and install in a few hours [(Starlink enterprise guide)](https://starlink-enterprise-guide.readme.io/docs/ordering-billing-payments).** Amazon Leo is worth watching for 2027. OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
+**If you need a satellite backup line this month, Starlink Business is the one you can order today; Starlink says kits typically arrive in one to two weeks and install in a few hours1.** Amazon Leo is worth watching for 2027. OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
 
 ## Why it matters
 
@@ -13,28 +13,32 @@ Fiber and cable work all year, then one storm or one cut on a construction site 
 
 ## Starlink Business: available now, sized by data block
 
-Starlink sells business service as Local Priority and Global Priority plans. You pick a monthly block of priority data and can change it as needs change; plans include prioritized network access, a public IP, a telemetry dashboard and priority support [(Starlink support)](https://starlink.com/support/article/1124df77-fdec-91e7-bed9-ba489cffda25).
+Starlink sells business service as Local Priority and Global Priority plans. You pick a monthly block of priority data and can change it as needs change; plans include prioritized network access, a public IP, a telemetry dashboard and priority support2.
 
-- 99.9% network availability service level agreement on Priority plans [(Starlink support)](https://starlink.com/support/article/d6b785b3-7354-0fc8-4e10-6b0c187bff74).
-- After the block is used, service continues at up to 1 Mbps down and 0.5 Mbps up until you add data [(Starlink service plan descriptions)](https://starlink.com/legal/documents/DOC-1469-65206-75).
+- 99.9% network availability service level agreement on Priority plans3.
+- After the block is used, service continues at up to 1 Mbps down and 0.5 Mbps up until you add data4.
 - Residential plans are unlimited, but Starlink's terms do not permit them for business use, and they slow first when the local cell is busy, which is exactly when you need the backup.
 
 **The data block is the whole decision.** An office that only fails over during outages can live on a small block. An office that wants a full week on satellite after a hurricane should size for 1 TB and plan for add-ons.
 
+## Direct or managed?
+
+You can order a satellite kit direct and be your own installer, help desk and failover engineer. Managed LEO is the same satellite capacity delivered through a service provider: they size the plan, ship and mount the terminal, build the failover into your firewall or SD-WAN, monitor it, and put it on one bill with your other circuits. For a business with no in-house network team, managed is usually the right buy, and it is what we quote.
+
 ## Amazon Leo: enterprise first, nothing to order yet
 
-Amazon Leo is the new name for Project Kuiper. As of December 2026 it has not opened service to the public; after missing a mid-2026 target, Amazon says it still plans initial service before the end of 2026, with no date or pricing announced [(Light Reading)](https://lightreading.com/satellite/amazon-leo-still-tracking-for-2026-service-launch-as-satellite-production-ramps).
+Amazon Leo is the new name for Project Kuiper. As of December 2026 it has not opened service to the public; after missing a mid-2026 target, Amazon says it still plans initial service before the end of 2026, with no date or pricing announced5.
 
-- Amazon began an enterprise preview in November 2025 and says it will roll out more widely in 2026 as more satellites launch; its FAQ names no launch countries [(Amazon)](https://aboutamazon.com/news/innovation-at-amazon/what-is-amazon-project-kuiper). Trade press reports the first markets as the United States, Canada, the United Kingdom, France and Germany [(Fierce Network)](https://www.fierce-network.com/broadband/amazon-officially-names-it-satellite-broadband-service-amazon-leo).
-- AT&T Business announced on September 8, 2026 that it will offer Amazon Leo to business and public sector customers nationwide through a phased deployment, with no launch date published [(AT&T)](https://about.att.com/story/2026/amazon-leo-satellite.html).
+- Amazon began an enterprise preview in November 2025 and says it will roll out more widely in 2026 as more satellites launch; its FAQ names no launch countries6. Trade press reports the first markets as the United States, Canada, the United Kingdom, France and Germany7.
+- AT&T Business announced on September 8, 2026 that it will offer Amazon Leo to business and public sector customers nationwide through a phased deployment, with no launch date published8.
 
 **Our read:** Leo will matter for South Florida in 2027. It is not something you can put in a hurricane plan today.
 
 ## OneWeb: managed enterprise service through partners
 
-Eutelsat OneWeb runs a constellation of more than 600 satellites [(Eutelsat Group)](https://www.mwcbarcelona.com/exhibitors/26901-eutelsat-oneweb) and sells through certified distribution partners that handle equipment, installation and activation [(Eutelsat)](https://www.eutelsat.com/satellite-services/enterprise).
+Eutelsat OneWeb runs a constellation of more than 600 satellites9 and sells through certified distribution partners that handle equipment, installation and activation10.
 
-- Partners quote latency as low as about 70 ms and sell with committed information rates and service level agreements, where consumer plans are best effort [(Speedcast)](https://www.speedcast.com/oneweb/); independent measurements put typical round trips at 50 to 70 ms [(APNIC)](https://blog.apnic.net/2025/09/10/measuring-the-oneweb-satellite-network/).
+- Partners quote latency as low as about 70 ms and sell with committed information rates and service level agreements, where consumer plans are best effort11; independent measurements put typical round trips at 50 to 70 ms12.
 - The partner prices and supports each site, often with 24/7 managed support.
 
 **Fit:** a logistics yard in Medley, a contractor with sites in three counties, or a marine or energy operation that needs a contract with a service level. For one office that wants an insurance line, it is more than you need.
@@ -79,14 +83,19 @@ We size the plan, design the failover and order it for you. The provider you cho
 
 [Get a managed LEO quote](https://www.americanglobalit.com/#contact)
 
-## Sources this article draws on
+## Sources
 
-- Starlink support articles and service plan descriptions (2026)
-- Amazon, "What is Amazon Leo" FAQ (2026)
-- AT&T newsroom (September 2026)
-- Light Reading (2026)
-- Fierce Network (November 2025)
-- Eutelsat Group and Speedcast (2026)
-- APNIC, "Measuring the OneWeb satellite network" (September 2025)
+1. Starlink enterprise ordering guide: [starlink-enterprise-guide.readme.io](https://starlink-enterprise-guide.readme.io/docs/ordering-billing-payments)
+2. Starlink Business support article: [starlink.com](https://starlink.com/support/article/1124df77-fdec-91e7-bed9-ba489cffda25)
+3. Starlink Business support article: [starlink.com](https://starlink.com/support/article/d6b785b3-7354-0fc8-4e10-6b0c187bff74)
+4. Starlink service plan descriptions (legal): [starlink.com](https://starlink.com/legal/documents/DOC-1469-65206-75)
+5. Light Reading, Amazon Leo launch tracking (2026): [lightreading.com](https://lightreading.com/satellite/amazon-leo-still-tracking-for-2026-service-launch-as-satellite-production-ramps)
+6. Amazon, "What is Amazon Leo" FAQ (2026): [aboutamazon.com](https://aboutamazon.com/news/innovation-at-amazon/what-is-amazon-project-kuiper)
+7. Fierce Network, Amazon Leo naming and launch plan (Nov 2025): [www.fierce-network.com](https://www.fierce-network.com/broadband/amazon-officially-names-it-satellite-broadband-service-amazon-leo)
+8. AT&T newsroom, Amazon Leo for business customers (Sept 8, 2026): [about.att.com](https://about.att.com/story/2026/amazon-leo-satellite.html)
+9. Eutelsat Group, OneWeb constellation overview: [www.mwcbarcelona.com](https://www.mwcbarcelona.com/exhibitors/26901-eutelsat-oneweb)
+10. Eutelsat, OneWeb enterprise services: [www.eutelsat.com](https://www.eutelsat.com/satellite-services/enterprise)
+11. Speedcast, OneWeb service page: [www.speedcast.com](https://www.speedcast.com/oneweb/)
+12. APNIC, "Measuring the OneWeb satellite network" (Sept 2025): [blog.apnic.net](https://blog.apnic.net/2025/09/10/measuring-the-oneweb-satellite-network/)
 
 Availability and plan details are as published by the sources linked above on the dates shown and change often. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
