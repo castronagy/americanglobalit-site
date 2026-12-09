@@ -380,19 +380,19 @@ What you can order today, how each plan works, and a six-point checklist before 
 
 Coming Dec 23
 
-### The hurricane-season internet plan: what to set up before June 1
+### How a small business can use AI this year, without a developer
 
-A checklist for keeping phones, payments and cloud apps up when the fiber is down.
+The AI that pays off first is on your phone system and in your inbox. Five jobs it can do for a 5 to 50 person business.
 
-Get competing quotes →
+Request an AI readiness review →
 
 Coming Jan 6
 
-### Copper phone lines are going away: what happens to alarms, elevators and fax lines
+### Before you auto-renew: 7 things to check in your internet and phone contract
 
-What the carriers are shutting off, what it affects, and the replacement options that cost less.
+Auto-renew clauses, rate steps and exit terms, and the order to read them in.
 
-Get competing quotes →
+[Start a free bill review →](https://www.americanglobalit.com/bill-review)
 
 FAQ
 
