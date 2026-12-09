@@ -785,6 +785,7 @@ form.addEventListener('submit',async e=>{
   }finally{
     submitButton.disabled=backButton.disabled=false;
   }
+  if(/(^|\.)americanglobalit\.com$|\.netlify\.app$/.test(location.hostname)){location.href='/thanks';return}
   steps.forEach(s=>s.hidden=true);$('stepl').hidden=true;form.querySelector('.bar').hidden=true;err.textContent='';$('done').hidden=false;
 });
 

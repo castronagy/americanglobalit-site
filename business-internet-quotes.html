@@ -161,7 +161,7 @@ details{border-top:1px solid var(--line);padding:10px 0}details summary{font-wei
 (function(){var f=document.querySelector('form[name=quick-quote]');if(!f)return;f.querySelector('input[name=page]').value=location.pathname;
 f.addEventListener('submit',async function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);
 try{var r=/(^|\.)americanglobalit\.com$|\.netlify\.app$/.test(location.hostname)?await fetch('/',{method:'POST',body:new URLSearchParams(d)}):{ok:true};
-if(r.ok){f.querySelector('.ok').style.display='block';f.querySelector('button').disabled=true;if(window.gtag)gtag('event','generate_lead',{form:'quick-quote',need:'Competitive quotes / bid'});}else{alert('Something went wrong. Email solutions@americanglobalit.com and we will take it from there.')}}catch(err){alert('Something went wrong. Email solutions@americanglobalit.com and we will take it from there.')}});})();
+if(r.ok){f.querySelector('button').disabled=true;location.href='/thanks';if(window.gtag)gtag('event','generate_lead',{form:'quick-quote',need:'Competitive quotes / bid'});}else{alert('Something went wrong. Email solutions@americanglobalit.com and we will take it from there.')}}catch(err){alert('Something went wrong. Email solutions@americanglobalit.com and we will take it from there.')}});})();
 </script>
 <p class="meta">We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.</p>
 </main>
