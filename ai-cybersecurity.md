@@ -1,6 +1,6 @@
 # AI Cybersecurity for South Florida Businesses
 
-[Home](https://www.americanglobalit.com/index.html) · AI Cybersecurity · Updated December 9, 2026
+[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 9, 2026
 
 ## AI cybersecurity for your business: AI that defends you, and security for the AI you use
 
@@ -86,7 +86,7 @@ Vendors sell one piece each: an endpoint platform, an email filter, a managed SO
 
 We map what you have, write the requirements, and bring back options from the providers that fit your size and industry. The provider you choose pays us, so there is no fee to you.
 
-[Get a security quote](index.html#contact)   [Request an AI readiness review](index.html#contact)
+[Get a security quote](https://www.americanglobalit.com/#contact)   [Request an AI readiness review](https://www.americanglobalit.com/#contact)
 
 ## Reports this page draws on
 
