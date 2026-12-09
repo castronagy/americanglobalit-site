@@ -350,11 +350,11 @@ Short, sourced guides on the decisions South Florida businesses make about inter
 
 December 9, 2026
 
-### [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office.html)
+### [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
 What you can order today, what it costs, and a six-point checklist before you put a dish on the roof.
 
-[Read the article →](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office.html)
+[Read the article →](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
 Coming Dec 23
 

@@ -21,10 +21,10 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 
 ## Insights
 
-- [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office.html): December 2026 comparison of the three LEO options for a business backup line, with a comparison table and a checklist.
+- [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office): December 2026 comparison of the three LEO options for a business backup line, with a comparison table and a checklist.
 
 ## Optional
 
-- [Privacy Policy](https://www.americanglobalit.com/privacy.html): What the quote form collects and how it is used.
-- [Terms of Use](https://www.americanglobalit.com/terms.html): How our no-cost advisory works and how providers pay us.
-- [Accessibility](https://www.americanglobalit.com/accessibility.html): Accessibility goals and how to report a barrier.
+- [Privacy Policy](https://www.americanglobalit.com/privacy): What the quote form collects and how it is used.
+- [Terms of Use](https://www.americanglobalit.com/terms): How our no-cost advisory works and how providers pay us.
+- [Accessibility](https://www.americanglobalit.com/accessibility): Accessibility goals and how to report a barrier.
