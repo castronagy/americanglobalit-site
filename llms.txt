@@ -6,6 +6,8 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 
 ## Services
 
+- [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity): AI-powered detection and 24/7 SOC, agentic SOC buying guidance, API security, shadow AI discovery, DLP for AI tools and AI governance, with what fits by business size.
+
 - [AI Management & Security](https://www.americanglobalit.com/#ai): Managed AI workspace, custom AI builds, AI readiness reviews, governance and data protection for generative AI tools.
 - [What we do](https://www.americanglobalit.com/#tour): AI and data center, cybersecurity, network and voice, and managed LEO satellite, sourced and managed for you.
 - [Managed LEO satellite internet](https://www.americanglobalit.com/#leo): Low Earth orbit satellite internet, fully managed (hardware, install, monitoring, SD-WAN failover and support), as primary or backup for any site.

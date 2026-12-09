@@ -8,7 +8,7 @@ Independent advisors for AI, data center solutions, cybersecurity, cloud, connec
 
 Get a Quote · [Book a Consultation](https://calendar.app.google/61kEGv56o4iugtFS7)
 
-The best engineers in the industry, on your side. The winning provider pays us, never you.
+Engineer-led advice, zero fees. The provider you choose pays us.
 
 **500+** Technology providers
 
@@ -20,7 +20,7 @@ The best engineers in the industry, on your side. The winning provider pays us, 
 
 AI Management & Security
 
-## AI your whole team can use. Safely.
+## AI your whole team can use, safely.
 
 **The big picture:** Your people already use public AI tools, often before IT has policies, controls or visibility.
 
@@ -46,7 +46,7 @@ When off-the-shelf won't do, we build around how you work.
 - Automations connected to your CRM and tools
 - Built and supported by specialists
 
-Request an AI Readiness Review
+Request an AI Readiness Review [AI cybersecurity services →](https://www.americanglobalit.com/ai-cybersecurity)
 
 The Problem
 
@@ -54,7 +54,7 @@ The Problem
 
 Too many vendors, contracts and conversations. We turn them into one accountable relationship.
 
-### Too many vendors, not enough ownership.
+### Too many vendors and no single owner.
 
 We bring it together and stay responsible end to end.
 
@@ -68,13 +68,13 @@ Every pitch sounds the same. We compare objectively and match what you actually 
 
 What We Do
 
-### Your whole stack. One advisor.
+### One advisor for your whole stack.
 
 AI, security, network and satellite, sourced and managed for you.
 
 AI & Data Center
 
-### Govern AI. Host it where it's safe.
+### Govern AI and host it where it's safe.
 
 - Managed AI workspace and custom AI builds
 - Private AI hosting & GPU infrastructure
@@ -96,7 +96,7 @@ Get a security quote →
 
 Network · Internet · Voice · Mobility
 
-### Every site connected. Every call answered.
+### Every site connected, every call answered.
 
 - Fiber, broadband & dedicated internet
 - SD-WAN & SASE
@@ -120,9 +120,11 @@ Get a managed LEO quote →
 
 Our Solutions
 
-## Everything your business needs. One advisor.
+## Everything your business needs, from one advisor.
 
 We design, source, and manage the full stack of business technology across every provider in the market.
+
+**01 / 08**
 
 ### AI Management & Security
 
@@ -134,6 +136,8 @@ Adopt AI with governance and guardrails in place, from readiness assessment thro
 - Shadow AI discovery, identity & access controls
 - Private AI hosting, GPU & data platform infrastructure
 - Agentic AI deployment & managed AI operations
+
+**02 / 08**
 
 ### Connectivity & Network
 
@@ -147,6 +151,8 @@ Carrier-agnostic connectivity for single sites, multi-location operations, and g
 - Distributed Antenna Systems (DAS)
 - Network assessments & RFP support
 
+**03 / 08**
+
 ### Voice, Communications & Customer Experience
 
 Modern voice and customer engagement platforms that scale with your operation.
@@ -157,6 +163,8 @@ Modern voice and customer engagement platforms that scale with your operation.
 - POTS replacement
 - Conversational AI & chatbots
 - CRM and ERP integrations
+
+**04 / 08**
 
 ### Cybersecurity
 
@@ -170,6 +178,10 @@ End-to-end protection across users, networks, data, and compliance frameworks.
 - Incident response & recovery
 - Governance, risk & compliance (GRC)
 
+[AI cybersecurity, agentic SOC and API security →](https://www.americanglobalit.com/ai-cybersecurity)
+
+**05 / 08**
+
 ### Cloud & IT Services
 
 Infrastructure, cloud, and managed services matched to growth and resilience.
@@ -181,6 +193,8 @@ Infrastructure, cloud, and managed services matched to growth and resilience.
 - Cloud migration & application modernization
 - Software license optimization
 
+**06 / 08**
+
 ### Mobility
 
 Wireless and mobile solutions for distributed teams and field operations.
@@ -191,6 +205,8 @@ Wireless and mobile solutions for distributed teams and field operations.
 - Mobility expense optimization
 - Handsets, tablets, eSim provisioning
 
+**07 / 08**
+
 ### IoT
 
 Smart building, surveillance, and operational sensors for modern facilities.
@@ -200,6 +216,8 @@ Smart building, surveillance, and operational sensors for modern facilities.
 - Energy management (EV chargers, solar)
 - Vertical-specific (hospitality, healthcare, retail)
 - IoT data analysis & reporting
+
+**08 / 08**
 
 The Foundation
 
@@ -232,15 +250,15 @@ Our Advantage
 
 **The bottom line:** Our loyalty is to you, not the carrier.
 
-- The best engineers in the industry, at no cost to you.
-- Whichever provider wins the bid pays us. You never do.
+- Engineers who built careers inside the largest carriers, at no cost to you.
+- The provider you choose pays us. You never get an invoice from us.
 - No carrier quotas. No hidden incentives. Ever.
-- Access to every provider in the market, not just one.
+- Access to every provider in the market.
 - A long-term advisor, not a revolving door of reps.
 
 **$0**
 
-Your cost for advisory and engineering. The provider you choose pays us, so we're here for the long haul.
+In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.
 
 Our Team
 
@@ -282,7 +300,7 @@ Competing bids, contract and renewal reviews, and bill audits.
 
 Where We Work
 
-## Local roots. Global reach.
+## Local roots, global reach.
 
 Headquartered in South Florida, with local roots in the Northeast and Southern California. One advisor, any geography: one office in Miami, 50 sites nationwide, or expansion into LATAM, Europe or Asia.
 
@@ -378,11 +396,15 @@ FAQ
 
 ### What does it cost to work with you?
 
-Nothing. Our advisory and engineering support cost you nothing. Whichever provider wins the bid pays us, never you.
+Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.
+
+### If providers pay you, how do you stay unbiased?
+
+We carry no quotas and no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.
 
 ### Who do you work for?
 
-You. We are carrier agnostic with no quotas, and our loyalty is to the customer, not to any provider.
+You. We are carrier agnostic with no quotas, and our loyalty is to you, the customer.
 
 ### What is managed LEO satellite internet?
 
