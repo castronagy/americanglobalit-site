@@ -3,9 +3,11 @@
 [Home](https://www.americanglobalit.com/) · AI Readiness Assessment
 
 
-**Two minutes, scored in your browser, nothing sent until you ask for the report.** The questions cover the five things that decide whether AI adoption goes well in a business: an approved tool, access control, data protection, governance and a real use case.
+**Two minutes, scored in your browser, nothing sent until you ask for the report.** Pick your business size and you get ten questions written for it, covering the five things that decide whether AI adoption goes well: an approved tool, access control, data protection, governance and a real use case.
 
 **Already know you have gaps?** [Skip to the readiness review →](https://www.americanglobalit.com/quote?need=AI%20readiness%20review)
+
+## First, which best describes your business?
 
 ## Your AI readiness score
 
@@ -34,3 +36,6 @@ Your answers grouped into the five areas, what each gap usually costs, and the o
 No. We are an independent advisor and are paid by whichever provider you choose, so the report compares options rather than pushing one. If the right answer is a policy and your existing Microsoft or Google licenses, the report says so.
 
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand.
+
+
+The interactive assessment runs on the web page: pick small business, mid-market or enterprise and answer ten questions written for that size. Visit https://www.americanglobalit.com/ai-readiness to take it.
