@@ -7,7 +7,7 @@
 
 ## Why it matters
 
-Attackers adopted AI first. The FBI's 2025 Internet Crime Report added an AI section for the first time: 22,364 complaints referenced AI, with $893 million in losses, and business email compromise alone cost over $3 billion [(FBI IC3, April 2026)](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf). IBM's 2026 study found AI-driven attacks up 56%, shadow AI involved at 43% of breached organizations, and 92% of AI-related breaches at organizations with no AI access controls; the average breach now costs a record $4.99 million [(IBM, July 2026)](https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average).
+Attackers adopted AI first. The FBI's 2025 Internet Crime Report added an AI section for the first time: 22,364 complaints referenced AI, with $893 million in losses, and business email compromise alone cost over $3 billion1. IBM's 2026 study found AI-driven attacks up 56%, shadow AI involved at 43% of breached organizations, and 92% of AI-related breaches at organizations with no AI access controls; the average breach now costs a record $4.99 million2.
 
 The losses trace back to people and process gaps, and those have known fixes, most of them managed services a 20 to 500 person business can buy today.
 
@@ -20,13 +20,13 @@ Four services where AI changes the result, and what to require in each.
 | Service | What AI adds | What to require |
 | --- | --- | --- |
 | Managed EDR with a SOC (MDR) | Flags behavior that signature tools miss: a 3 am login from a new country, a script quietly encrypting files | A human SOC behind the alerts, 24/7, with a written response time and authority to isolate a device |
-| AI email security | Reads tone, context and sender history to catch invoice fraud and executive impersonation that pass spam filters | Finance and executive mailboxes first, plus a callback rule: voice phishing was the second most common way in during 2025 [(Mandiant M-Trends 2026)](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf) |
-| Identity and zero trust | Risk-based sign-in that steps up verification when something looks off | Phishing-resistant MFA for admins and finance. Adversary-in-the-middle phishing and token theft more than doubled in the first half of 2026, and push-notification MFA does not stop it [(Microsoft Digital Defense Report 2026)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf) |
+| AI email security | Reads tone, context and sender history to catch invoice fraud and executive impersonation that pass spam filters | Finance and executive mailboxes first, plus a callback rule: voice phishing was the second most common way in during 20253 |
+| Identity and zero trust | Risk-based sign-in that steps up verification when something looks off | Phishing-resistant MFA for admins and finance. Adversary-in-the-middle phishing and token theft more than doubled in the first half of 2026, and push-notification MFA does not stop it4 |
 | SOC-as-a-service | Correlates endpoint, email, identity and network so one person sees the whole attack | Coverage for the tools you already own, with any replacement on your schedule |
 
 ## Side two: security for the AI your team uses
 
-Verizon's 2026 DBIR found 45% of employees are now regular AI users on company devices, up from 15% a year earlier, 67% of them through personal accounts the company cannot see [(Verizon 2026 DBIR)](https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf). Blocking pushes use underground; governing it keeps the data in view. Five controls:
+Verizon's 2026 DBIR found 45% of employees are now regular AI users on company devices, up from 15% a year earlier, 67% of them through personal accounts the company cannot see5. Blocking pushes use underground; governing it keeps the data in view. Five controls:
 
 1. **Discovery.** Which AI tools are in use and what data goes into them, from network and browser telemetry, before any policy.
 2. **One approved workspace.** Behind your single sign-on, with audit logs, so the approved path is the easy path.
@@ -36,7 +36,7 @@ Verizon's 2026 DBIR found 45% of employees are now regular AI users on company d
 
 ## Agentic AI cybersecurity: how to buy it without the hype
 
-Many vendors now sell "agentic" features: AI agents that triage alerts, investigate across your logs, isolate a laptop or reset a risky credential without waiting for a person. The case for them is speed. CrowdStrike measured average time from first access to lateral movement at 29 minutes in 2025, fastest case 27 seconds [(CrowdStrike 2026 Global Threat Report)](https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/); Mandiant found the hand-off from initial access broker to ransomware crew collapsed to 22 seconds [(Mandiant)](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf). No human-only SOC answers in that window.
+Many vendors now sell "agentic" features: AI agents that triage alerts, investigate across your logs, isolate a laptop or reset a risky credential without waiting for a person. The case for them is speed. CrowdStrike measured average time from first access to lateral movement at 29 minutes in 2025, fastest case 27 seconds6; Mandiant found the hand-off from initial access broker to ransomware crew collapsed to 22 seconds7. No human-only SOC answers in that window.
 
 Ask three things of any agentic offer:
 
@@ -52,13 +52,13 @@ Every AI agent, mobile app, payment integration and partner connection reaches y
 
 ## What fits by business size
 
-**Managed EDR with someone watching it is the floor at every size, including a five-person office.** Cyber insurers now ask for MFA on external and admin access and EDR on every endpoint before they bind or renew [(The Register, Nov 2026)](https://theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325), and some give better terms when the EDR is managed [(Kaseya)](https://www.kaseya.com/blog/cyber-insurance-guide/). Size cuts against you: only 34% of organizations with 100 to 250 people stopped a ransomware attack before encryption or extortion, against 46% at 3,001 to 5,000, and 79% of attacks started with a compromised identity [(Sophos, State of Ransomware 2026)](https://www.sophos.com/en-us/press/press-releases/2026/07/79-percent-ransomware-attacks-originate-from-compromised-identities).
+**MDR, meaning EDR on every device with a 24/7 team watching the alerts, is the floor at every size, including a five-person office.** Cyber insurers now ask for MFA on external and admin access and EDR on every endpoint before they bind or renew8, and some give better terms when the EDR is managed9. Size cuts against you: only 34% of organizations with 100 to 250 people stopped a ransomware attack before encryption or extortion, against 46% at 3,001 to 5,000, and 79% of attacks started with a compromised identity10.
 
 | Business | Start here | Add next |
 | --- | --- | --- |
-| 1 to 49 people | Managed EDR with a SOC, AI email security on every mailbox, MFA everywhere | An approved AI workspace and a one-page policy |
-| 50 to 499 people | Everything above, plus identity with conditional access and DLP covering AI tools | Shadow AI discovery, API security on customer-facing apps, vCISO oversight, incident response retainer |
-| 500+ or regulated | SOC-as-a-service across all signals, agentic triage and response with approval gates, formal AI governance with access controls on models and agents | API discovery and runtime protection, private AI hosting for sensitive data, compliance mapping (HIPAA, PCI, SOC 2) |
+| 1 to 49 people | MDR (EDR on every device, watched 24/7 by a SOC), AI email security on every mailbox, MFA everywhere | An approved AI workspace and a one-page policy |
+| 50 to 499 people | MDR as above, plus identity with conditional access and DLP covering AI tools | Shadow AI discovery, API security on customer-facing apps, vCISO oversight, incident response retainer |
+| 500+ or regulated | MDR extended across endpoint, identity, email and cloud (often sold as XDR or MXDR), agentic triage and response with approval gates, formal AI governance with access controls on models and agents | API discovery and runtime protection, private AI hosting for sensitive data, compliance mapping (HIPAA, PCI, SOC 2) |
 
 **Know your row? We will bring back bids for it.** [Get a security quote →](https://www.americanglobalit.com/#contact)
 
@@ -97,15 +97,17 @@ We map what you have, write the requirements, and bring back options from the pr
 
 [Get a security quote](https://www.americanglobalit.com/#contact)   [Request an AI readiness review](https://www.americanglobalit.com/#contact)
 
-## Reports this page draws on
+## Sources
 
-- FBI Internet Crime Complaint Center, 2025 Internet Crime Report (April 2026)
-- IBM and Ponemon Institute, Cost of a Data Breach Report 2026 (July 2026)
-- Verizon, 2026 Data Breach Investigations Report (May 2026)
-- CrowdStrike, 2026 Global Threat Report (February 2026)
-- Google Mandiant, M-Trends 2026 (April 2026)
-- Microsoft, Digital Defense Report 2026 (October 2026)
-- Sophos, State of Ransomware 2026 (July 2026)
-- Cyber insurance control requirements as reported by The Register (November 2026) and Kaseya (2026)
+1. FBI Internet Crime Complaint Center, 2025 Internet Crime Report (April 2026): [www.ic3.gov](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)
+2. IBM and Ponemon Institute, Cost of a Data Breach Report 2026 (July 2026): [newsroom.ibm.com](https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average)
+3. Google Mandiant, M-Trends 2026 executive edition (April 2026): [services.google.com](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf)
+4. Microsoft Digital Defense Report 2026 (October 2026): [cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf)
+5. Verizon, 2026 Data Breach Investigations Report executive summary (May 2026): [www.verizon.com](https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf)
+6. CrowdStrike, 2026 Global Threat Report (February 2026): [www.crowdstrike.com](https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/)
+7. Google Mandiant, M-Trends 2026 (hand-off time finding): [services.google.com](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf)
+8. The Register, cyber insurers now want proof you can recover (November 2026): [theregister.com](https://theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325)
+9. Kaseya, cyber insurance guide (2026): [www.kaseya.com](https://www.kaseya.com/blog/cyber-insurance-guide/)
+10. Sophos, State of Ransomware 2026 press release (July 2026): [www.sophos.com](https://www.sophos.com/en-us/press/press-releases/2026/07/79-percent-ransomware-attacks-originate-from-compromised-identities)
 
 Statistics are as published by the sources linked above and change with each annual report. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
