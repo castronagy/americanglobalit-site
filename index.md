@@ -8,13 +8,12 @@ Independent advisors for AI, data center solutions, cybersecurity, cloud, connec
 
 Get a Quote · [Book a Consultation](https://calendar.app.google/61kEGv56o4iugtFS7)
 
-Engineer-led advice, zero fees. The provider you choose pays us.
+Engineer-led advice, zero fees. The provider you choose pays us. [How we get paid →](how-we-get-paid)
 
 **500+** Technology providers
 
-**$0** Cost to you for advisory
-
-**~100 yrs** Combined carrier and IT experience
+[**$0** Cost to you for advisory →](how-we-get-paid)
+[**~100 yrs** Combined carrier and IT experience →](how-we-get-paid#team)
 
 **One** Point of contact
 
@@ -242,7 +241,7 @@ Get competing quotes before you sign. It costs nothing to compare.
 
 Get Competing Quotes
 
-[How the comparison works →](business-internet-quotes)   [Free bill review →](bill-review)
+[How the comparison works →](business-internet-quotes)   [Free bill review →](bill-review)   [Example engagement →](bill-review#example)
 
 Our Advantage
 
@@ -255,16 +254,18 @@ Our Advantage
 **The bottom line:** Our loyalty is to you, not the carrier.
 
 - Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers, at no cost to you.
-- The provider you choose pays us. You never get an invoice from us. [How we get paid →](how-we-get-paid)
+- The provider you choose pays us. You never get an invoice from us.
 - No carrier quotas. No hidden incentives. Ever.
 - Access to every provider in the market.
 - A long-term advisor, not a revolving door of reps.
+
+[How we get paid](how-we-get-paid)[See an example engagement →](bill-review#example)
 
 **$0**
 
 In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.
 
-[See an example engagement →](bill-review#example)
+[Read how the money flows →](how-we-get-paid)
 
 Our Team
 
@@ -358,7 +359,7 @@ Ready to Simplify
 
 Two minutes. An advisor replies by email.
 
-- No cost to you, ever
+- No cost to you, ever ([how we get paid](how-we-get-paid))
 - Competitive bids across 500+ providers
 - Contract and renewal second opinion
 - AI readiness and security review
@@ -402,7 +403,7 @@ FAQ
 
 ### What does it cost to work with you?
 
-Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.
+Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us. [How we get paid →](how-we-get-paid)
 
 ### If providers pay you, how do you stay unbiased?
 

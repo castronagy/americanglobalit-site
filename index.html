@@ -216,7 +216,7 @@ html.gta .gv{display:block}html.gta #gl,html.gta #vccv{visibility:hidden}
 @media(max-width:600px){#gtaToggle span{display:none}}
 html.gta .stage::before{background:linear-gradient(to right,rgba(8,10,20,.62),rgba(8,10,20,.36) 36%,rgba(8,10,20,0) 64%),linear-gradient(to top,rgba(8,10,20,.35),rgba(8,10,20,0) 28%)}
 html.gta .copy h1,html.gta .copy h2{color:#fff;text-shadow:0 2px 28px rgba(0,0,0,.35)}html.gta .copy h1 span,html.gta .copy h2 span{color:#7aaaff;text-shadow:0 2px 28px rgba(0,0,0,.35)}
-html.gta .copy .k{color:#a9c8ff}html.gta .copy .lede{color:rgba(255,255,255,.93);text-shadow:0 1px 14px rgba(0,0,0,.5)}html.gta .trust{color:rgba(255,255,255,.78)}
+html.gta .copy .k{color:#a9c8ff}html.gta .copy .lede{color:rgba(255,255,255,.93);text-shadow:0 1px 14px rgba(0,0,0,.5)}html.gta .trust{color:rgba(255,255,255,.78)}.trust a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 html.gta .btn.consultation{background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.65);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}html.gta .btn.consultation:hover{background:rgba(255,255,255,.22)}
 html.gta .cue{color:rgba(255,255,255,.85)}
 html.gta #gvHero{animation:hdrift 20s ease-in-out infinite alternate;transform-origin:62% 55%}@keyframes hdrift{from{transform:scale(1.01)}to{transform:scale(1.04) translate3d(-.5%,0,0)}}@media(prefers-reduced-motion:reduce){html.gta #gvHero{animation:none}}
@@ -261,7 +261,7 @@ html.gta .tstage::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 <h1>Carrier Agnostic.<br><span>Client First.</span></h1>
 <p class="lede">Independent advisors for AI, data center solutions, cybersecurity, cloud, connectivity, managed LEO satellite &amp; voice.</p>
 <div class="ctas"><a class="btn" href="#contact">Get a Quote</a><a class="btn consultation" href="https://calendar.app.google/61kEGv56o4iugtFS7">Book a Consultation</a></div>
-<p class="trust">Engineer-led advice, zero fees. The provider you choose pays us.</p>
+<p class="trust">Engineer-led advice, zero fees. The provider you choose pays us. <a href="how-we-get-paid">How we get paid →</a></p>
 </div>
 <div class="copy alt" id="c2" hidden>
 <p class="k">AI readiness</p>
@@ -275,15 +275,15 @@ html.gta .tstage::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 
 <style>
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line)}
-.stats div{padding:28px max(2vw,16px);border-left:1px solid var(--line)}.stats div:first-child{border-left:0}
+.stats div,.stats a{padding:28px max(2vw,16px);border-left:1px solid var(--line)}.stats a{display:block;text-decoration:none;transition:background .2s}.stats a:hover{background:var(--alt)}.stats div:first-child{border-left:0}
 .stats b{display:block;font:800 clamp(28px,3.2vw,40px)/1.1 'Cabinet Grotesk',Sora,sans-serif;color:var(--blue)}
 .stats span{color:var(--ink2);font-size:15px}
-@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>:nth-child(3){border-left:0}.stats>:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
 <section class="stats wrap rv" aria-label="At a glance">
 <div><b>500+</b><span>Technology providers</span></div>
-<div><b>$0</b><span>Cost to you for advisory</span></div>
-<div><b>~100 yrs</b><span>Combined carrier and IT experience</span></div>
+<a href="how-we-get-paid"><b>$0</b><span>Cost to you for advisory →</span></a>
+<a href="how-we-get-paid#team"><b>~100 yrs</b><span>Combined carrier and IT experience →</span></a>
 <div><b>One</b><span>Point of contact</span></div>
 </section>
 
@@ -425,7 +425,7 @@ html.gta .tstage::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:36px max(5vw,18px)}
 .strip h3{font-size:clamp(22px,2.6vw,30px)}.strip p{opacity:.92;margin-top:4px}.strip .btn{background:#fff;color:var(--ink)}.strip .btn:hover{background:var(--dark);color:#fff}
 </style>
-<section class="strip" aria-label="Quote prompt"><div class="wrap"><div><h3>Contract renewing this year?</h3><p>Get competing quotes before you sign. It costs nothing to compare.</p></div><a class="btn" href="#contact" data-need="Competitive quotes / bid">Get Competing Quotes</a><p style="margin:10px 0 0;font-size:14px"><a href="business-internet-quotes" style="color:var(--blue);font-weight:700;text-decoration:none">How the comparison works →</a> &nbsp; <a href="bill-review" style="color:var(--blue);font-weight:700;text-decoration:none">Free bill review →</a></p></div></section>
+<section class="strip" aria-label="Quote prompt"><div class="wrap"><div><h3>Contract renewing this year?</h3><p>Get competing quotes before you sign. It costs nothing to compare.</p></div><a class="btn" href="#contact" data-need="Competitive quotes / bid">Get Competing Quotes</a><p style="margin:10px 0 0;font-size:14px"><a href="business-internet-quotes" style="color:var(--blue);font-weight:700;text-decoration:none">How the comparison works →</a> &nbsp; <a href="bill-review" style="color:var(--blue);font-weight:700;text-decoration:none">Free bill review →</a> &nbsp; <a href="bill-review#example" style="color:var(--blue);font-weight:700;text-decoration:none">Example engagement →</a></p></div></section>
 
 <style>
 .why{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,64px);align-items:center}
@@ -445,9 +445,10 @@ html.gta .tstage::after{content:"";position:absolute;inset:0;z-index:1;pointer-e
 <p class="ax"><b>Why it matters:</b> Carrier reps come and go. When yours leaves, your account restarts: new relationship, new learning curve, same contract.</p>
 <p class="ax"><b>Our edge:</b> Careers inside the largest carriers. We know how they price, where margins live and where corners get cut.</p>
 <p class="ax"><b>The bottom line:</b> Our loyalty is to you, not the carrier.</p>
-<ul><li>Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers, at no cost to you.</li><li>The provider you choose pays us. You never get an invoice from us. <a href="how-we-get-paid" style="color:var(--blue);font-weight:700;text-decoration:none">How we get paid →</a></li><li>No carrier quotas. No hidden incentives. Ever.</li><li>Access to every provider in the market.</li><li>A long-term advisor, not a revolving door of reps.</li></ul>
+<ul><li>Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers, at no cost to you.</li><li>The provider you choose pays us. You never get an invoice from us.</li><li>No carrier quotas. No hidden incentives. Ever.</li><li>Access to every provider in the market.</li><li>A long-term advisor, not a revolving door of reps.</li></ul>
+<div class="ai-ctas" style="margin-top:22px"><a class="btn" href="how-we-get-paid">How we get paid</a><a class="tl" href="bill-review#example">See an example engagement →</a></div>
 </div>
-<div class="big rv"><b>$0</b><p>In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.</p><p style="margin-top:12px"><a href="bill-review#example" style="color:var(--blue);font-weight:700;text-decoration:none">See an example engagement →</a></p></div>
+<div class="big rv"><b>$0</b><p>In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.</p><p style="margin-top:12px"><a href="how-we-get-paid" style="color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px">Read how the money flows →</a></p></div>
 </div>
 </section>
 
@@ -548,7 +549,7 @@ textarea{min-height:96px;resize:vertical}.hp{position:absolute;left:-9999px}
 <p class="k" style="color:#6E9BFF">Ready to Simplify</p>
 <h2>Quotes, a bill review <span>or an AI plan.</span></h2>
 <p class="lead">Two minutes. An advisor replies by email.</p>
-<ul><li>No cost to you, ever</li><li>Competitive bids across 500+ providers</li><li>Contract and renewal second opinion</li><li>AI readiness and security review</li><li>Small business to enterprise</li></ul>
+<ul><li>No cost to you, ever (<a href="how-we-get-paid" style="color:#fff">how we get paid</a>)</li><li>Competitive bids across 500+ providers</li><li>Contract and renewal second opinion</li><li>AI readiness and security review</li><li>Small business to enterprise</li></ul>
 <p style="margin-top:24px;color:#CBD5E1">Prefer to talk? <a href="https://calendar.app.google/61kEGv56o4iugtFS7" style="color:#fff">Book a consultation</a> or email solutions@americanglobalit.com</p>
 </div>
 <div class="fw rv">
@@ -627,7 +628,7 @@ textarea{min-height:96px;resize:vertical}.hp{position:absolute;left:-9999px}
 <section id="faq" class="band wrap">
 <div class="rv"><p class="k">FAQ</p><h2>Straight answers.</h2></div>
 <div class="faq rv">
-<details open><summary>What does it cost to work with you?</summary><p>Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.</p></details>
+<details open><summary>What does it cost to work with you?</summary><p>Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us. <a href="how-we-get-paid" style="color:var(--blue);font-weight:700;text-decoration:none">How we get paid →</a></p></details>
 <details><summary>If providers pay you, how do you stay unbiased?</summary><p>We carry no quotas and no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.</p></details>
 <details><summary>Who do you work for?</summary><p>You. We are carrier agnostic with no quotas, and our loyalty is to you, the customer.</p></details>
 <details><summary>What is managed LEO satellite internet?</summary><p>Internet delivered by low Earth orbit (LEO) satellites, which orbit far closer than traditional satellites, so latency is low enough for voice, video and cloud apps. We source it and have it fully managed for you: hardware, install, monitoring, SD-WAN failover and support, as primary or backup internet for any site.</p></details>
