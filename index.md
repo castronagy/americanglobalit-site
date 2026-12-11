@@ -14,7 +14,7 @@ Engineer-led advice, zero fees. The provider you choose pays us.
 
 **$0** Cost to you for advisory
 
-**1–100+** Locations supported
+**~100 yrs** Combined carrier and IT experience
 
 **One** Point of contact
 
@@ -46,7 +46,7 @@ When off-the-shelf won't do, we build around how you work.
 - Automations connected to your CRM and tools
 - Built and supported by specialists
 
-Request an AI Readiness Review [AI cybersecurity services →](https://www.americanglobalit.com/ai-cybersecurity)
+[Take the 2-minute AI readiness assessment](ai-readiness) Request a readiness review → [AI cybersecurity →](ai-cybersecurity)
 
 The Problem
 
@@ -104,7 +104,7 @@ Network · Internet · Voice · Mobility
 - 4G/5G, mobile devices & POTS replacement
 - In-building DAS & neutral-host DAS
 
-[Compare network quotes →](https://www.americanglobalit.com/business-internet-quotes)
+[Compare network quotes →](business-internet-quotes)
 
 Featured: Managed LEO
 
@@ -179,7 +179,7 @@ End-to-end protection across users, networks, data, and compliance frameworks.
 - Incident response & recovery
 - Governance, risk & compliance (GRC)
 
-[AI cybersecurity, agentic SOC and API security →](https://www.americanglobalit.com/ai-cybersecurity)
+[AI cybersecurity, agentic SOC and API security →](ai-cybersecurity)
 
 **05 / 08**
 
@@ -242,7 +242,7 @@ Get competing quotes before you sign. It costs nothing to compare.
 
 Get Competing Quotes
 
-[How the comparison works →](https://www.americanglobalit.com/business-internet-quotes)   [Free bill review →](https://www.americanglobalit.com/bill-review)
+[How the comparison works →](business-internet-quotes)   [Free bill review →](bill-review)
 
 Our Advantage
 
@@ -254,8 +254,8 @@ Our Advantage
 
 **The bottom line:** Our loyalty is to you, not the carrier.
 
-- Engineers who built careers inside the largest carriers, at no cost to you.
-- The provider you choose pays us. You never get an invoice from us.
+- Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers, at no cost to you.
+- The provider you choose pays us. You never get an invoice from us. [How we get paid →](how-we-get-paid)
 - No carrier quotas. No hidden incentives. Ever.
 - Access to every provider in the market.
 - A long-term advisor, not a revolving door of reps.
@@ -263,6 +263,8 @@ Our Advantage
 **$0**
 
 In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.
+
+[See an example engagement →](bill-review#example)
 
 Our Team
 
@@ -368,15 +370,15 @@ Insights
 
 ## Straight answers, every other week.
 
-Short, sourced guides on the decisions South Florida businesses make about internet, phones, security and AI. New article every other Tuesday. [All articles →](https://www.americanglobalit.com/insights/)
+Short, sourced guides on the decisions South Florida businesses make about internet, phones, security and AI. New article every other Tuesday. [All articles →](insights/)
 
 December 9, 2026
 
-### [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
+### [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](insights/satellite-backup-south-florida-office.html)
 
 What you can order today, how each plan works, and a six-point checklist before you put a dish on the roof.
 
-[Read the article →](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
+[Read the article →](insights/satellite-backup-south-florida-office.html)
 
 Coming Dec 23
 
@@ -392,7 +394,7 @@ Coming Jan 6
 
 Auto-renew clauses, rate steps and exit terms, and the order to read them in.
 
-[Start a free bill review →](https://www.americanglobalit.com/bill-review)
+[Start a free bill review →](bill-review)
 
 FAQ
 

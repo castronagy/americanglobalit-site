@@ -1,7 +1,8 @@
 # Free Telecom Bill Review
 
-[Home](https://www.americanglobalit.com/) · Free telecom bill review · Updated December 9, 2026
+[Home](https://www.americanglobalit.com/index.html) · Free telecom bill review · Updated December 9, 2026
 
+## Free telecom bill review: find what you are overpaying for internet and phone
 
 **Send us one month of internet, phone and mobile bills and we send back a one-page list of what to dispute, cancel or rebid, at no cost to you.** Most business telecom bills carry charges nobody approved on purpose; the review finds them and we do the legwork if you want it done.
 
@@ -40,6 +41,18 @@ Telecom bills are built to be skimmed, not read. Promotional rates expire, lines
 - Nobody in the company has read the bill line by line in the last year.
 
 Related: [compare business internet quotes](https://www.americanglobalit.com/business-internet-quotes), and our guide to [satellite backup for a South Florida office](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office).
+
+## An example engagement (illustrative)
+
+**This is a composite example, not a named client.** The numbers are typical of what a review turns up, shown so you can see the work product before you send anything.
+
+**The company.** A medical group with six offices across Broward and Palm Beach, about 180 staff, two internet carriers, a phone system bought in 2019, and three contracts ending on three different dates.
+
+**What the review found.** Two internet lines still billing for an office that closed; a promotional rate that expired fourteen months earlier; equipment rental on phones the practice already owned; a fax line nobody could trace; and an auto-renewal that would have locked the main circuit for another 36 months at the old price.
+
+**What happened next.** The closed-office lines and the fax line were cancelled, the equipment rental was disputed, and the main circuit went out for competing bids before the renewal date. The practice kept its phone system and changed one carrier. Its monthly telecom spend went down, and every dollar of that stayed with the practice: no fee from us, and the new carrier pays us.
+
+**What you would get.** A one-page findings sheet (charge, why it is wrong, what to do, who does it), a comparison of bids where a rebid makes sense, and an advisor who handles the disputes and the paperwork if you want it handled.
 
 ## Frequently asked
 
