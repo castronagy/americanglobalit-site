@@ -46,7 +46,7 @@ When off-the-shelf won't do, we build around how you work.
 - Automations connected to your CRM and tools
 - Built and supported by specialists
 
-[Take the 2-minute AI readiness assessment](ai-readiness) Request a readiness review → [AI cybersecurity →](ai-cybersecurity)
+[Take the 2-minute AI readiness assessment](ai-readiness)Request a readiness review →[AI cybersecurity →](ai-cybersecurity)
 
 The Problem
 
