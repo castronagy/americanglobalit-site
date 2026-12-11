@@ -1,0 +1,51 @@
+import re, sys
+OUT = sys.argv[1] if len(sys.argv) > 1 else '/tmp/md/'
+from bs4 import BeautifulSoup
+from markdownify import markdownify as md
+
+def convert(path, title):
+    s = open(path, encoding='utf-8').read()
+    soup = BeautifulSoup(s, 'html.parser')
+    main = soup.find('main') or soup.body
+    for t in main.find_all(['style', 'script', 'svg', 'canvas', 'form', 'button', 'noscript', 'picture', 'video', 'img', 'input', 'select', 'textarea']):
+        t.decompose()
+    for t in main.find_all(attrs={'aria-hidden': 'true'}):
+        t.decompose()
+    for t in main.find_all(attrs={'hidden': True}):
+        t.decompose()
+    for t in main.find_all(class_=['cue', 'draft', 'skip']):
+        t.decompose()
+    for t in main.find_all('summary'):
+        t.name = 'h3'
+    out = md(str(main), heading_style='ATX', bullets='-', strip=['span'])
+    out = re.sub(r'\[([^\]]*)\]\(#[^)]*\)', r'\1', out)          # drop in-page anchors, keep text
+    out = re.sub(r'\(\.\./([a-z]+)\.html\)', lambda m: '(https://www.americanglobalit.com/%s.html)' % m.group(1), out)
+    out = re.sub(r'\(([a-z]+)\.html\)', lambda m: '(https://www.americanglobalit.com/%s.html)' % m.group(1), out)
+    out = re.sub(r'[ \t]+\n', '\n', out)
+    out = re.sub(r'\n{3,}', '\n\n', out).strip()
+    out = out.replace('—', ', ')
+    out = re.sub(r'(?<![*\w])(\*\*[^*\n]+?\*\*)(?=[A-Za-z0-9])', r'\1 ', out)
+    out = out.replace('Get a Quote[Book a Consultation]', 'Get a Quote · [Book a Consultation]')
+    out = re.sub(r'\n(Managed AI workspaceCustom AI builds|Scroll to tour the city\.)\n', '\n', out)
+    out = re.sub(r'\n{3,}', '\n\n', out)
+    if out.startswith('# '):
+        return out + '\n'
+    out = re.sub(r'^# ', '## ', out, flags=re.M)
+    return '# ' + title + '\n\n' + out + '\n'
+
+for path, title, dest in [
+    ('index.html', 'American Global IT Consultants: Carrier-Agnostic IT Advisor', 'index.md'),
+    ('privacy.html', 'Privacy Policy', 'privacy.md'),
+    ('terms.html', 'Terms of Use', 'terms.md'),
+    ('accessibility.html', 'Accessibility Statement', 'accessibility.md'),
+    ('ai-readiness.html', 'AI Readiness Assessment', 'ai-readiness.md'),
+    ('quote.html', 'Get a Quote', 'quote.md'),
+    ('business-internet-quotes.html', 'Business Internet Quotes', 'business-internet-quotes.md'),
+    ('bill-review.html', 'Free Telecom Bill Review', 'bill-review.md'),
+    ('how-we-get-paid.html', 'How We Get Paid', 'how-we-get-paid.md'),
+    ('ai-cybersecurity.html', 'AI Cybersecurity for South Florida Businesses', 'ai-cybersecurity.md'),
+    ('insights/satellite-backup-south-florida-office.html', 'Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?', 'insights/satellite-backup-south-florida-office.md'),
+]:
+    txt = convert(path, title)
+    open(OUT + dest, 'w').write(txt)
+    print(dest, len(txt.split()), 'words')
