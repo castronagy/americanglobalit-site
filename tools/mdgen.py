@@ -44,6 +44,8 @@ for path, title, dest in [
     ('bill-review.html', 'Free Telecom Bill Review', 'bill-review.md'),
     ('how-we-get-paid.html', 'How We Get Paid', 'how-we-get-paid.md'),
     ('ai-cybersecurity.html', 'AI Cybersecurity for South Florida Businesses', 'ai-cybersecurity.md'),
+    ('business-internet-fort-lauderdale.html', 'Business Internet in Fort Lauderdale', 'business-internet-fort-lauderdale.md'),
+    ('managed-leo-miami.html', 'Managed LEO Satellite Internet in Miami', 'managed-leo-miami.md'),
     ('insights/satellite-backup-south-florida-office.html', 'Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?', 'insights/satellite-backup-south-florida-office.md'),
 ]:
     txt = convert(path, title)
