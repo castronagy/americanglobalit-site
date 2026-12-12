@@ -34,10 +34,10 @@
   var LINK_RE = /(https:\/\/calendar\.app\.google\/61kEGv56o4iugtFS7|\(786\) 396-4234|(?<![\w./])\/(?:quote|ai-readiness|bill-review|business-internet-quotes|how-we-get-paid|managed-leo-miami|business-internet-fort-lauderdale|ai-cybersecurity|insights\/)(?![\w-]))/g;
 
   var SAMPLES = {
-    'AI readiness check': 'An AI readiness check looks at which AI tools your team already uses, who can reach company data, and the policies and controls you need before rolling anything out. It is free and ends with a first use case worth doing. How many people on your team use AI tools today? You can start at /ai-readiness.',
     'Safe AI for staff': 'Most teams already use public AI tools, often with company data in them. A governed AI workspace gives staff the AI they want, with access controls, data protection and a clear acceptable use policy. Want to start with a free AI readiness check at /ai-readiness?',
-    'Phone system quotes': 'We compare cloud phone systems from many providers, match features like call routing, Teams calling and AI receptionists to how you work, and get you competing quotes at no cost. How many users and locations do you have?',
-    'Managed LEO': 'Managed LEO satellite gives you low latency internet as primary or backup service, with hardware, install, monitoring and support handled. Fixed sites and vehicles are typical, and boats near the coast are possible. Is this for backup at an office, or for a site without fiber?'
+    'AI readiness check': 'An AI readiness check looks at which AI tools your team already uses, who can reach company data, and the policies and controls you need before rolling anything out. It is free and ends with a first use case worth doing. How many people on your team use AI tools today? You can start at /ai-readiness.',
+    'Lower my IT bills': 'We review your phone, internet and IT contracts at no cost, flag charges and renewal terms working against you, and get competing quotes before you sign again. When does your current contract renew? You can start at /bill-review.',
+    'Satellite internet': 'Managed LEO satellite gives a business low latency internet as primary or backup service, with hardware, install, monitoring and support handled. Fixed sites and vehicles are typical, and boats near the coast are possible. Is this for backup at an office, or for a site without fiber? More at /managed-leo-miami.'
   };
 
   var CSS = [
