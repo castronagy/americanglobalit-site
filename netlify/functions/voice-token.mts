@@ -1,9 +1,11 @@
 /**
  * Mints a short-lived xAI ephemeral client secret for the browser voice agent.
  * The browser never holds XAI_API_KEY; this endpoint is the only place it is read.
+ * Only pages on this site may call it (see ../lib/origin.mjs), and calls are rate limited.
  */
 
-import type { Config } from '@netlify/functions';
+import type { Config, Context } from '@netlify/functions';
+import { isAllowedOrigin } from '../lib/origin.mjs';
 
 const XAI_CLIENT_SECRETS_URL = 'https://api.x.ai/v1/realtime/client_secrets';
 const TOKEN_TTL_SECONDS = 300;
@@ -33,31 +35,18 @@ function extractExpiry(payload: unknown): number | null {
   return typeof raw === 'number' ? raw : null;
 }
 
-function isAllowedOrigin(req: Request): boolean {
-  const origin = req.headers.get('origin');
-  if (!origin) return true;
-  try {
-    const originHost = new URL(origin).host;
-    const selfHost = new URL(req.url).host;
-    if (originHost === selfHost) return true;
-    return originHost.endsWith('.netlify.app');
-  } catch {
-    return false;
-  }
-}
-
-export default async (req: Request) => {
+export default async (req: Request, context: Context) => {
   if (req.method !== 'POST') {
     return Response.json({ error: 'Method not allowed' }, { status: 405 });
   }
-  if (!isAllowedOrigin(req)) {
+  if (!isAllowedOrigin(req, context)) {
     return Response.json({ error: 'Forbidden' }, { status: 403 });
   }
   const apiKey = process.env.XAI_API_KEY;
   if (!apiKey) {
     console.error('voice-token: XAI_API_KEY is not configured');
     return Response.json(
-      { error: 'not_configured', message: 'The voice agent is not configured yet. Set the XAI_API_KEY environment variable.' },
+      { error: 'not_configured', message: 'Voice is not available right now.' },
       { status: 503 },
     );
   }
@@ -97,4 +86,5 @@ export default async (req: Request) => {
 
 export const config: Config = {
   path: '/api/voice-token',
+  rateLimit: { windowLimit: 5, windowSize: 60, aggregateBy: ['ip', 'domain'] },
 };
