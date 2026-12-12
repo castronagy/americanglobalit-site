@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: December 8, 2026.
+Effective date: December 12, 2026.
 
 American Global IT Consultants ("AGIT," "we," "us") runs americanglobalit.com. This policy explains what we collect, why, and the choices you have.
 
@@ -10,6 +10,8 @@ American Global IT Consultants ("AGIT," "we," "us") runs americanglobalit.com. T
 
 **Information collected automatically.** Our hosting provider records standard server data such as IP address, browser type and pages requested, for security and reliability. We also use Google Analytics to count visits and see which pages are read; it sets first-party analytics cookies, and we have turned off its advertising features (Google Signals and ad personalization). This site does not use advertising cookies or cross-site tracking. You can opt out of Google Analytics with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
+**Site assistant.** If you type a question into the "What do you need?" box on our homepage, your messages are sent to an AI service provider that writes the replies. Please do not share account numbers, passwords or ID numbers there; long card-style and Social Security-style numbers are removed before a message is sent. We do not store chat transcripts on our website, and the conversation clears when you close the tab. The provider may keep messages for a limited time under its own terms. To reach a person, use the quote form, the booking link or the phone number.
+
 ## How we use it
 
 - To respond to your request and prepare quotes, reviews and recommendations.
@@ -18,7 +20,7 @@ American Global IT Consultants ("AGIT," "we," "us") runs americanglobalit.com. T
 
 ## How we share it
 
-We share your information only as needed to do what you asked: with technology providers and our technology services distributor when you request quotes, and with service providers that help us run the site (such as website hosting and form processing). We do not sell your personal information.
+We share your information only as needed to do what you asked: with technology providers and our technology services distributor when you request quotes, and with service providers that help us run the site (such as website hosting, form processing and the site assistant). We do not sell your personal information.
 
 ## Cookies and Do Not Track
 
