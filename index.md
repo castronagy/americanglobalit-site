@@ -2,28 +2,27 @@
 
 South Florida · Northeast · SoCal · Worldwide
 
-## Carrier Agnostic. Client First.
+## Carrier agnostic. Client first.
 
-Independent advisors for AI, data center solutions, cybersecurity, cloud, connectivity, managed LEO satellite & voice.
+AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice. One advisor across 500+ providers.
 
-Get a Quote · [Book a Consultation](https://calendar.app.google/61kEGv56o4iugtFS7)
-
-Engineer-led advice, zero fees. The provider you choose pays us. [How we get paid →](how-we-get-paid)
+Engineer-led advice, zero fees. The provider you choose pays us. [How we get paid](https://www.americanglobalit.com/how-we-get-paid)
 
 **500+** Technology providers
 
-[**$0** Cost to you for advisory →](how-we-get-paid)
-[**~100 yrs** Combined carrier and IT experience →](how-we-get-paid#team)
+**$0** Cost to you for advisory
+
+**~100 yrs** Combined carrier and IT experience
 
 **One** Point of contact
 
-AI Management & Security
-
 ## AI your whole team can use, safely.
 
-**The big picture:** Your people already use public AI tools, often before IT has policies, controls or visibility.
+Your people already use public AI tools, often before IT has policies, controls or visibility. Shadow AI leaks data. A governed workspace stops it without slowing anyone down.
 
-**Why it matters:** Shadow AI leaks data. A governed workspace stops it without slowing anyone down.
+[Take the 2-minute AI readiness assessment](https://www.americanglobalit.com/ai-readiness)
+
+Request a readiness review · [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity)
 
 ### Managed AI workspace
 
@@ -45,115 +44,34 @@ When off-the-shelf won't do, we build around how you work.
 - Automations connected to your CRM and tools
 - Built and supported by specialists
 
-[Take the 2-minute AI readiness assessment](ai-readiness)Request a readiness review →[AI cybersecurity →](ai-cybersecurity)
-
-The Problem
-
-## Complex environments have a simple fix.
-
-Too many vendors, contracts and conversations. We turn them into one accountable relationship.
-
-### Too many vendors and no single owner.
-
-We bring it together and stay responsible end to end.
-
-### Growth outpaces your infrastructure.
-
-New sites, remote teams and AI expose weak links fast. We close the gaps.
-
-### Critical decisions buried in noise.
-
-Every pitch sounds the same. We compare objectively and match what you actually need.
-
-What We Do
-
-### One advisor for your whole stack.
-
-AI, security, network and satellite, sourced and managed for you.
-
-AI & Data Center
-
-### Govern AI and host it where it's safe.
-
-- Managed AI workspace and custom AI builds
-- Private AI hosting & GPU infrastructure
-- Data center, colocation & public cloud
-- Cloud migration & managed IT
-
-Get an AI readiness review →
-
-Cybersecurity
-
-### Stop threats before they cost you.
-
-- EDR & MDR with a 24/7 SOC
-- Zero Trust, identity & access
-- Managed firewall
-- Incident response, vCISO & compliance
-
-Get a security quote →
-
-Network · Internet · Voice · Mobility
-
-### Every site connected, every call answered.
-
-- Fiber, broadband & dedicated internet
-- SD-WAN & SASE
-- UCaaS, Teams Voice & contact center
-- 4G/5G, mobile devices & POTS replacement
-- In-building DAS & neutral-host DAS
-
-[Compare network quotes →](business-internet-quotes)
-
-Featured: Managed LEO
-
-### Satellite internet, fully managed.
-
-LEO satellites orbit far closer than traditional satellite, so latency is low enough for voice, video and cloud apps.
-
-- Primary internet or instant backup for any site
-- Failover built into your SD-WAN
-- Hardware, install, monitoring & support handled
-- Remote, pop-up, construction and mobile sites
-
-Get a managed LEO quote →
-
-Our Solutions
-
 ## Everything your business needs, from one advisor.
 
-We design, source, and manage the full stack of business technology across every provider in the market.
-
-**01 / 08**
+We design, source and manage the full stack of business technology across every provider in the market.
 
 ### AI Management & Security
 
 Adopt AI with governance and guardrails in place, from readiness assessment through managed operations.
 
-- AI readiness assessments & use case roadmaps
-- AI governance, policy & acceptable use frameworks
-- Data protection & DLP for generative AI tools
-- Shadow AI discovery, identity & access controls
-- Private AI hosting, GPU & data platform infrastructure
-- Agentic AI deployment & managed AI operations
-
-**02 / 08**
+- AI readiness assessments and use case roadmaps
+- AI governance, policy and acceptable use frameworks
+- Data protection and DLP for generative AI tools
+- Shadow AI discovery, identity and access controls
+- Private AI hosting, GPU and data platform infrastructure
+- Agentic AI deployment and managed AI operations
 
 ### Connectivity & Network
 
-Carrier-agnostic connectivity for single sites, multi-location operations, and global teams.
+Carrier-agnostic connectivity for single sites, multi-location operations and global teams.
 
 - Dedicated fiber, broadband, business internet
 - Managed LEO satellite internet
-- SD-WAN & SASE architecture
+- SD-WAN and SASE architecture
 - Network as a Service (NaaS)
 - Wireless backup (4G/5G, satellite)
 - Distributed Antenna Systems (DAS)
-- Network assessments & RFP support
+- Network assessments and RFP support
 
-**03 / 08**
-
-### Voice, Communications & Customer Experience
+### Voice, Communications & CX
 
 Modern voice and customer engagement platforms that scale with your operation.
 
@@ -161,39 +79,31 @@ Modern voice and customer engagement platforms that scale with your operation.
 - Contact center as a service (CCaaS)
 - IVR, ACD, omnichannel engagement
 - POTS replacement
-- Conversational AI & chatbots
+- Conversational AI and chatbots
 - CRM and ERP integrations
-
-**04 / 08**
 
 ### Cybersecurity
 
-End-to-end protection across users, networks, data, and compliance frameworks.
+End-to-end protection across users, networks, data and compliance frameworks.
 
 - vCISO, vulnerability assessments, penetration testing
 - Managed firewall, endpoint protection
-- EDR & MDR (managed detection & response)
-- Zero Trust, identity & access management
+- EDR and MDR (managed detection and response)
+- Zero Trust, identity and access management
 - SIEM, intrusion detection, SOC-as-a-Service
-- Incident response & recovery
-- Governance, risk & compliance (GRC)
-
-[AI cybersecurity, agentic SOC and API security →](ai-cybersecurity)
-
-**05 / 08**
+- Incident response and recovery
+- Governance, risk and compliance (GRC)
 
 ### Cloud & IT Services
 
-Infrastructure, cloud, and managed services matched to growth and resilience.
+Infrastructure, cloud and managed services matched to growth and resilience.
 
 - Public cloud (AWS, Azure, GCP, Oracle)
 - Private cloud, hybrid, IaaS / PaaS
-- Data center & colocation
-- IT as a Service (ITaaS) & managed helpdesk
-- Cloud migration & application modernization
+- Data center and colocation
+- IT as a Service and managed helpdesk
+- Cloud migration and application modernization
 - Software license optimization
-
-**06 / 08**
 
 ### Mobility
 
@@ -203,207 +113,127 @@ Wireless and mobile solutions for distributed teams and field operations.
 - Mobile Device Management (MDM / MDaaS)
 - POTS replacement over cellular
 - Mobility expense optimization
-- Handsets, tablets, eSim provisioning
-- In-building DAS & neutral-host DAS (cellular coverage inside buildings)
-
-**07 / 08**
+- Handsets, tablets, eSIM provisioning
+- In-building DAS and neutral-host DAS
 
 ### IoT
 
-Smart building, surveillance, and operational sensors for modern facilities.
+Smart building, surveillance and operational sensors for modern facilities.
 
-- Video surveillance & access control
-- Environmental & operational sensors
+- Video surveillance and access control
+- Environmental and operational sensors
 - Energy management (EV chargers, solar)
 - Vertical-specific (hospitality, healthcare, retail)
-- IoT data analysis & reporting
-
-**08 / 08**
-
-The Foundation
+- IoT data analysis and reporting
 
 ### Advisory & Strategy
 
-Independent technology decisions, supported end to end. From assessment through renewal, across every solution above.
+Independent technology decisions, supported end to end, from assessment through renewal.
 
-[Talk with an Advisor](https://calendar.app.google/61kEGv56o4iugtFS7)
-
-- Carrier RFP support & technical spec review
-- Contract review & second opinion
+- Carrier RFP support and technical spec review
+- Contract review and second opinion
 - Vendor consolidation analysis
 - Technology stack assessments
 - Renewal benchmarking
 - Lifecycle management
 
-### Contract renewing this year?
+Featured
+
+## Managed LEO satellite internet.
+
+LEO satellites orbit far closer than traditional satellite, so latency is low enough for voice, video and cloud apps. Primary internet or instant backup for any site, with failover built into your SD-WAN. Hardware, install, monitoring and support are handled, from offices to construction sites, pop-ups and boats.
+
+Get a managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami)
+
+## Contract renewing this year?
 
 Get competing quotes before you sign. It costs nothing to compare.
 
-Get Competing Quotes
+[How the comparison works](https://www.americanglobalit.com/business-internet-quotes) · [Free bill review](https://www.americanglobalit.com/bill-review) · [Example engagement](https://www.americanglobalit.com/bill-review#example)
 
-[How the comparison works →](business-internet-quotes)   [Free bill review →](bill-review)   [Example engagement →](bill-review#example)
-
-Our Advantage
+Get competing quotes
 
 ## Why work with us instead of going direct?
 
-**Why it matters:** Carrier reps come and go. When yours leaves, your account restarts: new relationship, new learning curve, same contract.
+Carrier reps come and go. When yours leaves, your account restarts: new relationship, new learning curve, same contract. Our advisors spent careers inside the largest carriers. We know how they price, where margins live and where corners get cut. Our loyalty is to you, not the carrier.
 
-**Our edge:** Careers inside the largest carriers. We know how they price, where margins live and where corners get cut.
-
-**The bottom line:** Our loyalty is to you, not the carrier.
-
-- Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers, at no cost to you.
+- Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers.
 - The provider you choose pays us. You never get an invoice from us.
-- No carrier quotas. No hidden incentives. Ever.
+- No carrier quotas. No hidden incentives.
 - Access to every provider in the market.
 - A long-term advisor, not a revolving door of reps.
 
-[How we get paid](how-we-get-paid)[See an example engagement →](bill-review#example)
+[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [See an example engagement](https://www.americanglobalit.com/bill-review#example)
 
 **$0**
 
 In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.
 
-[Read how the money flows →](how-we-get-paid)
-
-Our Team
-
 ## A specialist for every category.
 
 One advisor runs your account. Behind them is a bench of engineers who each focus on one category, so every recommendation comes from someone who works on it every day.
 
-**Your advisor**
+**Your advisor** One point of contact for every decision.
 
-One point of contact who runs your account and brings in the right specialist for each decision.
+**AI & Security** Readiness, governance and data protection.
 
-**AI & Security**
+**Connectivity & LEO** Fiber, SD-WAN, SASE and managed LEO.
 
-Readiness, governance and data protection for the AI tools your team already uses.
+**Voice & CX** UCaaS, Teams voice, contact center.
 
-**Connectivity & LEO**
+**Cybersecurity** EDR and MDR, zero trust, vCISO.
 
-Fiber, SD-WAN and SASE, plus managed LEO satellite as primary or backup internet.
+**Cloud & Data Center** Public and private cloud, colocation.
 
-**Voice & CX**
+**Mobility & IoT** 5G, devices, cameras, sensors.
 
-UCaaS, Teams voice, contact center and POTS line replacement.
-
-**Cybersecurity**
-
-EDR and MDR, zero trust, vCISO support and compliance.
-
-**Cloud & Data Center**
-
-Public and private cloud, colocation and migrations.
-
-**Mobility & IoT**
-
-5G, device management, cameras, access control and building sensors.
-
-**Contracts & Pricing**
-
-Competing bids, contract and renewal reviews, and bill audits.
-
-Where We Work
+**Contracts & Pricing** Competing bids, renewals, bill audits.
 
 ## Local roots, global reach.
 
-Headquartered in South Florida, with local roots in the Northeast and Southern California. One advisor, any geography: one office in Miami, 50 sites nationwide, or expansion into LATAM, Europe or Asia.
+Headquartered in South Florida, with local roots in the Northeast and Southern California. One office in Miami, 50 sites nationwide, or expansion into LATAM, Europe or Asia.
 
-Headquarters
+Built for businesses that can't afford downtime: hospitality, healthcare, multi-site retail, professional services, property management, finance and banking. Single sites to 100+ locations.
 
-### South Florida
+**South Florida** (headquarters)
 
-Miami · Fort Lauderdale · Boca Raton · West Palm Beach
+[Miami](https://www.americanglobalit.com/managed-leo-miami) · [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale) · Boca Raton · West Palm Beach
 
-Local roots
-
-### Northeast
+**Northeast**
 
 New Jersey · Philadelphia · New York City
 
-Local roots
-
-### Southern California (SoCal)
+**Southern California**
 
 Los Angeles · Orange County · San Diego
 
-Global reach
-
-### Worldwide
+**Worldwide**
 
 United States · Latin America · Europe · Asia
 
-Who We Serve
-
-## Built for businesses that can't afford downtime.
-
-Small business, mid-market and enterprise. Single sites to 100+ locations.
-
-Hospitality
-
-Healthcare
-
-Multi-Site Retail
-
-Professional Services
-
-Property Management
-
-Finance & Banking
-
-Ready to Simplify
-
 ## Quotes, a bill review or an AI plan.
 
-Two minutes. An advisor replies by email.
+Two minutes. An advisor replies by email. No cost to you, ever.
 
-- No cost to you, ever ([how we get paid](how-we-get-paid))
-- Competitive bids across 500+ providers
-- Contract and renewal second opinion
-- AI readiness and security review
-- Small business to enterprise
+Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
 
-Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email solutions@americanglobalit.com
-
-Insights
+Call: [(786) 957-3602](tel:+17869573602)
 
 ## Straight answers, every other week.
 
-Short, sourced guides on the decisions South Florida businesses make about internet, phones, security and AI. New article every other Tuesday. [All articles →](insights/)
+Short, sourced guides on the internet, phone, security and AI decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
 
-December 9, 2026
+December 9, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
-### [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](insights/satellite-backup-south-florida-office.html)
+Coming Dec 23: **How a small business can use AI this year, without a developer**
 
-What you can order today, how each plan works, and a six-point checklist before you put a dish on the roof.
-
-[Read the article →](insights/satellite-backup-south-florida-office.html)
-
-Coming Dec 23
-
-### How a small business can use AI this year, without a developer
-
-The AI that pays off first is on your phone system and in your inbox. Five jobs it can do for a 5 to 50 person business.
-
-Request an AI readiness review →
-
-Coming Jan 6
-
-### Before you auto-renew: 7 things to check in your internet and phone contract
-
-Auto-renew clauses, rate steps and exit terms, and the order to read them in.
-
-[Start a free bill review →](bill-review)
-
-FAQ
+Coming Jan 6: **Before you auto-renew: 7 things to check in your internet and phone contract**
 
 ## Straight answers.
 
 ### What does it cost to work with you?
 
-Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us. [How we get paid →](how-we-get-paid)
+Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.
 
 ### If providers pay you, how do you stay unbiased?
 
@@ -436,3 +266,9 @@ Both. We support single-location small businesses, mid-market companies and mult
 ### Where do you work?
 
 Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Beach) with local roots in the Northeast and Southern California, supporting clients across the United States, Latin America, Europe and Asia.
+
+## About
+
+American Global IT Consultants is an independent, carrier-agnostic technology advisor headquartered in South Florida. We compare 500+ providers for AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice, at no cost to you.
+
+Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote)

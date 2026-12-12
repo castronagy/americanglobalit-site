@@ -13,7 +13,7 @@ import { validateBody, redact, extractText, cleanReply } from '../lib/chat-core.
 const XAI_RESPONSES_URL = 'https://api.x.ai/v1/responses';
 const UPSTREAM_TIMEOUT_MS = 25000;
 const FALLBACK =
-  "Sorry, I can't answer right now. The quickest path is a quick quote at /quote, or call (786) 396-4234.";
+  "Sorry, I can't answer right now. The quickest path is a quick quote at /quote, or call (786) 957-3602.";
 
 const json = (body: unknown, status = 200) =>
   Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } });

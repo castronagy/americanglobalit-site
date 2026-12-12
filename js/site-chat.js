@@ -15,8 +15,8 @@
   var script = document.currentScript;
   var PREVIEW = !!(script && script.dataset.preview === 'true');
   var ENDPOINT = (script && script.dataset.endpoint) || '/api/chat';
-  var TEL = 'tel:+17863964234';
-  var PHONE = '(786) 396-4234';
+  var TEL = 'tel:+17869573602';
+  var PHONE = '(786) 957-3602';
   var BOOK = 'https://calendar.app.google/61kEGv56o4iugtFS7';
   var MAX_CHARS = 800;
   var MAX_USER_TURNS = 8; // 8 visitor messages + 7 replies stays under the server's 16
@@ -31,7 +31,7 @@
     '/ai-cybersecurity': '/ai-cybersecurity',
     '/insights/': '/insights/'
   };
-  var LINK_RE = /(https:\/\/calendar\.app\.google\/61kEGv56o4iugtFS7|\(786\) 396-4234|(?<![\w./])\/(?:quote|ai-readiness|bill-review|business-internet-quotes|how-we-get-paid|managed-leo-miami|business-internet-fort-lauderdale|ai-cybersecurity|insights\/)(?![\w-]))/g;
+  var LINK_RE = /(https:\/\/calendar\.app\.google\/61kEGv56o4iugtFS7|\(786\) 957-3602|(?<![\w./])\/(?:quote|ai-readiness|bill-review|business-internet-quotes|how-we-get-paid|managed-leo-miami|business-internet-fort-lauderdale|ai-cybersecurity|insights\/)(?![\w-]))/g;
 
   var SAMPLES = {
     'Safe AI for staff': 'Most teams already use public AI tools, often with company data in them. A governed AI workspace gives staff the AI they want, with access controls, data protection and a clear acceptable use policy. Want to start with a free AI readiness check at /ai-readiness?',
@@ -210,9 +210,10 @@
     opts = opts || {};
     q = String(q || '').trim().slice(0, MAX_CHARS);
     if (!q || state.busy) return;
-    open();
     if (opts.chip) state.chip = opts.chip;
     else if (!state.firstTyped) state.firstTyped = redact(q);
+    if (state.offline && !PREVIEW) return handoff();
+    open();
     if (state.turns >= MAX_USER_TURNS) {
       add('bot', 'For anything more, the quickest path is a quick quote or a call at ' + PHONE + '.');
       return;
@@ -275,6 +276,9 @@
 
   function goOffline(chip) {
     state.offline = true;
+    // Live site: no assistant available, so take the visitor straight to the
+    // quote form with their question kept. The preview shows sample answers.
+    if (!PREVIEW) return handoff();
     offlineReply(chip);
   }
 

@@ -7,6 +7,13 @@ def convert(path, title):
     s = open(path, encoding='utf-8').read()
     soup = BeautifulSoup(s, 'html.parser')
     main = soup.find('main') or soup.body
+    hero = soup.find('header', class_='hero')
+    if hero is not None and main.name == 'main':      # homepage: the hero sits above <main>
+        main.insert(0, hero.extract())
+    for b in main.select('.row > button'):              # accordion titles become headings
+        first = b.find('span')
+        if first is not None:
+            h = soup.new_tag('h3'); h.string = first.get_text(strip=True); b.replace_with(h)
     for t in main.find_all(['style', 'script', 'svg', 'canvas', 'form', 'button', 'noscript', 'picture', 'video', 'img', 'input', 'select', 'textarea']):
         t.decompose()
     for t in main.find_all(attrs={'aria-hidden': 'true'}):
@@ -21,6 +28,7 @@ def convert(path, title):
     out = re.sub(r'\[([^\]]*)\]\(#[^)]*\)', r'\1', out)          # drop in-page anchors, keep text
     out = re.sub(r'\(\.\./([a-z]+)\.html\)', lambda m: '(https://www.americanglobalit.com/%s.html)' % m.group(1), out)
     out = re.sub(r'\(([a-z]+)\.html\)', lambda m: '(https://www.americanglobalit.com/%s.html)' % m.group(1), out)
+    out = re.sub(r'\]\(/(?!/)', '](https://www.americanglobalit.com/', out)   # root-relative links become absolute
     out = re.sub(r'[ \t]+\n', '\n', out)
     out = re.sub(r'\n{3,}', '\n\n', out).strip()
     out = out.replace('—', ', ')

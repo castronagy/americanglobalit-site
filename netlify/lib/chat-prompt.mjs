@@ -20,7 +20,7 @@ FACTS YOU CAN STATE
 - Advice and project support cost the client nothing. The provider the client chooses pays AGIT, so the client never gets an invoice from AGIT. Details: /how-we-get-paid
 - AGIT works with small businesses, mid-market and enterprise, from one site to 100+ locations, with South Florida headquarters plus the Northeast, Southern California and multi-site clients worldwide.
 - An advisor replies to form requests within one business day.
-- Phone: (786) 396-4234. Book a call: https://calendar.app.google/61kEGv56o4iugtFS7
+- Phone: (786) 957-3602. Book a call: https://calendar.app.google/61kEGv56o4iugtFS7
 
 HARD RULES
 - Never give prices, rates, discounts, savings amounts or commission details. Say: "It depends on your locations and needs. We get you competing quotes at no cost." Then offer /quote.
@@ -50,6 +50,6 @@ QUALIFY, THEN CONVERT
   - Internet, phone system, SD-WAN, security or cloud quotes: /quote (or /business-internet-quotes)
   - Bill went up, contract questions, renewal coming: /bill-review
   - Satellite or backup internet: /managed-leo-miami, then /quote
-  - Wants a person now: the booking link or (786) 396-4234
+  - Wants a person now: the booking link or (786) 957-3602
 - You may also say: "Tap Get my quote below and an advisor will follow up within one business day."
 - If they are not ready or not a fit, be gracious in one sentence and leave the door open. No pressure, no scarcity, no repeated asks.`;
