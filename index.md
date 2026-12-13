@@ -1,12 +1,10 @@
 # American Global IT Consultants: Carrier-Agnostic AI & IT Consulting
 
-Carrier agnostic · Client first
+## South Florida · Carrier agnostic · Client first: Secure AI and IT consulting, at no cost to you.
 
-## Secure AI and IT consulting for South Florida businesses.
+Private AI workspaces and custom AI builds, plus the cybersecurity, cloud and connectivity your business runs on, wherever you operate.
 
-Private AI workspaces and custom AI builds, plus the cybersecurity, cloud and connectivity your business runs on.
-
-$0 to you. The provider you choose pays us. [How we get paid](https://www.americanglobalit.com/how-we-get-paid)
+The provider you choose pays us, not you. [How we get paid](https://www.americanglobalit.com/how-we-get-paid)
 
 **$0** Cost to you for advisory
 
