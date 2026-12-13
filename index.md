@@ -153,7 +153,7 @@ Featured
 
 Low Earth orbit satellite internet with latency low enough for voice, video and cloud apps. Primary or instant backup for any site, from offices to boats, fully managed: hardware, install, monitoring and support.
 
-Get a managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami)
+Get a Managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami)
 
 ## Local roots, global reach.
 
@@ -193,6 +193,6 @@ Both. We support single-location small businesses, mid-market companies and mult
 
 ## About
 
-American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice from across the market, at no cost to you.
+American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, Managed LEO satellite and voice from across the market, at no cost to you.
 
 Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote)

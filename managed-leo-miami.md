@@ -8,9 +8,9 @@
 
 Miami runs on connections that have to survive a storm. The Atlantic hurricane season runs June 1 to November 30 and peaks between August and October1, and the city's economy leans on sites that cannot go dark: the top U.S. airport for international freight2, a cruise and cargo seaport3, and a downtown that the Miami DDA splits into the Central Business District, Brickell, the Arts & Entertainment District, Wynwood and Midtown4. When the cable in the ground is cut, a satellite path that shares nothing with it is what keeps phones, payments and cloud apps up.
 
-**Need a second path before next June?** Get a managed LEO quote →
+**Need a second path before next June?** Get a Managed LEO quote →
 
-## Where managed LEO fits in Miami
+## Where Managed LEO fits in Miami
 
 | Site | Role | What we check first |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ Business kits from a major LEO provider typically arrive in one to two weeks and
 
 ## Frequently asked
 
-### What does managed LEO mean, and how is it different from buying a kit myself?
+### What does Managed LEO mean, and how is it different from buying a kit myself?
 
 Managed means the provider owns the hardware, installs and monitors it, builds the failover into your network and supports it after go-live, and you get one bill and one number to call. A kit you buy direct is yours to install, monitor and fix. We quote the managed version through providers; we do not sell direct kits.
 
@@ -55,7 +55,7 @@ Low Earth orbit satellites sit far closer than traditional geostationary satelli
 
 ### Can I put LEO on a boat or a construction trailer in Miami?
 
-Yes. Marine and mobile plans exist, and construction, event and pop-up sites are where managed LEO earns its keep. Tell us the site type and how long it will be there; the plan and the mount differ.
+Yes. Marine and mobile plans exist, and construction, event and pop-up sites are where Managed LEO earns its keep. Tell us the site type and how long it will be there; the plan and the mount differ.
 
 ### Will I get the satellite provider's app or portal?
 
@@ -65,9 +65,9 @@ Not always. One major LEO provider says customers who buy through a reseller do 
 
 Hardware, install, monitoring and failover handled by the provider, compared across more than one option, at no cost to you.
 
-Get a managed LEO quote
+Get a Managed LEO quote
 
-## Get a managed LEO satellite quote in Miami
+## Get a Managed LEO satellite quote in Miami
 
 Under a minute. An advisor replies by email with availability and next steps.
 

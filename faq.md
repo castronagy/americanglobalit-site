@@ -1,6 +1,6 @@
 # Straight answers: how American Global IT Consultants works
 
-Plain answers about cost, independence, managed LEO satellite internet, AI readiness and where we work.
+Plain answers about cost, independence, Managed LEO satellite internet, AI readiness and where we work.
 
 ## What does it cost to work with you?
 
@@ -14,7 +14,7 @@ We have no house carrier. We put competing bids side by side with the trade-offs
 
 You. We are carrier agnostic, so our loyalty is to you, the customer, not to any provider.
 
-## What is managed LEO satellite internet?
+## What is Managed LEO satellite internet?
 
 Internet delivered by low Earth orbit (LEO) satellites, which orbit far closer than traditional satellites, so latency is low enough for voice, video and cloud apps. We source it and have it fully managed for you: hardware, install, monitoring, SD-WAN failover and support, as primary or backup internet for any site.
 

@@ -3,7 +3,7 @@
 [Home](https://www.americanglobalit.com/) · Business internet quotes · Updated December 9, 2026
 
 
-**Send us your address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and managed LEO satellite, from hundreds of providers, with no fee and no obligation.
+**Send us your address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite, from hundreds of providers, with no fee and no obligation.
 
 ## Why it matters
 
@@ -15,7 +15,7 @@ Most offices sign one carrier's renewal because getting three real quotes takes 
 
 | What matters | What we check for you |
 | --- | --- |
-| Access type | Fiber, cable, fixed wireless, dedicated internet or managed LEO satellite, and which of them actually reach your address |
+| Access type | Fiber, cable, fixed wireless, dedicated internet or Managed LEO satellite, and which of them actually reach your address |
 | Speed and symmetry | Upload matters for cloud apps, phones and video; "up to" speeds are not the same as committed rates |
 | Service level | Repair time, uptime commitment and credits in writing, or best effort |
 | Term and renewal | Length, auto-renew clauses, rate increases and what it costs to leave early |
@@ -51,7 +51,7 @@ Yes. Advisory, the comparison, ordering and support after install cost you nothi
 
 ### Do you only quote certain carriers?
 
-No. We are carrier-agnostic and work across hundreds of providers, including fiber, cable, fixed wireless, dedicated internet and managed LEO satellite. We quote whoever reaches your address and fits your needs, and we show you the trade-offs.
+No. We are carrier-agnostic and work across hundreds of providers, including fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite. We quote whoever reaches your address and fits your needs, and we show you the trade-offs.
 
 ### How long does it take?
 
