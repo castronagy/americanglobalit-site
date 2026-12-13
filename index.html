@@ -118,7 +118,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .menu .x{position:absolute;top:18px;right:18px;width:48px;height:48px;background:none;border:0;color:#fff;font-size:30px;cursor:pointer}
 </style>
 <nav class="glass" aria-label="Main">
-<a href="#top" aria-label="American Global IT Consultants, home"><img src="/img/logo.svg" alt="American Global IT Consultants"></a>
+<a href="#top" aria-label="American Global IT Consultants, home"><img src="/img/logo-2026.svg" alt="American Global IT Consultants"></a>
 <div class="links"><a href="#leo">Managed LEO</a><a href="#ai">AI Readiness</a><a href="#solutions">Solutions</a><a href="#insights">Insights</a></div>
 <div class="cta"><a class="btn" href="#contact">Get a quote</a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h16M3 15h16"/></svg></button></div>
 </nav>
@@ -331,7 +331,7 @@ footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 
 footer a{text-decoration:none}
 </style>
 </main>
-<footer><div class="wrap g"><div><img src="/img/logo.svg" alt="American Global IT Consultants" style="height:50px;width:auto;display:block"><p class="fabout">American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice from across the market, at no cost to you.</p><p style="margin-top:10px;color:#fff">Carrier agnostic. Client first.</p></div><div class="cols"><div><b>Solutions</b><a href="/ai-readiness">AI readiness</a><a href="/ai-cybersecurity">AI Cybersecurity</a><a href="/business-internet-quotes">Business internet quotes</a><a href="/bill-review">Free bill review</a><a href="/managed-leo-miami">Managed LEO in Miami</a><a href="/business-internet-fort-lauderdale">Business internet, Fort Lauderdale</a></div><div><b>Company</b><a href="/how-we-get-paid">How we get paid</a><a href="/insights/">Insights</a><a href="/quote">Get a quote</a><a href="https://calendar.app.google/61kEGv56o4iugtFS7">Book a consultation</a></div></div><div><b>Contact</b><a href="tel:+17869573602" style="color:#fff">(786) 957-3602</a><br><a href="mailto:solutions@americanglobalit.com" style="color:#fff">solutions@americanglobalit.com</a><p style="margin-top:12px">Serving South Florida (Miami, Fort Lauderdale, Boca Raton and West Palm Beach), the Northeast and Southern California, with multi-site clients worldwide.</p><p style="margin-top:16px;font-size:13px">© 2026 American Global IT Consultants · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/accessibility">Accessibility</a></p></div></div></footer>
+<footer><div class="wrap g"><div><img src="/img/logo-2026.svg" alt="American Global IT Consultants" style="height:50px;width:auto;display:block"><p class="fabout">American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice from across the market, at no cost to you.</p><p style="margin-top:10px;color:#fff">Carrier agnostic. Client first.</p></div><div class="cols"><div><b>Solutions</b><a href="/ai-readiness">AI readiness</a><a href="/ai-cybersecurity">AI Cybersecurity</a><a href="/business-internet-quotes">Business internet quotes</a><a href="/bill-review">Free bill review</a><a href="/managed-leo-miami">Managed LEO in Miami</a><a href="/business-internet-fort-lauderdale">Business internet, Fort Lauderdale</a></div><div><b>Company</b><a href="/how-we-get-paid">How we get paid</a><a href="/insights/">Insights</a><a href="/quote">Get a quote</a><a href="https://calendar.app.google/61kEGv56o4iugtFS7">Book a consultation</a></div></div><div><b>Contact</b><a href="tel:+17869573602" style="color:#fff">(786) 957-3602</a><br><a href="mailto:solutions@americanglobalit.com" style="color:#fff">solutions@americanglobalit.com</a><p style="margin-top:12px">Serving South Florida (Miami, Fort Lauderdale, Boca Raton and West Palm Beach), the Northeast and Southern California, with multi-site clients worldwide.</p><p style="margin-top:16px;font-size:13px">© 2026 American Global IT Consultants · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/accessibility">Accessibility</a></p></div></div></footer>
 
 <script src="/js/site-chat.js" defer></script>
 <script>
@@ -386,15 +386,15 @@ if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3'});
 const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;
 const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
-hv.poster=hp?'/media/hero-phone_room.jpg':((heroCalm||heroSave)?'/media/hero-chat_16x9.jpg':'/media/hero-chat_16x9_start.jpg');
+hv.poster=hp?'/media/hero-phone_room.jpg':((heroCalm||heroSave)?'/media/hero-desk_16x9.jpg':'/media/hero-desk_16x9_start.jpg');
 if(!hp){const fit=()=>{const W=innerWidth,H=hv.clientHeight||innerHeight,sc=Math.max(W/1920,H/1080),ex=1920*sc-W;if(ex<1){hv.style.objectPosition='50% 50%';return}const c=Math.min(ex,Math.max(0,1776*sc-(W-Math.max(24,W*.03))));hv.style.objectPosition=(100*c/ex).toFixed(1)+'% 50%'};fit();addEventListener('resize',fit,{passive:true})}
 if(!hp&&!heroSave){const hb=document.getElementById('heroPause');
 const hgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{})};
 hv.addEventListener('play',()=>{hb.hidden=false;hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')});
 hv.addEventListener('pause',()=>{if(!hv.ended){hb.textContent='Play';hb.setAttribute('aria-label','Play background video')}});
 hv.addEventListener('ended',()=>{hb.textContent='↻ Replay';hb.setAttribute('aria-label','Replay background video')});
-hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-chat_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
-if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-chat_16x9.mp4';hgo()}}
+hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-desk_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
+if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-desk_16x9.mp4';hgo()}}
 if(hp){const hb=document.getElementById('heroPause'),hero=document.querySelector('.hero'),pcv=document.getElementById('pcv'),CV='/media/hero-chat-card.mp4',CP='/media/hero-chat-card_start.jpg';
 const done=()=>{hb.hidden=false;hb.textContent='\u21bb Replay';hb.setAttribute('aria-label','Replay the chat example')};
 const finish=()=>{if(!hero.classList.contains('intro'))return;hero.classList.remove('intro');try{pcv.pause()}catch(e){}done()};
