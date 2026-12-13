@@ -2,7 +2,7 @@
 
 [Home](https://www.americanglobalit.com/) · [Business internet quotes](https://www.americanglobalit.com/business-internet-quotes) · Fort Lauderdale · Updated December 11, 2026
 
-**Send us your Fort Lauderdale address and current bill; we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and managed LEO satellite, from hundreds of providers, with no fee to you.
+**Send us your Fort Lauderdale address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and managed LEO satellite, from hundreds of providers, with no fee to you.
 
 ## Why it matters
 
@@ -46,11 +46,11 @@ The Atlantic hurricane season runs June 1 to November 30, and most storms arrive
 
 ## Five things to have ready
 
-1. Your current bill or contract (a photo is fine).
+1. What you have today: a recent bill or contract if handy (a photo is fine), or just the provider and services.
 2. The service address, with suite or floor if it is a shared building.
 3. How many people and devices use the connection on a normal day.
 4. What breaks when the internet goes down: phones, payments, cloud apps, cameras.
-5. Your contract end date, or "not sure" and we will find it on the bill.
+5. Your contract end date, or "not sure" and we will help you find it.
 
 ## Frequently asked
 

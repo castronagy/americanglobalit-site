@@ -16,16 +16,14 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 - [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity): AI-powered detection and 24/7 SOC, agentic SOC buying guidance, API security, shadow AI discovery, DLP for AI tools and AI governance, with what fits by business size.
 
 - [AI Management & Security](https://www.americanglobalit.com/#ai): Managed AI workspace, custom AI builds, AI readiness reviews, governance and data protection for generative AI tools.
-- [What we do](https://www.americanglobalit.com/#tour): AI and data center, cybersecurity, network and voice, and managed LEO satellite, sourced and managed for you.
 - [Managed LEO satellite internet](https://www.americanglobalit.com/#leo): Low Earth orbit satellite internet, fully managed (hardware, install, monitoring, SD-WAN failover and support), as primary or backup for any site.
 - [Solutions](https://www.americanglobalit.com/#solutions): Connectivity and network, voice and customer experience, cybersecurity, cloud and IT services, mobility, IoT, and advisory and strategy.
 
 ## Company
 
-- [Why work with us](https://www.americanglobalit.com/#why): Why use a carrier-agnostic advisor instead of going direct to a carrier.
-- [Where we work](https://www.americanglobalit.com/#markets): South Florida, the Northeast and Southern California, with clients across the United States, Latin America, Europe and Asia.
-- [Who we serve](https://www.americanglobalit.com/#industries): Small business, mid-market and enterprise, single sites to 100+ locations.
-- [FAQ](https://www.americanglobalit.com/#faq): Cost, who we work for, managed LEO satellite internet, refunds, carrier agnostic and AI readiness.
+- [Where we work](https://www.americanglobalit.com/#where): South Florida, the Northeast and Southern California, with clients across the United States, Latin America, Europe and Asia.
+- [Who we serve](https://www.americanglobalit.com/#where): Small business, mid-market and enterprise, single sites to 100+ locations.
+- [FAQ](https://www.americanglobalit.com/faq): Cost (none to the client), how we stay unbiased, who we work for, managed LEO satellite internet, refunds and cancellations, what carrier agnostic means, AI readiness reviews, company sizes served, and where we work.
 - [Request a quote](https://www.americanglobalit.com/#contact): Competitive bids, contract and renewal second opinions, and AI readiness and security reviews.
 
 ## Insights

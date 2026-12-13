@@ -18,7 +18,7 @@ $0 to you. The provider you choose pays us. [How we get paid](https://www.americ
 
 ## AI your whole team can use, safely.
 
-Your people already use public AI tools, often before IT has policies, controls or visibility. Shadow AI leaks data. A governed workspace stops it without slowing anyone down.
+Your team already uses public AI. A governed workspace stops shadow AI from leaking data, without slowing anyone down.
 
 [Take the 2-minute AI readiness assessment](https://www.americanglobalit.com/ai-readiness)
 
@@ -46,7 +46,7 @@ When off-the-shelf won't do, we build around how you work.
 
 ## Everything your business needs, from one advisor.
 
-We design, source and manage the full stack of business technology across every provider in the market. One advisor runs your account, backed by engineers who each focus on one category.
+One advisor for your whole stack, sourced from across the market and backed by engineers who each focus on one category.
 
 ### AI Management & Security
 
@@ -137,67 +137,31 @@ Independent technology decisions, supported end to end, from assessment through 
 - Renewal benchmarking
 - Lifecycle management
 
-Featured
-
-## Managed LEO satellite internet.
-
-LEO satellites orbit far closer than traditional satellite, so latency is low enough for voice, video and cloud apps. Primary internet or instant backup for any site, with failover built into your SD-WAN. Hardware, install, monitoring and support are handled, from offices to construction sites, pop-ups and boats.
-
-Get a managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami)
-
-## Contract renewing this year?
-
-Get competing quotes before you sign. It costs nothing to compare.
-
-[How the comparison works](https://www.americanglobalit.com/business-internet-quotes) · [Free bill review](https://www.americanglobalit.com/bill-review) · [Example engagement](https://www.americanglobalit.com/bill-review#example)
-
-Get competing quotes
-
-## Why work with us instead of going direct?
-
-Carrier reps come and go. When yours leaves, your account restarts: new relationship, new learning curve, same contract. Our advisors bring decades of experience. We know how providers price, where margins live and where corners get cut. Our loyalty is to you, not the carrier.
-
-- Advisors with decades of experience.
-- The provider you choose pays us. You never get an invoice from us.
-- No hidden incentives.
-- The right fit, sourced from across the market.
-- A long-term partner to your business, well beyond any one contract.
-
-[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [See an example engagement](https://www.americanglobalit.com/bill-review#example)
-
-**$0**
-
-In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.
-
-## Local roots, global reach.
-
-Headquartered in South Florida, with local roots in the Northeast and Southern California. One office in Miami, 50 sites nationwide, or expansion into LATAM, Europe or Asia.
-
-Built for businesses that can't afford downtime: hospitality, healthcare, multi-site retail, professional services, property management, finance and banking. Single sites to 100+ locations.
-
-**South Florida** (headquarters)
-
-[Miami](https://www.americanglobalit.com/managed-leo-miami) · [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale) · Boca Raton · West Palm Beach
-
-**Northeast**
-
-New Jersey · Philadelphia · New York City
-
-**Southern California**
-
-Los Angeles · Orange County · San Diego
-
-**Worldwide**
-
-United States · Latin America · Europe · Asia
-
 ## Quotes, a bill review or an AI plan.
 
 Two minutes. An advisor replies by email. No cost to you, ever.
 
+Carrier reps come and go. When yours leaves, your account restarts. We are a long-term partner, well beyond any one contract.
+
+[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How the comparison works](https://www.americanglobalit.com/business-internet-quotes) · [Free bill review](https://www.americanglobalit.com/bill-review)
+
 Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
 
 Call: [(786) 957-3602](tel:+17869573602)
+
+Featured
+
+## Managed LEO satellite internet.
+
+Low Earth orbit satellite internet with latency low enough for voice, video and cloud apps. Primary or instant backup for any site, from offices to boats, fully managed: hardware, install, monitoring and support.
+
+Get a managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami)
+
+## Local roots, global reach.
+
+Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), Boca Raton and West Palm Beach. Local roots in the Northeast and Southern California, with clients across the US, Latin America, Europe and Asia.
+
+For hospitality, healthcare, multi-site retail, professional services, property management and finance, from one site to 100+ locations.
 
 ## Insights
 
@@ -219,33 +183,15 @@ Nothing. Advisory, engineering and project support are free to you. The provider
 
 We have no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.
 
-### Who do you work for?
-
-You. We are carrier agnostic, so our loyalty is to you, the customer, not to any provider.
-
-### What is managed LEO satellite internet?
-
-Internet delivered by low Earth orbit (LEO) satellites, which orbit far closer than traditional satellites, so latency is low enough for voice, video and cloud apps. We source it and have it fully managed for you: hardware, install, monitoring, SD-WAN failover and support, as primary or backup internet for any site.
-
-### What about refunds, credits or cancellations?
-
-Your service contract is with the provider you choose, so refunds, credits and cancellations follow that provider's terms. We walk you through those terms before you sign and advocate for you if something goes wrong.
-
 ### What does carrier agnostic mean?
 
 We are not tied to any provider. We compare options from across the market and recommend what fits your sites, budget and risk.
-
-### What does an AI readiness review cover?
-
-Use cases, governance and acceptable use policy, data protection for generative AI tools, shadow AI discovery, identity and access controls, and whether your network and infrastructure can support the workload.
 
 ### Do you work with small businesses or only enterprises?
 
 Both. We support single-location small businesses, mid-market companies and multi-site enterprises with 1 to 100+ locations.
 
-### Where do you work?
-
-Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Beach) with local roots in the Northeast and Southern California, supporting clients across the United States, Latin America, Europe and Asia.
+[All questions](https://www.americanglobalit.com/faq)
 
 ## About
 
