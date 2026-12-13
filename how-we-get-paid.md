@@ -29,7 +29,7 @@ Every carrier and technology provider pays someone to bring in business: a direc
 3. The provider pays us a percentage of what you pay it, every month, out of its own margin. That is the whole fee.
 4. Because the commission continues, our job continues: billing disputes, moves, adds, outages, the next renewal.
 
-**Have a contract renewing this year?** [Free bill and contract review →](https://www.americanglobalit.com/bill-review)
+**Have a contract renewing this year?** [Free spend and renewal review →](https://www.americanglobalit.com/bill-review)
 
 ## What we do not do
 
@@ -42,7 +42,7 @@ Every carrier and technology provider pays someone to bring in business: a direc
 
 A Florida-based advisory practice whose advisors and engineers bring decades of enterprise technology experience. We know how providers price, where the margin lives and where corners get cut.
 
-Related: [how the quote comparison works](https://www.americanglobalit.com/business-internet-quotes), [the free bill review](https://www.americanglobalit.com/bill-review), and [AI cybersecurity for business](https://www.americanglobalit.com/ai-cybersecurity).
+Related: [how the quote comparison works](https://www.americanglobalit.com/business-internet-quotes), [the free spend and renewal review](https://www.americanglobalit.com/bill-review), and [AI cybersecurity for business](https://www.americanglobalit.com/ai-cybersecurity).
 
 ## Frequently asked
 

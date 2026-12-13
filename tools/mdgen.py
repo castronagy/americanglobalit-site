@@ -49,7 +49,7 @@ for path, title, dest in [
     ('ai-readiness.html', 'AI Readiness Assessment', 'ai-readiness.md'),
     ('quote.html', 'Get a Quote', 'quote.md'),
     ('business-internet-quotes.html', 'Business Internet Quotes', 'business-internet-quotes.md'),
-    ('bill-review.html', 'Free Telecom Bill Review', 'bill-review.md'),
+    ('bill-review.html', 'Spend and Renewal Review (Free Telecom Bill Audit)', 'bill-review.md'),
     ('how-we-get-paid.html', 'How We Get Paid', 'how-we-get-paid.md'),
     ('ai-cybersecurity.html', 'AI Cybersecurity for South Florida Businesses', 'ai-cybersecurity.md'),
     ('business-internet-fort-lauderdale.html', 'Business Internet in Fort Lauderdale', 'business-internet-fort-lauderdale.md'),

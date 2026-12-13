@@ -1,18 +1,18 @@
 # American Global IT Consultants
 
-> Carrier-agnostic AI and IT consulting: secure, private AI workspaces and custom AI builds, plus cybersecurity, cloud, connectivity, managed LEO satellite and voice, sourced from across the market. Competitive quotes, contract and bill reviews, and AI readiness for small business, mid-market and enterprise. Headquartered in South Florida with local roots in the Northeast and Southern California.
+> Carrier-agnostic AI and IT consulting: secure, private AI workspaces and custom AI builds, plus cybersecurity, cloud, connectivity, managed LEO satellite and voice, sourced from across the market. Competitive quotes, spend and renewal reviews, and AI readiness for small business, mid-market and enterprise. Headquartered in South Florida with local roots in the Northeast and Southern California.
 
 Advisory and engineering support cost the customer nothing: whichever provider wins the bid pays us. Contact: solutions@americanglobalit.com, (786) 957-3602
 
 ## Services
 
 - [AI Readiness Assessment](https://www.americanglobalit.com/ai-readiness): ten-question self-assessment with an instant score out of 20 across approved tools, access, data protection, governance and use cases; full report by email.
-- [Get a Quote](https://www.americanglobalit.com/quote): the request form (competing quotes, bill review, renewal benchmarking, AI readiness review, managed LEO, new location).
+- [Get a Quote](https://www.americanglobalit.com/quote): the request form (competing quotes, spend and renewal review, renewal benchmarking, AI readiness review, managed LEO, new location).
 - [Business Internet Quotes](https://www.americanglobalit.com/business-internet-quotes): free competing quotes for fiber, cable, fixed wireless, dedicated internet and managed LEO, compared on price, term, service level and backup; the chosen provider pays the advisor.
 - [Business Internet in Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale): competing business internet quotes for Fort Lauderdale sites, verified by address, with hurricane-season backup priced alongside the primary line.
 - [Managed LEO Satellite Internet in Miami](https://www.americanglobalit.com/managed-leo-miami): managed low Earth orbit satellite internet for Miami offices, yards, boats and job sites as backup or primary; direct vs managed, hurricane-season checklist.
 - [How We Get Paid](https://www.americanglobalit.com/how-we-get-paid): the provider the client chooses pays the advisory firm a commission from its own margin; the client signs with the provider at the provider's rates and never pays the firm. Independent, carrier-agnostic, hundreds of providers.
-- [Free Bill Review](https://www.americanglobalit.com/bill-review): one-page findings on expired promotions, ghost lines, equipment fees and auto-renewals in business internet, phone and mobile bills, with disputes and rebids handled at no cost.
+- [Spend & Renewal Review](https://www.americanglobalit.com/bill-review): a free, forward-looking telecom bill audit. The client lists what they have and when it renews; AGIT benchmarks it against the market and returns a one-page plan to cut waste (expired promotions, ghost lines, equipment fees, auto-renewals) and add value. No invoices, account numbers or call records needed to start; a letter of authorization can replace sending documents. The chosen provider pays AGIT, so the client keeps all savings.
 - [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity): AI-powered detection and 24/7 SOC, agentic SOC buying guidance, API security, shadow AI discovery, DLP for AI tools and AI governance, with what fits by business size.
 
 - [AI Management & Security](https://www.americanglobalit.com/#ai): Managed AI workspace, custom AI builds, AI readiness reviews, governance and data protection for generative AI tools.

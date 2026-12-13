@@ -137,13 +137,13 @@ Independent technology decisions, supported end to end, from assessment through 
 - Renewal benchmarking
 - Lifecycle management
 
-## Quotes, a bill review or an AI plan.
+## Quotes, a spend review or an AI plan.
 
 Two minutes. An advisor replies by email. No cost to you, ever.
 
 Carrier reps come and go. When yours leaves, your account restarts. We are a long-term partner, well beyond any one contract.
 
-[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How the comparison works](https://www.americanglobalit.com/business-internet-quotes) · [Free bill review](https://www.americanglobalit.com/bill-review)
+[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How the comparison works](https://www.americanglobalit.com/business-internet-quotes) · [Spend & renewal review](https://www.americanglobalit.com/bill-review)
 
 Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
 
