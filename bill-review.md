@@ -4,7 +4,7 @@
 
 ## Free telecom bill review: find what you are overpaying for internet and phone
 
-**Send us one month of internet, phone and mobile bills and we send back a one-page list of what to dispute, cancel or rebid, at no cost to you.** Most business telecom bills carry charges nobody approved on purpose; the review finds them and we do the legwork if you want it done.
+**Send a recent bill, or just tell us what you have today, and we send back a one-page list of what to dispute, cancel or rebid, at no cost to you.** Most business telecom bills carry charges nobody approved on purpose; the review finds them and we do the legwork if you want it done.
 
 ## Why it matters
 
@@ -25,12 +25,12 @@ Telecom bills are built to be skimmed, not read. Promotional rates expire, lines
 
 ## How it works
 
-1. **Send one month of bills.** Internet, phone, mobile, anything with a carrier logo. A photo or PDF is fine.
+1. **Tell us what you have.** A recent bill (a photo or PDF is fine) or a simple list of providers, services and contract dates. Larger organizations often share a service list instead of invoices; that works.
 2. **We map every charge.** What it is, what it should cost today, and whether you still need it.
 3. **You get a one-page findings sheet.** Charges to dispute, lines to cancel, services to rebid, and the order to do them in.
 4. **We do the legwork if you want.** Disputes, cancellations and competing bids, at no cost to you. If the best answer is to stay put, we say so.
 
-**Not sure what half the lines mean?** Send the bill, we translate it →
+**Not sure what half the lines mean?** Send a bill when you are ready, we translate it →
 
 ## Signs your bill needs a second look
 
@@ -74,6 +74,6 @@ A single-location bill comes back in two to three business days. Multi-location 
 
 ## Start the free bill review
 
-Upload or email the bill after you send this; an advisor replies within one business day.
+No bill needed to start. A list of providers, services and contract dates works just as well; an advisor replies within one business day.
 
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.

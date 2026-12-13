@@ -3,7 +3,7 @@
 [Home](https://www.americanglobalit.com/) · Business internet quotes · Updated December 9, 2026
 
 
-**Send us your address and current bill; we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and managed LEO satellite, from hundreds of providers, with no fee and no obligation.
+**Send us your address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and managed LEO satellite, from hundreds of providers, with no fee and no obligation.
 
 ## Why it matters
 
@@ -37,7 +37,7 @@ Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Be
 
 ## Five things to have ready
 
-1. Your current bill or contract (a photo is fine).
+1. What you have today: a bill, a contract or a simple list of services (a bill is optional).
 2. The service address, and suite or floor if it is a shared building.
 3. How many people and devices use the connection on a normal day.
 4. What breaks when the internet goes down: phones, payments, cloud apps, cameras.
