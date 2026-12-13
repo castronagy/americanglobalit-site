@@ -157,7 +157,7 @@ Get a Managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.c
 
 ## Local roots, global reach.
 
-Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), Boca Raton and West Palm Beach. Also serving the Northeast and SoCal.
+Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach). Also serving the Northeast and SoCal.
 
 Law, healthcare, finance and insurance, hospitality, real estate and construction, from one site to 100+ locations worldwide.
 
@@ -165,11 +165,11 @@ Law, healthcare, finance and insurance, hospitality, real estate and constructio
 
 Short, sourced guides on the AI, security, internet and phone decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
 
-December 9, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
+December 13, 2026: [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist)
+
+Updated December 13, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
 Coming Dec 23: **How a small business can use AI this year, without a developer**
-
-Coming Jan 6: **Before you auto-renew: 7 things to check in your internet and phone contract**
 
 ## Straight answers.
 

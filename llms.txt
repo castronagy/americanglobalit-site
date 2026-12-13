@@ -10,6 +10,8 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 - [Get a Quote](https://www.americanglobalit.com/quote): the request form (competing quotes, spend and renewal review, renewal benchmarking, AI readiness review, Managed LEO, new location).
 - [Business Internet Quotes](https://www.americanglobalit.com/business-internet-quotes): free competing quotes for fiber, cable, fixed wireless, dedicated internet and Managed LEO, compared on price, term, service level and backup; the chosen provider pays the advisor.
 - [Business Internet in Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale): competing business internet quotes for Fort Lauderdale sites, verified by address, with hurricane-season backup priced alongside the primary line.
+- [Business Internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton): competing business internet quotes for Boca Raton (BRiC, The Park at Broken Sound, West Boca, Downtown and Mizner Park), verified by address, with a hurricane backup line priced alongside.
+- [Secure AI for West Palm Beach Financial and Law Firms](https://www.americanglobalit.com/secure-ai-west-palm-beach): private, governed AI workspaces for wealth managers, financial firms and law firms; what FINRA, the SEC and the Florida Bar say about AI; shadow AI breach costs; readiness review, sign-on, masking, logging and training.
 - [Managed LEO Satellite Internet in Miami](https://www.americanglobalit.com/managed-leo-miami): managed low Earth orbit satellite internet for Miami offices, yards, boats and job sites as backup or primary; direct vs managed, hurricane-season checklist.
 - [How We Get Paid](https://www.americanglobalit.com/how-we-get-paid): the provider the client chooses pays the advisory firm a commission from its own margin; the client signs with the provider at the provider's rates and never pays the firm. Independent, carrier-agnostic, hundreds of providers.
 - [Spend & Renewal Review](https://www.americanglobalit.com/bill-review): a free, forward-looking telecom bill audit. The client lists what they have and when it renews; AGIT benchmarks it against the market and returns a one-page plan to cut waste (expired promotions, ghost lines, equipment fees, auto-renewals) and add value. No invoices, account numbers or call records needed to start; a letter of authorization can replace sending documents. The chosen provider pays AGIT, so the client keeps all savings.
@@ -30,7 +32,8 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 
 - [All articles](https://www.americanglobalit.com/insights/)
 
-- [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office): December 2026 comparison of the three LEO options for a business backup line, with a comparison table and a checklist.
+- [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office): December 2026 comparison of the three LEO options for a business backup line, with a comparison table and a checklist (updated December 13, 2026).
+- [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist): a 90, 60 and 30 day internet and phone checklist for an office move, with West Palm Beach office market data, number porting rules and hurricane-season advice.
 
 ## Optional
 

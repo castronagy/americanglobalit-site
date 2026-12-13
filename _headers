@@ -33,6 +33,12 @@
   Content-Type: text/markdown; charset=utf-8
 /insights/satellite-backup-south-florida-office.md
   Content-Type: text/markdown; charset=utf-8
+/insights/moving-office-west-palm-beach-it-checklist.md
+  Content-Type: text/markdown; charset=utf-8
+/business-internet-boca-raton.md
+  Content-Type: text/markdown; charset=utf-8
+/secure-ai-west-palm-beach.md
+  Content-Type: text/markdown; charset=utf-8
 /media/*
   Cache-Control: public, max-age=31536000, immutable
 /img/*

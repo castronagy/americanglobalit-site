@@ -55,6 +55,9 @@ for path, title, dest in [
     ('business-internet-fort-lauderdale.html', 'Business Internet in Fort Lauderdale', 'business-internet-fort-lauderdale.md'),
     ('managed-leo-miami.html', 'Managed LEO Satellite Internet in Miami', 'managed-leo-miami.md'),
     ('insights/satellite-backup-south-florida-office.html', 'Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?', 'insights/satellite-backup-south-florida-office.md'),
+    ('business-internet-boca-raton.html', 'Business Internet in Boca Raton', 'business-internet-boca-raton.md'),
+    ('secure-ai-west-palm-beach.html', 'Secure AI for West Palm Beach Financial and Law Firms', 'secure-ai-west-palm-beach.md'),
+    ('insights/moving-office-west-palm-beach-it-checklist.html', 'Moving your office to West Palm Beach? Order the internet the week you sign', 'insights/moving-office-west-palm-beach-it-checklist.md'),
 ]:
     txt = convert(path, title)
     open(OUT + dest, 'w').write(txt)
