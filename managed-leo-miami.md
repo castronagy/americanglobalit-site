@@ -23,7 +23,7 @@ Miami runs on connections that have to survive a storm. The Atlantic hurricane s
 
 ## Direct or managed?
 
-Business kits from a major LEO provider typically arrive in one to two weeks and install in a few hours5, and there are no custom quotes or contracts online for a direct business order6. Buying through a reseller means you do not get that provider's app or portal; support goes through the reseller7. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
+A major LEO provider offers no custom quotes or contracts online for a direct business order5. Buying through a reseller means you do not get that provider's app or portal; support goes through the reseller6. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
 
 ## How it works
 
@@ -79,8 +79,7 @@ Comparing options first? Read [which satellite backup fits a South Florida offic
 2. Transportation Research Board (ACRP), Greater Miami International Air Service case study: [crp.trb.org](https://crp.trb.org/acrpwebresource12/wp-content/uploads/sites/25/2021/08/Greater-Miami-International-Air-Service-for-Regional-Development-Case-Study.pdf)
 3. Miami-Dade County, About PortMiami: [www.miamidade.gov](https://www.miamidade.gov/portmiami/about-us.page)
 4. Miami Downtown Development Authority, Downtown Miami Office Market Report (district map): [miamidda.com](https://miamidda.com/2022-downtown-miami-office-market-report_final_03162023)
-5. Starlink enterprise ordering guide: [starlink-enterprise-guide.readme.io](https://starlink-enterprise-guide.readme.io/docs/ordering-billing-payments)
-6. Starlink Business support article: [starlink.com](https://starlink.com/support/article/1124df77-fdec-91e7-bed9-ba489cffda25)
-7. Starlink Business support article: [starlink.com](https://starlink.com/support/article/d6b785b3-7354-0fc8-4e10-6b0c187bff74)
+5. Starlink Business support article: [starlink.com](https://starlink.com/support/article/1124df77-fdec-91e7-bed9-ba489cffda25)
+6. Starlink Business support article: [starlink.com](https://starlink.com/support/article/d6b785b3-7354-0fc8-4e10-6b0c187bff74)
 
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.

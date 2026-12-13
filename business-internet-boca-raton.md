@@ -8,7 +8,7 @@
 
 ## Why does Boca Raton need its own comparison?
 
-Because a large share of Palm Beach County's office growth is landing in Boca. Northwest Boca Raton captured about 36% of the county's 2026 office deal activity, led by Fiserv's 254,000-square-foot lease at the Boca Raton Innovation Campus (BRiC)1, and Boca Raton North led the county in office occupancy growth, driven by The Park at Broken Sound and BRiC2. New tenants need new circuits, and the building decides what is possible faster than any coverage map.
+Because a large share of Palm Beach County's office growth is landing in Boca. Northwest Boca Raton captured about 36% of the county's 2026 office deal activity, led by Fiserv's 254,000-square-foot lease at the Boca Raton Innovation Campus (BRiC)1, and over the past 12 months Boca Raton North led the county in office occupancy growth, driven by The Park at Broken Sound and BRiC2. New tenants need new circuits, and the building decides what is possible faster than any coverage map.
 
 **New lease, or a renewal coming up?** Get Boca Raton quotes →
 
@@ -37,7 +37,7 @@ Five things, on every quote, so the bids are truly comparable.
 
 ## How should a Boca Raton office plan for hurricanes?
 
-Plan for the storm and for what comes with it. The Atlantic season runs June 1 to November 30, with most storms between August and October5. During Hurricane Milton in October 2024 the National Weather Service logged 38 tornado reports along Florida's east coast, and FPL described devastating impacts in Palm Beach County6. On the morning of October 10, about 76,000 of FPL's 784,000 Palm Beach County accounts were without power7.
+Plan for the storm and for what comes with it. The Atlantic season runs June 1 to November 30, with most storms between August and October5. During Hurricane Milton in October 2024, FPL cited at least 38 National Weather Service tornado reports, a preliminary count, and devastating impacts in Palm Beach County6. On the morning of October 10, about 76,000 of FPL's 784,000 Palm Beach County accounts were without power7.
 
 1. **Two paths, no shared infrastructure.** If the primary is fiber or cable in the ground, the backup is wireless: cellular or Managed LEO satellite.
 2. **Failover that switches itself.** In the firewall or SD-WAN, tested before June, not during a storm.
