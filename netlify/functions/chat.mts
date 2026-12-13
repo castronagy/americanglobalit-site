@@ -59,7 +59,15 @@ export default async (req: Request, context: Context) => {
   }
 
   if (!upstream.ok) {
-    console.log(JSON.stringify({ fn: 'chat', status: upstream.status, ms: Date.now() - started }));
+    // Log the provider's short error reason (never the visitor's messages) so setup problems can be fixed.
+    let reason = '';
+    try {
+      const raw = await upstream.text();
+      let e: any = raw;
+      try { e = JSON.parse(raw); } catch {}
+      reason = String((e && (e.error?.message || e.error || e.message || e.code)) || raw).slice(0, 300);
+    } catch {}
+    console.log(JSON.stringify({ fn: 'chat', status: upstream.status, ms: Date.now() - started, reason }));
     return json({ reply: FALLBACK, fallback: true }, 502);
   }
 
