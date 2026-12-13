@@ -125,9 +125,10 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 
 <style>
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 45%}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media(min-width:900px){.hero video{object-position:30% 50%}}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,23,.12) 0%,rgba(11,15,23,.3) 40%,rgba(11,15,23,.92) 76%,#0B0F17 100%)}
-@media(min-width:900px){.hero .shade{background:linear-gradient(90deg,rgba(11,15,23,.72) 0%,rgba(11,15,23,.4) 42%,rgba(11,15,23,0) 68%),linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 22%)}}
+@media(min-width:900px){.hero .shade{background:linear-gradient(90deg,rgba(11,15,23,.8) 0%,rgba(11,15,23,.62) 44%,rgba(11,15,23,.18) 66%,rgba(11,15,23,0) 76%),linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 22%)}}
 .hero h1,.hero .lede{text-shadow:0 2px 24px rgb(0 0 0 / .45)}
 .hero .in{position:relative;width:100%;padding-bottom:36px;padding-top:120px;display:grid;gap:18px;max-width:700px}
 .hero h1{font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.03em}
@@ -147,7 +148,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stats div{border-bottom:0}}
 </style>
 <header class="hero" id="top">
-<video muted loop playsinline id="heroV" aria-hidden="true"></video>
+<video muted playsinline id="heroV" aria-hidden="true"></video>
 <button class="replay" id="heroPause" type="button" hidden aria-label="Pause background video">Pause</button>
 <div class="shade"></div>
 <div class="wrap in">
@@ -176,6 +177,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .aimedia figcaption{position:absolute;left:20px;right:170px;bottom:18px;z-index:2;color:#fff;font-size:16px;line-height:1.35;text-shadow:0 1px 14px rgba(0,0,0,.5)}
 @media(max-width:899px){.aimedia{aspect-ratio:3/4}.aimedia img{object-position:50% 74%}.aimedia figcaption{right:20px;font-size:15px}}
 .hero .replay{right:clamp(20px,5vw,48px);bottom:22px;z-index:3}
+#sbMedia img{object-position:50% 55%}
 </style>
 <section class="band ai" id="ai"><div class="wrap two">
 <div style="display:grid;gap:18px"><h2>AI your whole team can use, safely.</h2><p class="l">Your people already use public AI tools, often before IT has policies, controls or visibility. Shadow AI leaks data. A governed workspace stops it without slowing anyone down.</p><a class="btn" href="/ai-readiness">Take the 2-minute AI readiness assessment</a><div class="links"><a href="#contact" data-need="AI readiness review">Request a readiness review</a><a href="/ai-cybersecurity">AI Cybersecurity</a></div></div>
@@ -184,12 +186,6 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <div class="row"><button aria-expanded="false"><span>Custom AI builds</span><span aria-hidden="true">+</span></button><div class="body">When off-the-shelf won't do, we build around how you work.<ul><li>Custom AI agents for your workflows</li><li>Automations connected to your CRM and tools</li><li>Built and supported by specialists</li></ul></div></div>
 </div>
 </div>
-<div class="wrap"><figure class="aimedia" id="aiMedia">
-<picture><source media="(max-width:899px)" srcset="/media/ai-hub_9x16.jpg"><source media="(prefers-reduced-motion:no-preference)" srcset="/media/ai-hub_16x9_start.jpg"><img src="/media/ai-hub_16x9.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A team works at a table in a Miami office overlooking Biscayne Bay while one glowing hub above the table connects every laptop"></picture>
-<video id="aiVid" muted playsinline preload="none" aria-hidden="true"></video>
-<figcaption>One approved workspace for every AI request. Your data stays yours.</figcaption>
-<button class="replay" id="aiBtn" type="button" hidden>Pause</button>
-</figure></div>
 </section>
 
 <section class="band" id="solutions"><div class="wrap">
@@ -248,7 +244,9 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){.mk{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 32px}.mk div{border-bottom:0;padding-right:16px}}
 </style>
 <section class="band"><div class="wrap two"><div style="display:grid;gap:12px"><h2>Local roots, global reach.</h2><p style="color:var(--soft);font-size:17px">Headquartered in South Florida, with local roots in the Northeast and Southern California. One office in Miami, 50 sites nationwide, or expansion into LATAM, Europe or Asia.</p><p style="color:var(--mut);font-size:14px">Built for businesses that can't afford downtime: hospitality, healthcare, multi-site retail, professional services, property management, finance and banking. Single sites to 100+ locations.</p></div>
-<div class="mk"><div><b>South Florida</b><i>Headquarters</i><p><a href="/managed-leo-miami">Miami</a> · <a href="/business-internet-fort-lauderdale">Fort Lauderdale</a> · Boca Raton · West Palm Beach</p></div><div><b>Northeast</b><p>New Jersey · Philadelphia · New York City</p></div><div><b>Southern California</b><p>Los Angeles · Orange County · San Diego</p></div><div><b>Worldwide</b><p>United States · Latin America · Europe · Asia</p></div></div></div></section>
+<div class="mk"><div><b>South Florida</b><i>Headquarters</i><p><a href="/managed-leo-miami">Miami</a> · <a href="/business-internet-fort-lauderdale">Fort Lauderdale</a> · Boca Raton · West Palm Beach</p></div><div><b>Northeast</b><p>New Jersey · Philadelphia · New York City</p></div><div><b>Southern California</b><p>Los Angeles · Orange County · San Diego</p></div><div><b>Worldwide</b><p>United States · Latin America · Europe · Asia</p></div></div></div>
+<div class="wrap"><figure class="aimedia" id="sbMedia"><picture><source media="(max-width:899px)" srcset="/media/southbeach_9x16.jpg"><img src="/media/southbeach_16x9.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Aerial view of South Beach looking west across Biscayne Bay toward the cruise port and downtown Miami"></picture><figcaption>Based in South Florida. Working wherever you are.</figcaption></figure></div>
+</section>
 
 <style>
 .form{display:grid;gap:18px}
@@ -373,18 +371,15 @@ try{const r=live?await fetch('/',{method:'POST',headers:{'Content-Type':'applica
 catch(err){ferr.textContent='Something went wrong. Email solutions@americanglobalit.com instead.';btn.disabled=false;return}
 if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3'});
-const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;hv.poster=hp?'/media/stop1_9x16.jpg':'/media/stop1.jpg';
-const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
-if(!hp&&!heroCalm&&!heroSave){const hb=document.getElementById('heroPause');hv.src='/media/stop1.mp4';const hgo=()=>{const p=hv.play();if(p)p.catch(()=>{})};hgo();hb.hidden=false;hb.onclick=()=>{if(hv.paused){hgo();hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')}else{hv.pause();hb.textContent='Play';hb.setAttribute('aria-label','Play background video')}}}
-const am=document.getElementById('aiMedia'),av=document.getElementById('aiVid'),ab=document.getElementById('aiBtn');
-if(!hp&&!heroSave){let aiLoaded=false;
-const aiPlay=()=>{if(!aiLoaded){av.src='/media/ai-hub_16x9.mp4';aiLoaded=true}if(av.ended)av.currentTime=0;am.classList.add('on');const p=av.play();if(p)p.catch(()=>{am.classList.remove('on')})};
-av.addEventListener('play',()=>{ab.hidden=false;ab.textContent='Pause'});
-av.addEventListener('pause',()=>{if(!av.ended)ab.textContent='Play'});
-av.addEventListener('ended',()=>{ab.textContent='↻ Replay'});
-ab.onclick=()=>{if(av.paused||av.ended)aiPlay();else av.pause()};
-if(heroCalm){ab.hidden=false;ab.textContent='▶ Play'}
-else{new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){aiPlay();o.disconnect()}})},{threshold:.45}).observe(am)}}
+const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
+hv.poster=hp?'/media/hero-ai_9x16.jpg':((heroCalm||heroSave)?'/media/hero-ai_16x9.jpg':'/media/hero-ai_16x9_start.jpg');
+if(!hp&&!heroSave){const hb=document.getElementById('heroPause');
+const hgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{})};
+hv.addEventListener('play',()=>{hb.hidden=false;hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')});
+hv.addEventListener('pause',()=>{if(!hv.ended){hb.textContent='Play';hb.setAttribute('aria-label','Play background video')}});
+hv.addEventListener('ended',()=>{hb.textContent='↻ Replay';hb.setAttribute('aria-label','Replay background video')});
+hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-ai_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
+if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-ai_16x9.mp4';hgo()}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';lv.src=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';
