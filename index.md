@@ -157,7 +157,8 @@ Get a Managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.c
 
 ## Local roots, global reach.
 
-Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach). Also serving the Northeast and SoCal.
+- Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach)
+- Also serving the Northeast and SoCal
 
 Law, healthcare, finance and insurance, hospitality, real estate and construction, from one site to 100+ locations worldwide.
 
