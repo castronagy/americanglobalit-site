@@ -147,7 +147,8 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stats div{border-bottom:0}}
 </style>
 <header class="hero" id="top">
-<video autoplay muted loop playsinline id="heroV" aria-hidden="true"></video>
+<video muted loop playsinline id="heroV" aria-hidden="true"></video>
+<button class="replay" id="heroPause" type="button" hidden aria-label="Pause background video">Pause</button>
 <div class="shade"></div>
 <div class="wrap in">
 <p style="color:#C9D0DB;font-size:15px">South Florida · Northeast · SoCal · Worldwide</p>
@@ -167,6 +168,14 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .ai .list .row>button{font-size:17px}
 .ai p.l{color:var(--soft);font-size:17px}
 .links{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:15px}
+.aimedia{position:relative;margin:clamp(36px,5vw,56px) 0 0;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#11151c;border:1px solid rgba(255,255,255,.08)}
+.aimedia img,.aimedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.aimedia video{opacity:0;transition:opacity .5s}
+.aimedia.on video{opacity:1}
+.aimedia::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,15,23,.62) 0%,rgba(11,15,23,0) 38%);pointer-events:none;z-index:1}
+.aimedia figcaption{position:absolute;left:20px;right:170px;bottom:18px;z-index:2;color:#fff;font-size:16px;line-height:1.35;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+@media(max-width:899px){.aimedia{aspect-ratio:3/4}.aimedia img{object-position:50% 74%}.aimedia figcaption{right:20px;font-size:15px}}
+.hero .replay{right:clamp(20px,5vw,48px);bottom:22px;z-index:3}
 </style>
 <section class="band ai" id="ai"><div class="wrap two">
 <div style="display:grid;gap:18px"><h2>AI your whole team can use, safely.</h2><p class="l">Your people already use public AI tools, often before IT has policies, controls or visibility. Shadow AI leaks data. A governed workspace stops it without slowing anyone down.</p><a class="btn" href="/ai-readiness">Take the 2-minute AI readiness assessment</a><div class="links"><a href="#contact" data-need="AI readiness review">Request a readiness review</a><a href="/ai-cybersecurity">AI Cybersecurity</a></div></div>
@@ -174,7 +183,14 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <div class="row" open><button aria-expanded="true"><span>Managed AI workspace</span><span aria-hidden="true">+</span></button><div class="body">A private, governed AI workspace, fully managed for you.<ul><li>Ends shadow AI with one approved workspace</li><li>Secure AI chat with leading models</li><li>Aligned to your SSO, access controls and audit</li><li>Usage and ROI visibility for IT</li><li>Search across your company knowledge</li><li>Grow into agentic workflows</li><li>Private model hosting for sensitive data</li></ul></div></div>
 <div class="row"><button aria-expanded="false"><span>Custom AI builds</span><span aria-hidden="true">+</span></button><div class="body">When off-the-shelf won't do, we build around how you work.<ul><li>Custom AI agents for your workflows</li><li>Automations connected to your CRM and tools</li><li>Built and supported by specialists</li></ul></div></div>
 </div>
-</div></section>
+</div>
+<div class="wrap"><figure class="aimedia" id="aiMedia">
+<picture><source media="(max-width:899px)" srcset="/media/ai-hub_9x16.jpg"><source media="(prefers-reduced-motion:no-preference)" srcset="/media/ai-hub_16x9_start.jpg"><img src="/media/ai-hub_16x9.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A team works at a table in a Miami office overlooking Biscayne Bay while one glowing hub above the table connects every laptop"></picture>
+<video id="aiVid" muted playsinline preload="none" aria-hidden="true"></video>
+<figcaption>One approved workspace for every AI request. Your data stays yours.</figcaption>
+<button class="replay" id="aiBtn" type="button" hidden>Pause</button>
+</figure></div>
+</section>
 
 <section class="band" id="solutions"><div class="wrap">
 <div style="max-width:720px;display:grid;gap:12px;margin-bottom:28px"><h2>Everything your business needs, from one advisor.</h2><p style="color:var(--soft);font-size:17px">We design, source and manage the full stack of business technology across every provider in the market.</p></div>
@@ -186,8 +202,9 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .leo .pic{position:relative;height:min(68vh,560px);overflow:hidden}
 .leo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
 .leo .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 18%);pointer-events:none}
-.leo .replay{position:absolute;right:14px;bottom:14px;z-index:2;padding:9px 15px;border-radius:999px;font:500 14px/1 inherit;color:#fff;cursor:pointer;background:rgb(255 255 255 / .12);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgb(255 255 255/.18);box-shadow:inset 0 1px 0 rgb(255 255 255/.25),0 10px 40px rgb(0 0 0/.35)}
-.leo .replay[hidden]{display:none}
+.leo .replay,.hero .replay,.aimedia .replay{position:absolute;right:14px;bottom:14px;z-index:2;padding:9px 15px;border-radius:999px;font:500 14px/1 inherit;color:#fff;cursor:pointer;background:rgb(255 255 255 / .12);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgb(255 255 255/.18);box-shadow:inset 0 1px 0 rgb(255 255 255/.25),0 10px 40px rgb(0 0 0/.35)}
+.leo .replay[hidden],.hero .replay[hidden],.aimedia .replay[hidden]{display:none}
+.aimedia .replay{right:16px;bottom:16px;z-index:3}
 .leo .tx{display:grid;gap:16px;padding:0 0 clamp(44px,6vw,80px)}
 @media(min-width:900px){.leo{grid-template-columns:1fr 1fr;align-items:center}.leo .pic{height:620px;border-radius:20px;order:2}.leo .pic::after{background:none}.leo .tx{padding:0 56px 0 0}}
 </style>
@@ -356,7 +373,18 @@ try{const r=live?await fetch('/',{method:'POST',headers:{'Content-Type':'applica
 catch(err){ferr.textContent='Something went wrong. Email solutions@americanglobalit.com instead.';btn.disabled=false;return}
 if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3'});
-const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;hv.poster=hp?'/media/stop1_9x16.jpg':'/media/stop1.jpg';hv.src=hp?'/media/stop1_9x16.mp4':'/media/stop1.mp4';
+const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;hv.poster=hp?'/media/stop1_9x16.jpg':'/media/stop1.jpg';
+const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
+if(!hp&&!heroCalm&&!heroSave){const hb=document.getElementById('heroPause');hv.src='/media/stop1.mp4';const hgo=()=>{const p=hv.play();if(p)p.catch(()=>{})};hgo();hb.hidden=false;hb.onclick=()=>{if(hv.paused){hgo();hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')}else{hv.pause();hb.textContent='Play';hb.setAttribute('aria-label','Play background video')}}}
+const am=document.getElementById('aiMedia'),av=document.getElementById('aiVid'),ab=document.getElementById('aiBtn');
+if(!hp&&!heroSave){let aiLoaded=false;
+const aiPlay=()=>{if(!aiLoaded){av.src='/media/ai-hub_16x9.mp4';aiLoaded=true}if(av.ended)av.currentTime=0;am.classList.add('on');const p=av.play();if(p)p.catch(()=>{am.classList.remove('on')})};
+av.addEventListener('play',()=>{ab.hidden=false;ab.textContent='Pause'});
+av.addEventListener('pause',()=>{if(!av.ended)ab.textContent='Play'});
+av.addEventListener('ended',()=>{ab.textContent='↻ Replay'});
+ab.onclick=()=>{if(av.paused||av.ended)aiPlay();else av.pause()};
+if(heroCalm){ab.hidden=false;ab.textContent='▶ Play'}
+else{new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){aiPlay();o.disconnect()}})},{threshold:.45}).observe(am)}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';lv.src=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';
