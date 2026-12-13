@@ -11,7 +11,7 @@ window.__agitNeedsConsent=eu&&!stored;
 var granted=!eu||stored==='granted';
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:granted?'granted':'denied',wait_for_update:0});
 gtag('js',new Date());gtag('config','G-98DBPJ4BMY',{allow_google_signals:false,allow_ad_personalization_signals:false});
-if(granted){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-98DBPJ4BMY';document.head.appendChild(s)}
+if(granted){var ld=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-98DBPJ4BMY';document.head.appendChild(s)},idle=function(){window.requestIdleCallback?requestIdleCallback(ld,{timeout:2000}):setTimeout(ld,1)};if(document.readyState==='complete')idle();else addEventListener('load',idle)}
 window.agitConsent=function(v){try{localStorage.setItem('agit-consent',v)}catch(e){}
  var b=document.getElementById('agit-consent');if(b)b.remove();
  if(v==='granted'){gtag('consent','update',{analytics_storage:'granted'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-98DBPJ4BMY';document.head.appendChild(s)}};
