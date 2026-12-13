@@ -114,7 +114,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .pblur{display:block;position:absolute;inset:-24px;background:#0B0F17 url(/media/hero-phone_room.jpg) 50% 50%/cover;filter:blur(10px) brightness(.62);opacity:0;transition:opacity .6s ease-in-out;pointer-events:none}
 .hero.intro .pblur{opacity:1;transition:none}
 .pcard{display:block;position:absolute;left:50%;top:50%;width:min(340px,88vw);z-index:2;pointer-events:none;opacity:0;transform:translate(calc(-50% + 19vw),calc(-50% - 9svh)) scale(.12);transition:transform .6s cubic-bezier(.45,0,.55,1),opacity .3s ease-in .3s}
-.hero.intro .pcard{opacity:1;transform:translate(-50%,-50%);transition:none}
+.hero.intro .pcard{opacity:1;transform:translate(-50%,-50%);transition:none}.hero.intro .pcard{animation:pcUp .75s cubic-bezier(.16,1,.3,1) both}.hero.intro .pblur{animation:pbIn .45s ease-out both}
 .hero .pcard video{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:688/882;object-fit:cover;border-radius:17px;background:#151b27;box-shadow:0 18px 50px rgba(0,0,0,.5)}
 .pcard p{margin-top:10px;text-align:center;font-size:12px;color:rgba(230,234,240,.8);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 #heroV{transition:transform .9s ease-out}
@@ -137,7 +137,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .stats b{display:block;font-size:24px;font-weight:500;color:#fff}
 .stats span{font-size:14px;color:var(--mut)}
 @media(min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stats div{border-bottom:0}}
-@media(min-width:1024px){.hero{align-items:center}.hero .in{padding-top:100px;padding-bottom:140px}}</style>
+@media(min-width:1024px){.hero{align-items:center}.hero .in{padding-top:100px;padding-bottom:140px}}@keyframes pcUp{from{opacity:0;transform:translate(-50%,-36%) scale(.94)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}@keyframes pbIn{from{opacity:0}to{opacity:1}}</style>
 <header class="hero" id="top">
 <script>(function(){var h=document.currentScript.parentElement,s=null;try{s=sessionStorage.getItem('agit-intro')}catch(e){}if(matchMedia('(max-width:899px)').matches&&!s&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(navigator.connection&&navigator.connection.saveData)){h.classList.add('intro');try{sessionStorage.setItem('agit-intro','1')}catch(e){}}})()</script>
 <video muted playsinline id="heroV" aria-hidden="true"><track kind="captions" src="/media/no-audio.vtt" srclang="en" label="No audio"></video>
@@ -358,12 +358,12 @@ if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-lab
 if(hp){const hb=document.getElementById('heroPause'),hero=document.querySelector('.hero'),pcv=document.getElementById('pcv'),CV='/media/hero-card-'+HVK+'.mp4',CP='/media/hero-chat-card_start.jpg';
 const done=()=>{hb.hidden=false;hb.textContent='\u21bb Replay';hb.setAttribute('aria-label','Replay the chat example')};
 const finish=()=>{if(!hero.classList.contains('intro'))return;hero.classList.remove('intro');try{pcv.pause()}catch(e){}done()};
-const run=()=>{hb.hidden=true;if(!pcv.getAttribute('src')){pcv.poster=CP;pcv.src=CV}pcv.currentTime=0;const p=pcv.play();if(p)p.catch(finish)};
+const prep=()=>{if(!pcv.getAttribute('src')){pcv.poster=CP;pcv.src=CV}};const run=()=>{if(!hero.classList.contains('intro'))return;hb.hidden=true;prep();pcv.currentTime=0;const p=pcv.play();if(p)p.catch(finish)};
 pcv.addEventListener('ended',finish);
-const arm=()=>{const skip=()=>{finish();['pointerdown','keydown','scroll'].forEach(t=>removeEventListener(t,skip,true))};['pointerdown','keydown','scroll'].forEach(t=>addEventListener(t,skip,{capture:true,passive:true}))};
-hb.onclick=()=>{hero.classList.add('intro');run();setTimeout(arm,300)};
+const arm=()=>{const y0=scrollY;const skip=e=>{if(e&&e.type==='scroll'&&Math.abs(scrollY-y0)<40)return;finish();['pointerdown','keydown','scroll'].forEach(t=>removeEventListener(t,skip,true))};['pointerdown','keydown','scroll'].forEach(t=>addEventListener(t,skip,{capture:true,passive:true}))};
+hb.onclick=()=>{hb.hidden=true;hero.classList.remove('intro');void hero.offsetWidth;hero.classList.add('intro');prep();setTimeout(run,650);setTimeout(arm,300)};
 if(hero.classList.contains('intro')){
-const im=new Image();im.onload=im.onerror=()=>requestAnimationFrame(()=>setTimeout(run,0));im.src=CP;
+const im=new Image();im.onload=im.onerror=()=>requestAnimationFrame(()=>setTimeout(run,650));im.src=CP;
 setTimeout(finish,Math.max(0,14000-performance.now()));arm()}
 else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','See the example chat')}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
