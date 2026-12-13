@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Video test</title>
+<style>body{font:16px/1.4 -apple-system,system-ui,sans-serif;margin:12px;background:#fff;color:#111}h1{font-size:20px;margin:0 0 6px}.v{border:1px solid #ccc;border-radius:10px;padding:10px;margin:10px 0}.v b{font-size:17px}video{width:120px;height:213px;background:#000;float:right;margin-left:8px}.r{font:14px/1.35 ui-monospace,Menlo,monospace;white-space:pre-wrap}.ok{color:#0a7d2c}.bad{color:#c00}button{font-size:18px;padding:12px 16px;border-radius:10px;border:0;background:#2563EB;color:#fff;margin:6px 0}.clr{clear:both}</style></head>
+<body><h1>iPhone video test</h1><div class="r" id="ua"></div>
+<button id="go" type="button">Tap to play all</button>
+<div id="list"></div>
+<script>
+const V=[['A','current file','/media/test/leo-a-original.mp4'],['B','re-encoded, Main, standard color','/media/test/leo-b-main709.mp4'],['C','re-encoded, Baseline','/media/test/leo-c-baseline.mp4'],['D','same video, color tags removed','/media/test/leo-d-copy-nocolor.mp4'],['E','current file, other folder','/vtest/leo-e-original-outside-media.mp4']];
+const ua=document.getElementById('ua');const t=document.createElement('video');
+ua.textContent=navigator.userAgent+'\ncanPlayType High: '+t.canPlayType('video/mp4; codecs="avc1.64001F"')+' | Main: '+t.canPlayType('video/mp4; codecs="avc1.4D401F"')+' | Base: '+t.canPlayType('video/mp4; codecs="avc1.42E01F"');
+const list=document.getElementById('list');const vids=[];
+for(const [k,label,url] of V){const d=document.createElement('div');d.className='v';d.innerHTML='<video muted playsinline preload="metadata" controls></video><b>'+k+': '+label+'</b><div class="r" id="r'+k+'">loading...</div><div class="clr"></div>';list.appendChild(d);
+ const v=d.querySelector('video'),r=d.querySelector('.r');const log=(s,c)=>{r.innerHTML+= '\n<span class="'+(c||'')+'">'+s+'</span>'};r.textContent='';
+ fetch(url+'?r='+Date.now(),{headers:{Range:'bytes=0-1'}}).then(x=>log('fetch: '+x.status+' '+x.headers.get('content-type')+' '+(x.headers.get('content-range')||''),x.status===206?'ok':'bad')).catch(e=>log('fetch failed: '+e,'bad'));
+ v.addEventListener('loadedmetadata',()=>log('metadata OK, '+v.videoWidth+'x'+v.videoHeight+', '+v.duration.toFixed(1)+'s','ok'));
+ v.addEventListener('playing',()=>log('PLAYING','ok'));
+ v.addEventListener('error',()=>{const e=v.error;log('ERROR code '+(e&&e.code)+': '+((e&&e.message)||'(no message)'),'bad')});
+ v.src=url;vids.push([v,log]);}
+document.getElementById('go').onclick=()=>{for(const [v,log] of vids){let p;try{p=v.play()}catch(e){log('play threw '+e.name,'bad');continue}if(p&&p.then)p.then(()=>log('play() OK','ok'),e=>log('play() rejected: '+e.name+' '+(e.message||''),'bad'))}};
+</script></body></html>
