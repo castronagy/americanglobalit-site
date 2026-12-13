@@ -6,7 +6,7 @@
 
 ## Why it matters
 
-Fort Lauderdale is several markets in one: a downtown office core, a city-owned executive airport sitting on about 1,000 acres in the Uptown Business District1, and a seaport that stores and distributes one-third of Florida's energy, petroleum included2. The right connection for a law office on Las Olas is not the right one for a yacht yard on the river, and a single carrier's renewal quote will not tell you which is which.
+Fort Lauderdale is several markets in one: a downtown office core, a city-owned executive airport sitting on about 1,000 acres in the Uptown Business District, according to the city, and a seaport, Port Everglades, that by its own count stores and distributes one-third of Florida's energy, petroleum included. The right connection for a law office on Las Olas is not the right one for a yacht yard on the river, and a single carrier's renewal quote will not tell you which is which.
 
 **Renewal coming up, or a new office?** Get Fort Lauderdale quotes →
 
@@ -16,9 +16,9 @@ We work the whole city and the rest of Broward County. These are the areas where
 
 | Area | Typical sites | What we check first |
 | --- | --- | --- |
-| Downtown and Las Olas | Law firms, finance, professional services in high-rise and mixed-use buildings3 | Which networks are already in the building, riser access, landlord rules, upload speed for cloud and video |
-| Uptown and Cypress Creek | Office parks and the executive airport's industrial airpark1 | Dedicated vs shared service, multi-building campuses, fixed wireless where fiber stops short |
-| Port Everglades and the 17th Street corridor | Cruise suppliers, logistics, marine and fuel operations2 | Uptime commitments in writing, a second path for operations that run around the clock |
+| Downtown and Las Olas | Law firms, finance, professional services in high-rise and mixed-use buildings | Which networks are already in the building, riser access, landlord rules, upload speed for cloud and video |
+| Uptown and Cypress Creek | Office parks and the executive airport's industrial airpark | Dedicated vs shared service, multi-building campuses, fixed wireless where fiber stops short |
+| Port Everglades and the 17th Street corridor | Cruise suppliers, logistics, marine and fuel operations | Uptime commitments in writing, a second path for operations that run around the clock |
 | The beach and A1A | Hotels, restaurants, marinas | Guest and back-office traffic kept separate, payments that keep working when the line drops |
 | New River and the marine industry | Boatyards, brokers, service yards | Managed LEO or cellular where cable does not reach the dock, and for vessels |
 
@@ -34,7 +34,7 @@ Availability is verified by address before anything is quoted. We do not guess f
 
 ## Hurricane season: the Fort Lauderdale question every quote has to answer
 
-The Atlantic hurricane season runs June 1 to November 30, and most storms arrive between August and October4. A quote that only prices the primary line leaves the real question open: what keeps working when that line is cut. For a Fort Lauderdale site we build the comparison around it.
+The Atlantic hurricane season runs June 1 to November 30, and most storms arrive between August and October, according to NOAA. A quote that only prices the primary line leaves the real question open: what keeps working when that line is cut. For a Fort Lauderdale site we build the comparison around it.
 
 1. **Two paths, no shared infrastructure.** If the primary is fiber or cable in the ground, the backup is wireless: cellular or Managed LEO satellite.
 2. **Failover that switches itself.** In the firewall or SD-WAN, tested before June, not during a storm.

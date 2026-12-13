@@ -12,11 +12,11 @@ Because a low Earth orbit (LEO) link is the only backup that shares no cable, co
 
 ## What can you order from Starlink today?
 
-Business service you can order now, sized by a monthly block of priority data. Starlink sells it as Business and Global Business plans, called Local Priority and Global Priority until December 1, 20261. You pick a monthly block of priority data and can change it as needs change; plans include prioritized network access, a public IP and a monitoring dashboard2.
+Business service you can order now, sized by a monthly block of priority data. Starlink sells it as Business and Global Business plans, called Local Priority and Global Priority until December 1, 2026, according to RV Mobile Internet, which tracks the plan changes. You pick a monthly block of priority data and can change it as needs change; plans include prioritized network access, a public IP and a monitoring dashboard, according to Starlink support.
 
-- 99.9% network availability service level agreement on the business plans, not valid on the Starlink Mini kit3.
-- After the priority data is used, service continues at up to 1 Mbps down and 0.5 Mbps up until you add data or a new billing cycle starts4.
-- Business plans get network priority over Residential plans5, so a residential line slows first when the local cell is busy, which is exactly when you need the backup.
+- 99.9% network availability service level agreement on the business plans, not valid on the Starlink Mini kit, per Starlink's plan transition notice.
+- After the priority data is used, service continues at up to 1 Mbps down and 0.5 Mbps up until you add data or a new billing cycle starts, under Starlink's service plan terms.
+- Business plans get network priority over Residential plans, Speedcast notes, so a residential line slows first when the local cell is busy, which is exactly when you need the backup.
 
 **The data block is the whole decision.** An office that only fails over during outages can live on a small block. An office that wants a full week on satellite after a hurricane should size for 1 TB and plan for add-ons.
 
@@ -26,19 +26,19 @@ Business service you can order now, sized by a monthly block of priority data. S
 
 ## Can you order Amazon Leo yet?
 
-Not yet. Amazon Leo is the new name for Project Kuiper, and after missing a mid-2026 target, Amazon said in November 2026 that it "will begin offering service in the coming weeks," starting in select areas, with no date or pricing published6.
+Not yet. Amazon Leo is the new name for Project Kuiper, and after missing a mid-2026 target, Amazon said in November 2026 that it "will begin offering service in the coming weeks," starting in select areas, Fierce Network reported. No date or pricing has been published.
 
-- Amazon began an enterprise preview in November 2025 and said it would roll out more widely in 2026; its FAQ names no launch countries7. In November 2025, trade press reported plans to start in 26 countries, including the United States, Canada, the United Kingdom, France and Germany, in spring 20268; that timeline slipped.
-- AT&T Business announced on September 8, 2026 that it will offer Amazon Leo to business and public sector customers nationwide through a phased deployment, with no launch date published9.
+- Amazon began an enterprise preview in November 2025 and said it would roll out more widely in 2026; its FAQ names no launch countries. In November 2025, PCWorld reported plans to start in 26 countries, including the United States, Canada, the United Kingdom, France and Germany, in spring 2026; that timeline slipped.
+- AT&T Business announced on September 8, 2026 that it will offer Amazon Leo to business and public sector customers nationwide through a phased deployment, with no launch date published.
 
 **Our read:** Leo will matter for South Florida in 2027. It is not something you can put in a hurricane plan today.
 
 ## Who is OneWeb for?
 
-Multi-site and remote operations that want a contract with a service level, bought through a partner. Eutelsat OneWeb runs a constellation of more than 600 satellites10 and sells through distribution partners, with certified providers handling equipment, installation and activation11.
+Multi-site and remote operations that want a contract with a service level, bought through a partner. Eutelsat OneWeb runs a constellation of more than 600 satellites, according to DCD, and sells through distribution partners, with certified providers handling equipment, installation and activation.
 
-- Partners quote latency as low as about 70 ms and sell committed information rates and committed service levels rather than best-effort speeds12. One independent test of a single US terminal saw minimum round trips swing between about 50 and 100 ms, depending on the ground station13.
-- The partner prices and supports each site, often with 24/7 managed support12.
+- Partners such as Speedcast quote latency as low as about 70 ms and sell committed information rates and committed service levels rather than best-effort speeds. One independent test of a single US terminal, published by APNIC, saw minimum round trips swing between about 50 and 100 ms, depending on the ground station.
+- The partner prices and supports each site, often with 24/7 managed support.
 
 **Fit:** a logistics yard in Medley, a contractor with sites in three counties, or a marine or energy operation that needs a contract with a service level. For one office that wants an insurance line, it is more than you need.
 

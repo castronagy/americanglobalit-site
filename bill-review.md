@@ -2,13 +2,11 @@
 
 [Home](https://www.americanglobalit.com/) · Spend and renewal review · Updated December 13, 2026
 
-## Spend less on technology. Get more from every contract.
-
 **Tell us what you have and when it renews. We benchmark it against today's market and send a one-page plan to cut waste and add value. No invoices needed to start. No fee, ever.** It is a free telecom bill review that looks ahead, not just back.
 
 ## How this differs from a typical audit
 
-Many bill audits look back for refunds and are paid with a share of the savings they find, commonly 20% to 50%, often collected for a year or more [1][2]. We look back and ahead: right-size what you pay for, consolidate providers and time your renewals. The provider you choose pays us, so you keep every dollar you save.
+Many bill audits look back for refunds and are paid with a share of the savings they find, commonly 20% to 50%, often collected for a year or more, according to industry guides from Lightyear and P3 Cost Analysts. We look back and ahead: right-size what you pay for, consolidate providers and time your renewals. The provider you choose pays us, so you keep every dollar you save.
 
 ## Minimum data by design
 
@@ -54,7 +52,7 @@ Telecom bills are built to be skimmed, not read. Promotional rates expire, lines
 - You still have copper phone, fax or alarm lines.
 - Nobody in the company has read the bill line by line in the last year.
 
-Related: [compare business internet quotes](business-internet-quotes), and our guide to [satellite backup for a South Florida office](insights/satellite-backup-south-florida-office.html).
+Related: [compare business internet quotes](https://www.americanglobalit.com/business-internet-quotes), and our guide to [satellite backup for a South Florida office](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office).
 
 ## An example engagement (illustrative)
 

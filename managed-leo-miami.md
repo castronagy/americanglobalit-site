@@ -6,7 +6,7 @@
 
 ## Why it matters
 
-Miami runs on connections that have to survive a storm. The Atlantic hurricane season runs June 1 to November 30 and peaks between August and October1, and the city's economy leans on sites that cannot go dark: the top U.S. airport for international freight2, a cruise and cargo seaport3, and a downtown that the Miami DDA splits into the Central Business District, Brickell, the Arts & Entertainment District, Wynwood and Midtown4. When the cable in the ground is cut, a satellite path that shares nothing with it is what keeps phones, payments and cloud apps up.
+Miami runs on connections that have to survive a storm. The Atlantic hurricane season runs June 1 to November 30 and peaks between August and October, according to NOAA, and the city's economy leans on sites that cannot go dark: the top U.S. airport for international freight, according to a Transportation Research Board case study; a cruise and cargo seaport; and a downtown that the Miami Downtown Development Authority splits into the Central Business District, Brickell, the Arts & Entertainment District, Wynwood and Midtown. When the cable in the ground is cut, a satellite path that shares nothing with it is what keeps phones, payments and cloud apps up.
 
 **Need a second path before next June?** Get a Managed LEO quote →
 
@@ -14,8 +14,8 @@ Miami runs on connections that have to survive a storm. The Atlantic hurricane s
 
 | Site | Role | What we check first |
 | --- | --- | --- |
-| Brickell and downtown offices4 | Backup to fiber or cable | Roof or balcony access for the terminal, failover in your firewall or SD-WAN, building rules |
-| Airport-area and port-area logistics23 | Backup, or primary for yards and temporary buildings | Uptime needs for dispatch and scanners, power for the terminal, how long the site will be there |
+| Brickell and downtown offices | Backup to fiber or cable | Roof or balcony access for the terminal, failover in your firewall or SD-WAN, building rules |
+| Airport-area and port-area logistics | Backup, or primary for yards and temporary buildings | Uptime needs for dispatch and scanners, power for the terminal, how long the site will be there |
 | Construction sites | Primary from day one | Trailer or pole mount, cellular as a second path, moving the service when the job ends |
 | Marinas, yachts and the Miami River | Primary on the water, backup at the dock | Marine plan, mount and cabling, crew and guest traffic kept separate |
 | Clinics and multi-site operators | Backup at every site | One monitored standard across locations, phones that reroute automatically |
@@ -23,7 +23,7 @@ Miami runs on connections that have to survive a storm. The Atlantic hurricane s
 
 ## Direct or managed?
 
-A major LEO provider offers no custom quotes or contracts online for a direct business order5. Buying through a reseller means you do not get that provider's app or portal; support goes through the reseller6. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
+A major LEO provider offers no custom quotes or contracts online for a direct business order, and buying through a reseller means you do not get that provider's app or portal, its support pages say; support goes through the reseller. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
 
 ## How it works
 
@@ -35,7 +35,7 @@ A major LEO provider offers no custom quotes or contracts online for a direct bu
 ## The hurricane-season checklist for a Miami site
 
 1. **Two paths, nothing shared.** Wired primary, satellite or cellular backup.
-2. **Failover tested before June 1** 1, in the firewall or SD-WAN.
+2. **Failover tested before June 1**, in the firewall or SD-WAN.
 3. **Phones that reroute** to mobile when the office is dark.
 4. **Power for the terminal and router.** UPS at minimum, generator for sites that must run through an outage.
 5. **A mount that survives wind.** Installed by the provider, not taped to a railing.

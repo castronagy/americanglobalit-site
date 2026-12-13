@@ -2,11 +2,11 @@
 
 [Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · 5 minute read · American Global IT Consultants
 
-**Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days; where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations1. Buildings without fiber need construction first.
+**Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days; where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations. Buildings without fiber need construction first.
 
 ## Why does timing matter in West Palm Beach now?
 
-Space is tight and much of it is new. Office asking rents in the West Palm Beach-Boca Raton market rose 19.9% in the year to July 2026, the fastest among the largest US office markets, with vacancy at 12.8%, the third lowest among them2. About 2.4 million square feet of offices are under construction there for delivery from 2026 to 20282, and firms keep arriving: Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach3. A new tower may not have every provider's network inside on day one.
+Space is tight and much of it is new. Office asking rents in the West Palm Beach-Boca Raton market rose 19.9% in the year to July 2026, the fastest among the largest US office markets, with vacancy at 12.8%, the third lowest among them, according to Yardi Matrix data published by MIAMI REALTORS. About 2.4 million square feet of offices are under construction there for delivery from 2026 to 2028, the same data show, and firms keep arriving: Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach. A new tower may not have every provider's network inside on day one.
 
 **Signing a lease?** [Get competing quotes for the new address →](https://www.americanglobalit.com/business-internet-quotes)
 
@@ -34,7 +34,7 @@ Lock the dates and test everything that is already live.
 
 1. **Confirm install dates in writing** for both lines.
 2. **Test each circuit** the day it goes live, before the furniture arrives.
-3. **Schedule the number port.** The FCC says your old company cannot refuse to port your number, and simple ports must be processed in one business day4. A port with many lines may not count as simple, so book it early and for a quiet weekday.
+3. **Schedule the number port.** The FCC says your old company cannot refuse to port your number, and simple ports must be processed in one business day. A port with many lines may not count as simple, so book it early and for a quiet weekday.
 4. **Test failover.** Unplug the primary and confirm calls, card readers and cloud apps keep working.
 
 | When | Internet | Phones | Who drives it |
@@ -50,7 +50,7 @@ Bridge it with wireless, then switch when the fiber lands. A cellular business r
 
 ## What about hurricane season?
 
-If move-in falls between June 1 and November 30, have the backup line live before your first day in the new space. Most Atlantic storms arrive between August and October5.
+If move-in falls between June 1 and November 30, have the backup line live before your first day in the new space. Most Atlantic storms arrive between August and October, according to NOAA.
 
 **Want the move planned for you?** [Start with a free quote comparison →](https://www.americanglobalit.com/business-internet-quotes)
 
@@ -62,7 +62,7 @@ The week you sign the lease, ideally about 90 days before move-in. Installs only
 
 ### Can I keep my phone numbers when I move?
 
-Usually, yes, if you stay in the same area. The FCC says your old company cannot refuse to port your number, and simple ports must be processed in one business day4. Schedule larger ports early and for a quiet weekday.
+Usually, yes, if you stay in the same area. The FCC says your old company cannot refuse to port your number, and simple ports must be processed in one business day. Schedule larger ports early and for a quiet weekday.
 
 ### What if the internet is not ready on move-in day?
 

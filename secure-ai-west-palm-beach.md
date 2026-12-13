@@ -6,7 +6,7 @@
 
 ## Why does this matter in West Palm Beach right now?
 
-Because the money moved here and the rules came with it. More than 300 hedge funds, private equity firms and financial services companies now operate in Palm Beach County, and Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach1. Meanwhile, in Intapp's 2026 survey of 800 professionals at law, accounting, consulting and financial services firms, 92% use AI at work and 76% have used an AI tool their firm did not provide or recommend2.
+Because the money moved here and the rules came with it. More than 300 hedge funds, private equity firms and financial services companies now operate in Palm Beach County, according to the county's Business Development Board, and Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach. Meanwhile, in Intapp's 2026 survey of 800 professionals at law, accounting, consulting and financial services firms, 92% use AI at work and 76% have used an AI tool their firm did not provide or recommend.
 
 **Not sure where your firm stands?** [Take the 2-minute AI readiness assessment →](https://www.americanglobalit.com/ai-readiness)
 
@@ -16,15 +16,15 @@ Yes, with the duties you already have. None of them bans AI; each says your exis
 
 | Who | What it says | What it means for your AI setup |
 | --- | --- | --- |
-| Broker-dealers (FINRA) | Notice 24-09: its rules are intended to be technology neutral and apply to generative AI like any other tool3 | Keep prompt and output logs, as FINRA's 2026 oversight report suggests4 |
-| Advisers, broker-dealers and funds (SEC) | Amended Regulation S-P: an incident response program, customer notice within 30 days of certain breaches, and service provider oversight5. Due December 3, 2025 for larger firms, June 3, 2026 for smaller ones6 | Treat any AI tool that touches customer data as a vendor to oversee |
-| Florida lawyers (The Florida Bar) | Opinion 24-1: AI is allowed if lawyers protect confidentiality, supervise its use, keep fees reasonable and follow advertising rules7 | Client files go only into tools whose confidentiality controls you can show |
+| Broker-dealers (FINRA) | Notice 24-09: its rules are intended to be technology neutral and apply to generative AI like any other tool | Keep prompt and output logs, as FINRA's 2026 oversight report suggests |
+| Advisers, broker-dealers and funds (SEC) | Amended Regulation S-P: an incident response program, customer notice within 30 days of certain breaches, and service provider oversight. Due December 3, 2025 for larger firms, June 3, 2026 for smaller ones | Treat any AI tool that touches customer data as a vendor to oversee |
+| Florida lawyers (The Florida Bar) | Opinion 24-1: AI is allowed if lawyers protect confidentiality, supervise its use, keep fees reasonable and follow advertising rules | Client files go only into tools whose confidentiality controls you can show |
 
-FINRA puts the stakes plainly: depending on how a firm uses it, generative AI "could implicate virtually every area of a member firm's regulatory obligations"3. This page is general information, not legal or compliance advice. Your compliance officer or counsel decides; we build what they approve.
+FINRA puts the stakes plainly: depending on how a firm uses it, generative AI "could implicate virtually every area of a member firm's regulatory obligations". This page is general information, not legal or compliance advice. Your compliance officer or counsel decides; we build what they approve.
 
 ## What does shadow AI cost when it goes wrong?
 
-More than an ordinary breach. In IBM's 2025 Cost of a Data Breach study, one in five organizations reported a breach due to shadow AI, and only 37% had policies to manage AI or detect it8. Organizations with high levels of shadow AI saw about $670,000 more in breach costs than those with little or none8. Costs keep climbing: IBM's 2026 edition puts the global average breach at a record $4.99 million9.
+More than an ordinary breach. In IBM's 2025 Cost of a Data Breach study, one in five organizations reported a breach due to shadow AI, and only 37% had policies to manage AI or detect it. Organizations with high levels of shadow AI saw about $670,000 more in breach costs than those with little or none. Costs keep climbing: IBM's 2026 edition puts the global average breach at a record $4.99 million.
 
 ## What does a governed AI workspace include?
 
@@ -65,7 +65,7 @@ Not in a personal account. Business and enterprise versions of AI tools offer co
 
 ### Does FINRA or the SEC ban AI?
 
-No. FINRA says its rules are intended to be technology neutral and apply when firms use generative AI, just as they apply to any other tool3. The SEC's amended Regulation S-P adds incident response, customer notice and service provider oversight duties that reach any vendor with access to customer information5.
+No. FINRA says its rules are intended to be technology neutral and apply when firms use generative AI, just as they apply to any other tool. The SEC's amended Regulation S-P adds incident response, customer notice and service provider oversight duties that reach any vendor with access to customer information.
 
 ### How long does setup take?
 
