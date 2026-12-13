@@ -400,8 +400,8 @@ else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('ar
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const lsrc=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';const lload=()=>{if(!lv.getAttribute('src'))lv.src=lsrc};new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lload();o.disconnect()}},{rootMargin:'600px 0px'}).observe(lv);
-const dive=()=>{lload();lr.hidden=true;lv.currentTime=0;const p=lv.play();if(p)p.catch(()=>{lr.hidden=false})};
-lv.addEventListener('ended',()=>{lr.hidden=false});
+const dive=()=>{lload();lr.hidden=true;let p;try{p=lv.play()}catch(e){p=Promise.reject(e)}if(p&&p.catch)p.catch(()=>{if(!lv.ended&&lv.currentTime<0.2)lr.textContent='\u25b6 Play the dive';lr.hidden=false})};
+lv.addEventListener('ended',()=>{lr.textContent='\u21bb Replay the dive';lr.hidden=false});lv.addEventListener('playing',()=>{lr.hidden=true});
 lr.onclick=dive;
 if(still){lr.textContent='▶ Play the dive';lr.hidden=false}
 else{let played=false;new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!played){played=true;dive();o.disconnect()}})},{threshold:.45}).observe(lv)}
