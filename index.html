@@ -131,9 +131,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){.hero .shade{background:linear-gradient(90deg,rgba(11,15,23,.8) 0%,rgba(11,15,23,.62) 44%,rgba(11,15,23,.18) 66%,rgba(11,15,23,0) 76%),linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 22%)}}
 .hero h1,.hero .lede{text-shadow:0 2px 24px rgb(0 0 0 / .45)}
 .hero .in{position:relative;width:100%;padding-bottom:36px;padding-top:120px;display:grid;gap:18px;max-width:700px}
-.mchat{display:none}
-@media(max-width:899px){.hero .in{padding-top:92px}.mchat{display:grid;width:100%;max-width:340px;border-radius:18px;overflow:hidden;color:#E6EAF0;background:linear-gradient(180deg,rgba(18,24,37,.84),rgba(11,15,23,.9));border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.mchat .mh{display:flex;align-items:center;gap:8px;padding:9px 12px;border-bottom:1px solid rgba(255,255,255,.09);font-size:13.5px;font-weight:500}.mchat .mp{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:11.5px;color:#9FE8C8;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.3);padding:3px 8px;border-radius:999px}.mchat .mp i{width:6px;height:6px;border-radius:50%;background:#34D399}.mchat .mb{display:grid;gap:8px;padding:10px 12px 12px}.mchat .mu{justify-self:end;display:flex;align-items:center;gap:7px;background:rgba(37,99,235,.92);border-radius:12px 12px 4px 12px;padding:7px 10px;font-size:13px;font-weight:500;color:#fff}.mchat .ms{display:flex;align-items:center;gap:10px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.38);border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.3;color:#D5DBE4}.mchat .ms b{font-size:15px;font-weight:700;color:#B8F5DB}.mchat .ml{width:30px;height:30px;border-radius:50%;background:rgba(52,211,153,.2);display:grid;place-items:center;flex:none}}
-@media(max-width:899px) and (max-height:600px){.mchat{display:none}.hero .in{padding-top:120px}}
+@media(max-width:899px){.hero .in>*{transition:opacity .45s ease-out}.hero .in>*:nth-child(n+3){transition-delay:.12s}.hero .in>*:nth-child(n+5){transition-delay:.24s}.hero.intro .in>*{opacity:0}.hero .replay{top:84px!important;bottom:auto!important;right:auto!important;left:14px;padding:7px 12px;font-size:13px}}
 .hero h1{font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.03em}
 .hero .lede{font-size:clamp(17px,1.5vw,20px);color:#D5DBE4;max-width:560px}
 .ask{display:flex;align-items:center;height:60px;padding:0 6px 0 18px;border-radius:16px;margin-top:6px}
@@ -151,14 +149,14 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stats div{border-bottom:0}}
 </style>
 <header class="hero" id="top">
+<script>(function(){var h=document.currentScript.parentElement,s=null;try{s=sessionStorage.getItem('agit-intro')}catch(e){}if(matchMedia('(max-width:899px)').matches&&!s&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(navigator.connection&&navigator.connection.saveData)){h.classList.add('intro');try{sessionStorage.setItem('agit-intro','1')}catch(e){}}})()</script>
 <video muted playsinline id="heroV" aria-hidden="true"></video>
 <button class="replay" id="heroPause" type="button" hidden aria-label="Pause background video">Pause</button>
 <div class="shade"></div>
 <div class="wrap in">
-<div class="mchat" role="img" aria-label="Example: a client contract uploaded to a private AI workspace is marked Secure and stays inside the company workspace"><div class="mh"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9DB8FF" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4" stroke-linecap="round"/></svg>Private AI Workspace<span class="mp"><i></i>Protected</span></div><div class="mb"><div class="mu"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Client_Contract_2026.pdf</div><div class="ms"><span class="ml"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6EE7B7" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span><b>Secure</b><br>Stays inside your company workspace.</span></div></div></div>
-<p style="color:#C9D0DB;font-size:15px">South Florida · Northeast · SoCal · Worldwide</p>
+<p style="color:#C9D0DB;font-size:15px">AI &amp; IT Consulting · South Florida · Worldwide</p>
 <h1>Carrier agnostic.<br>Client first.</h1>
-<p class="lede">AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice. One advisor across 500+ providers.</p>
+<p class="lede">Secure AI for your team. Plus the cybersecurity, cloud and connectivity your business runs on.</p>
 <form class="ask glass" id="ask" aria-label="Start a request"><label for="need" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">What do you need?</label><input id="need" placeholder="What do you need?" autocomplete="off" enterkeyhint="go"><button type="submit" aria-label="Continue to the quote form"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button></form>
 <div class="chips" id="chips"><button data-need="AI readiness review" data-q="How can our staff use AI safely?" aria-pressed="false">Safe AI for staff</button><button data-need="AI readiness review" data-q="What is an AI readiness check?" aria-pressed="false">AI readiness check</button><button data-need="Bill or contract review" data-q="Can you help lower our phone and internet bills?" aria-pressed="false">Lower my IT bills</button><button data-need="Managed LEO satellite" data-q="How does satellite internet work for a business?" aria-pressed="false">Satellite internet</button></div>
 <p class="trust">Engineer-led advice, zero fees. The provider you choose pays us. <a href="/how-we-get-paid">How we get paid</a></p>
@@ -375,8 +373,9 @@ try{const r=live?await fetch('/',{method:'POST',headers:{'Content-Type':'applica
 catch(err){ferr.textContent='Something went wrong. Email solutions@americanglobalit.com instead.';btn.disabled=false;return}
 if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3'});
-const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
-hv.poster=hp?'/media/hero-ai_9x16.jpg':((heroCalm||heroSave)?'/media/hero-chat_16x9.jpg':'/media/hero-chat_16x9_start.jpg');
+const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;
+const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
+hv.poster=hp?'/media/hero-phone_end.jpg':((heroCalm||heroSave)?'/media/hero-chat_16x9.jpg':'/media/hero-chat_16x9_start.jpg');
 if(!hp&&!heroSave){const hb=document.getElementById('heroPause');
 const hgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{})};
 hv.addEventListener('play',()=>{hb.hidden=false;hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')});
@@ -384,6 +383,18 @@ hv.addEventListener('pause',()=>{if(!hv.ended){hb.textContent='Play';hb.setAttri
 hv.addEventListener('ended',()=>{hb.textContent='↻ Replay';hb.setAttribute('aria-label','Replay background video')});
 hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-chat_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
 if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-chat_16x9.mp4';hgo()}}
+if(hp){const hb=document.getElementById('heroPause'),hero=document.querySelector('.hero'),PV='/media/hero-phone.mp4';
+const reveal=()=>hero.classList.remove('intro');
+const pgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{reveal();hv.removeAttribute('src');hv.load();hv.poster='/media/hero-phone_end.jpg';hb.hidden=true})};
+hv.addEventListener('play',()=>{hb.hidden=false;hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')});
+hv.addEventListener('pause',()=>{if(!hv.ended){hb.textContent='Play';hb.setAttribute('aria-label','Play background video')}});
+hv.addEventListener('ended',()=>{reveal();hb.textContent='↻ Replay';hb.setAttribute('aria-label','Replay background video')});
+hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src=PV;if(hv.paused||hv.ended)pgo();else hv.pause()};
+if(hero.classList.contains('intro')){hv.poster='/media/hero-phone_start.jpg';hv.src=PV;
+hv.addEventListener('timeupdate',()=>{if(hv.currentTime>=3.9)reveal()});
+const skip=()=>{if(hero.classList.contains('intro')){reveal();if(hv.currentTime<4.3)hv.currentTime=4.3}['pointerdown','keydown','scroll'].forEach(t=>removeEventListener(t,skip,true))};
+['pointerdown','keydown','scroll'].forEach(t=>addEventListener(t,skip,{capture:true,passive:true}));setTimeout(reveal,12000);pgo()}
+else if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';lv.src=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';
