@@ -372,14 +372,14 @@ catch(err){ferr.textContent='Something went wrong. Email solutions@americangloba
 if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3'});
 const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
-hv.poster=hp?'/media/hero-ai_9x16.jpg':((heroCalm||heroSave)?'/media/hero-ai_16x9.jpg':'/media/hero-ai_16x9_start.jpg');
+hv.poster=hp?'/media/hero-ai_9x16.jpg':((heroCalm||heroSave)?'/media/hero-chat_16x9.jpg':'/media/hero-chat_16x9_start.jpg');
 if(!hp&&!heroSave){const hb=document.getElementById('heroPause');
 const hgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{})};
 hv.addEventListener('play',()=>{hb.hidden=false;hb.textContent='Pause';hb.setAttribute('aria-label','Pause background video')});
 hv.addEventListener('pause',()=>{if(!hv.ended){hb.textContent='Play';hb.setAttribute('aria-label','Play background video')}});
 hv.addEventListener('ended',()=>{hb.textContent='↻ Replay';hb.setAttribute('aria-label','Replay background video')});
-hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-ai_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
-if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-ai_16x9.mp4';hgo()}}
+hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-chat_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
+if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-chat_16x9.mp4';hgo()}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';lv.src=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';
