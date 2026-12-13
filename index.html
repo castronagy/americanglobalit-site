@@ -105,12 +105,13 @@ p{margin:0}
 
 <style>
 nav{position:fixed;top:12px;left:12px;right:12px;z-index:20;height:60px;padding:0 10px 0 18px;border-radius:18px;display:flex;align-items:center;justify-content:space-between}
-nav img{height:28px;width:auto;display:block}@media(max-width:374px){nav img{height:24px}}@media(min-width:900px){nav img{height:42px}}
+nav img{height:32px;width:auto;display:block;filter:drop-shadow(0 1px 2px rgb(0 0 0 / .5))}@media(min-width:900px){nav{height:68px}nav img{height:52px}}
 nav .links{display:none;gap:30px;font-size:15px}
 nav .links a{text-decoration:none}
 nav .cta{display:flex;align-items:center;gap:6px}
 nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .burger{width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:899px){nav{left:8px;right:8px;padding:0 6px 0 14px}nav .cta{gap:2px}nav .cta .btn{padding:0 12px}.burger{width:42px}}@media(max-width:389px){nav img{height:30px}}@media(max-width:374px){nav img{height:28px}}@media(max-width:359px){nav img{height:22px}nav .cta .btn{padding:0 10px}}
 @media(min-width:900px){nav{left:max(16px,calc(50% - 600px));right:max(16px,calc(50% - 600px))}nav .links{display:flex}.burger{display:none}}
 .menu{position:fixed;inset:0;z-index:30;background:rgba(11,15,23,.96);display:none;flex-direction:column;padding:96px 28px 28px;gap:6px}
 .menu.open{display:flex}
@@ -118,7 +119,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .menu .x{position:absolute;top:18px;right:18px;width:48px;height:48px;background:none;border:0;color:#fff;font-size:30px;cursor:pointer}
 </style>
 <nav class="glass" aria-label="Main">
-<a href="#top" aria-label="American Global IT Consultants, home"><img src="/img/agit-logo.svg" alt="American Global IT Consultants"></a>
+<a href="#top" aria-label="American Global IT Consultants, home"><img src="/img/agit-logo-nav.svg" alt="American Global IT Consultants" width="613" height="100"></a>
 <div class="links"><a href="#leo">Managed LEO</a><a href="#ai">AI Readiness</a><a href="#solutions">Solutions</a><a href="#insights">Insights</a></div>
 <div class="cta"><a class="btn" href="#contact">Get a quote</a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h16M3 15h16"/></svg></button></div>
 </nav>
