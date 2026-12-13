@@ -12,7 +12,7 @@ $0 to you. The provider you choose pays us. [How we get paid](https://www.americ
 
 **Independent** Carrier agnostic
 
-**Decades** Advisor experience
+**Decades** of advisor experience
 
 **One** Point of contact
 
@@ -46,7 +46,7 @@ When off-the-shelf won't do, we build around how you work.
 
 ## Everything your business needs, from one advisor.
 
-We design, source and manage the full stack of business technology across every provider in the market.
+We design, source and manage the full stack of business technology across every provider in the market. One advisor runs your account, backed by engineers who each focus on one category.
 
 ### AI Management & Security
 
@@ -168,26 +168,6 @@ Carrier reps come and go. When yours leaves, your account restarts: new relation
 **$0**
 
 In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.
-
-## A specialist for every category.
-
-One advisor runs your account. Behind them is a bench of engineers who each focus on one category, so every recommendation comes from someone who works on it every day.
-
-**Your advisor** One point of contact for every decision.
-
-**AI & Security** Readiness, governance and data protection.
-
-**Connectivity & LEO** Fiber, SD-WAN, SASE and managed LEO.
-
-**Voice & CX** UCaaS, Teams voice, contact center.
-
-**Cybersecurity** EDR and MDR, zero trust, vCISO.
-
-**Cloud & Data Center** Public and private cloud, colocation.
-
-**Mobility & IoT** 5G, devices, cameras, sensors.
-
-**Contracts & Pricing** Competing bids, renewals, bill audits.
 
 ## Local roots, global reach.
 

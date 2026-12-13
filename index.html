@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded',function(){if(!window.__agitNeedsCo
 
 <meta charset="utf-8">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/media/hero-card_start.jpg" as="image" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" href="/media/hero-chat-card_start.jpg" as="image" media="(max-width:899px)" fetchpriority="high">
 <link rel="preload" href="/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carrier-Agnostic AI & IT Consulting, South Florida | AGIT</title>
@@ -105,7 +105,7 @@ p{margin:0}
 
 <style>
 nav{position:fixed;top:12px;left:12px;right:12px;z-index:20;height:60px;padding:0 10px 0 18px;border-radius:18px;display:flex;align-items:center;justify-content:space-between}
-nav img{height:30px;display:block}
+nav img{height:32px;width:auto;display:block}@media(min-width:900px){nav img{height:42px}}
 nav .links{display:none;gap:30px;font-size:15px}
 nav .links a{text-decoration:none}
 nav .cta{display:flex;align-items:center;gap:6px}
@@ -128,17 +128,17 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 @media(min-width:900px){.hero video{object-position:30% 50%}}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,23,.12) 0%,rgba(11,15,23,.3) 40%,rgba(11,15,23,.92) 76%,#0B0F17 100%)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,23,.08) 0%,rgba(11,15,23,.22) 40%,rgba(11,15,23,.86) 76%,#0B0F17 100%)}
 @media(min-width:900px){.hero .shade{background:linear-gradient(90deg,rgba(11,15,23,.8) 0%,rgba(11,15,23,.62) 44%,rgba(11,15,23,.18) 66%,rgba(11,15,23,0) 76%),linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 22%)}}
 .hero h1,.hero .lede{text-shadow:0 2px 24px rgb(0 0 0 / .45)}
 .hero .in{position:relative;width:100%;padding-bottom:36px;padding-top:120px;display:grid;gap:18px;max-width:700px}
 .pblur,.pcard{display:none}
 @media(max-width:899px){
-.pblur{display:block;position:absolute;inset:-24px;background:#0B0F17 url(/media/hero-phone_end.jpg) 50% 50%/cover;filter:blur(10px) brightness(.62);opacity:0;transition:opacity .6s ease-in-out;pointer-events:none}
+.pblur{display:block;position:absolute;inset:-24px;background:#0B0F17 url(/media/hero-phone_room.jpg) 50% 50%/cover;filter:blur(10px) brightness(.62);opacity:0;transition:opacity .6s ease-in-out;pointer-events:none}
 .hero.intro .pblur{opacity:1;transition:none}
-.pcard{display:block;position:absolute;left:50%;top:50%;width:min(340px,88vw);z-index:2;pointer-events:none;opacity:0;transform:translate(calc(-50% + 22vw),calc(-50% - 21svh)) scale(.12);transition:transform .6s cubic-bezier(.45,0,.55,1),opacity .3s ease-in .3s}
+.pcard{display:block;position:absolute;left:50%;top:50%;width:min(340px,88vw);z-index:2;pointer-events:none;opacity:0;transform:translate(calc(-50% + 19vw),calc(-50% - 9svh)) scale(.12);transition:transform .6s cubic-bezier(.45,0,.55,1),opacity .3s ease-in .3s}
 .hero.intro .pcard{opacity:1;transform:translate(-50%,-50%);transition:none}
-.hero .pcard video{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:680/534;object-fit:cover;border-radius:17px;background:#151b27;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.hero .pcard video{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:688/882;object-fit:cover;border-radius:17px;background:#151b27;box-shadow:0 18px 50px rgba(0,0,0,.5)}
 .pcard p{margin-top:10px;text-align:center;font-size:12px;color:rgba(230,234,240,.8);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 #heroV{transition:transform .9s ease-out}
 .hero.intro #heroV{transform:scale(1.06);transition:none}
@@ -167,8 +167,8 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <button class="replay" id="heroPause" type="button" hidden aria-label="Pause background video">Pause</button>
 <div class="pblur" aria-hidden="true"></div>
 <div class="shade"></div>
-<div class="pcard" aria-hidden="true"><video id="pcv" muted playsinline preload="none" width="680" height="534"></video><p>Simulated example. Features vary by platform.</p></div>
-<script>if(document.getElementById('top').classList.contains('intro'))document.getElementById('pcv').poster='/media/hero-card_start.jpg'</script>
+<div class="pcard" aria-hidden="true"><video id="pcv" muted playsinline preload="none" width="688" height="882"></video><p>Simulated example. Features vary by platform.</p></div>
+<script>if(document.getElementById('top').classList.contains('intro'))document.getElementById('pcv').poster='/media/hero-chat-card_start.jpg'</script>
 <div class="wrap in">
 <p style="color:#C9D0DB;font-size:15px">Carrier agnostic · Client first</p>
 <h1>Secure AI and IT consulting for South Florida businesses.</h1>
@@ -179,7 +179,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 </div>
 </header>
 <main id="main">
-<div class="wrap"><div class="stats" aria-label="At a glance"><div><b>$0</b><span>Cost to you for advisory</span></div><div><b>Independent</b><span>Carrier agnostic</span></div><div><b>Decades</b><span>Advisor experience</span></div><div><b>One</b><span>Point of contact</span></div></div></div>
+<div class="wrap"><div class="stats" aria-label="At a glance"><div><b>$0</b><span>Cost to you for advisory</span></div><div><b>Independent</b><span>Carrier agnostic</span></div><div><b>Decades</b><span>of advisor experience</span></div><div><b>One</b><span>Point of contact</span></div></div></div>
 
 <style>
 .two{display:grid;gap:28px}
@@ -207,7 +207,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 </section>
 
 <section class="band" id="solutions"><div class="wrap">
-<div style="max-width:720px;display:grid;gap:12px;margin-bottom:28px"><h2>Everything your business needs, from one advisor.</h2><p style="color:var(--soft);font-size:17px">We design, source and manage the full stack of business technology across every provider in the market.</p></div>
+<div style="max-width:720px;display:grid;gap:12px;margin-bottom:28px"><h2>Everything your business needs, from one advisor.</h2><p style="color:var(--soft);font-size:17px">We design, source and manage the full stack of business technology across every provider in the market. One advisor runs your account, backed by engineers who each focus on one category.</p></div>
 <div class="list" id="sol"><div class="row" open><button aria-expanded="true"><span>AI Management &amp; Security</span><span aria-hidden="true">+</span></button><div class="body">Adopt AI with governance and guardrails in place, from readiness assessment through managed operations.<ul><li>AI readiness assessments and use case roadmaps</li><li>AI governance, policy and acceptable use frameworks</li><li>Data protection and DLP for generative AI tools</li><li>Shadow AI discovery, identity and access controls</li><li>Private AI hosting, GPU and data platform infrastructure</li><li>Agentic AI deployment and managed AI operations</li></ul></div></div><div class="row"><button aria-expanded="false"><span>Connectivity &amp; Network</span><span aria-hidden="true">+</span></button><div class="body">Carrier-agnostic connectivity for single sites, multi-location operations and global teams.<ul><li>Dedicated fiber, broadband, business internet</li><li>Managed LEO satellite internet</li><li>SD-WAN and SASE architecture</li><li>Network as a Service (NaaS)</li><li>Wireless backup (4G/5G, satellite)</li><li>Distributed Antenna Systems (DAS)</li><li>Network assessments and RFP support</li></ul></div></div><div class="row"><button aria-expanded="false"><span>Voice, Communications &amp; CX</span><span aria-hidden="true">+</span></button><div class="body">Modern voice and customer engagement platforms that scale with your operation.<ul><li>UCaaS, Cloud PBX, Microsoft Teams Voice</li><li>Contact center as a service (CCaaS)</li><li>IVR, ACD, omnichannel engagement</li><li>POTS replacement</li><li>Conversational AI and chatbots</li><li>CRM and ERP integrations</li></ul></div></div><div class="row"><button aria-expanded="false"><span>Cybersecurity</span><span aria-hidden="true">+</span></button><div class="body">End-to-end protection across users, networks, data and compliance frameworks.<ul><li>vCISO, vulnerability assessments, penetration testing</li><li>Managed firewall, endpoint protection</li><li>EDR and MDR (managed detection and response)</li><li>Zero Trust, identity and access management</li><li>SIEM, intrusion detection, SOC-as-a-Service</li><li>Incident response and recovery</li><li>Governance, risk and compliance (GRC)</li></ul></div></div><div class="row"><button aria-expanded="false"><span>Cloud &amp; IT Services</span><span aria-hidden="true">+</span></button><div class="body">Infrastructure, cloud and managed services matched to growth and resilience.<ul><li>Public cloud (AWS, Azure, GCP, Oracle)</li><li>Private cloud, hybrid, IaaS / PaaS</li><li>Data center and colocation</li><li>IT as a Service and managed helpdesk</li><li>Cloud migration and application modernization</li><li>Software license optimization</li></ul></div></div><div class="row"><button aria-expanded="false"><span>Mobility</span><span aria-hidden="true">+</span></button><div class="body">Wireless and mobile solutions for distributed teams and field operations.<ul><li>LTE / 4G / 5G connectivity</li><li>Mobile Device Management (MDM / MDaaS)</li><li>POTS replacement over cellular</li><li>Mobility expense optimization</li><li>Handsets, tablets, eSIM provisioning</li><li>In-building DAS and neutral-host DAS</li></ul></div></div><div class="row"><button aria-expanded="false"><span>IoT</span><span aria-hidden="true">+</span></button><div class="body">Smart building, surveillance and operational sensors for modern facilities.<ul><li>Video surveillance and access control</li><li>Environmental and operational sensors</li><li>Energy management (EV chargers, solar)</li><li>Vertical-specific (hospitality, healthcare, retail)</li><li>IoT data analysis and reporting</li></ul></div></div><div class="row"><button aria-expanded="false"><span>Advisory &amp; Strategy</span><span aria-hidden="true">+</span></button><div class="body">Independent technology decisions, supported end to end, from assessment through renewal.<ul><li>Carrier RFP support and technical spec review</li><li>Contract review and second opinion</li><li>Vendor consolidation analysis</li><li>Technology stack assessments</li><li>Renewal benchmarking</li><li>Lifecycle management</li></ul></div></div></div>
 </div></section>
 
@@ -245,14 +245,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <div class="zero"><b>$0</b><p style="margin-top:14px;color:var(--soft)">In advisory and engineering fees. Design, competing bids, contract review, install and support after go-live are paid for by the provider you choose, for as long as you're a customer. That's why we stick around.</p></div>
 </div></section>
 
-<style>
-.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 18px;font-size:14px}
-@media(min-width:900px){.team{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.team b{display:block;font-weight:500;color:#fff;font-size:15px}
-.team span{color:var(--mut)}
-</style>
-<section class="band"><div class="wrap"><div style="max-width:720px;display:grid;gap:12px;margin-bottom:28px"><h2>A specialist for every category.</h2><p style="color:var(--soft);font-size:17px">One advisor runs your account. Behind them is a bench of engineers who each focus on one category, so every recommendation comes from someone who works on it every day.</p></div>
-<div class="team"><div><b>Your advisor</b><span>One point of contact for every decision.</span></div><div><b>AI &amp; Security</b><span>Readiness, governance and data protection.</span></div><div><b>Connectivity &amp; LEO</b><span>Fiber, SD-WAN, SASE and managed LEO.</span></div><div><b>Voice &amp; CX</b><span>UCaaS, Teams voice, contact center.</span></div><div><b>Cybersecurity</b><span>EDR and MDR, zero trust, vCISO.</span></div><div><b>Cloud &amp; Data Center</b><span>Public and private cloud, colocation.</span></div><div><b>Mobility &amp; IoT</b><span>5G, devices, cameras, sensors.</span></div><div><b>Contracts &amp; Pricing</b><span>Competing bids, renewals, bill audits.</span></div></div></div></section>
+
 
 <style>
 .mk{display:grid;gap:0;border-top:1px solid var(--line)}
@@ -338,7 +331,7 @@ footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 
 footer a{text-decoration:none}
 </style>
 </main>
-<footer><div class="wrap g"><div><img src="/img/logo.svg" alt="American Global IT Consultants" style="height:34px;display:block"><p class="fabout">American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice from across the market, at no cost to you.</p><p style="margin-top:10px;color:#fff">Carrier agnostic. Client first.</p></div><div class="cols"><div><b>Solutions</b><a href="/ai-readiness">AI readiness</a><a href="/ai-cybersecurity">AI Cybersecurity</a><a href="/business-internet-quotes">Business internet quotes</a><a href="/bill-review">Free bill review</a><a href="/managed-leo-miami">Managed LEO in Miami</a><a href="/business-internet-fort-lauderdale">Business internet, Fort Lauderdale</a></div><div><b>Company</b><a href="/how-we-get-paid">How we get paid</a><a href="/insights/">Insights</a><a href="/quote">Get a quote</a><a href="https://calendar.app.google/61kEGv56o4iugtFS7">Book a consultation</a></div></div><div><b>Contact</b><a href="tel:+17869573602" style="color:#fff">(786) 957-3602</a><br><a href="mailto:solutions@americanglobalit.com" style="color:#fff">solutions@americanglobalit.com</a><p style="margin-top:12px">Serving South Florida (Miami, Fort Lauderdale, Boca Raton and West Palm Beach), the Northeast and Southern California, with multi-site clients worldwide.</p><p style="margin-top:16px;font-size:13px">© 2026 American Global IT Consultants · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/accessibility">Accessibility</a></p></div></div></footer>
+<footer><div class="wrap g"><div><img src="/img/logo.svg" alt="American Global IT Consultants" style="height:50px;width:auto;display:block"><p class="fabout">American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice from across the market, at no cost to you.</p><p style="margin-top:10px;color:#fff">Carrier agnostic. Client first.</p></div><div class="cols"><div><b>Solutions</b><a href="/ai-readiness">AI readiness</a><a href="/ai-cybersecurity">AI Cybersecurity</a><a href="/business-internet-quotes">Business internet quotes</a><a href="/bill-review">Free bill review</a><a href="/managed-leo-miami">Managed LEO in Miami</a><a href="/business-internet-fort-lauderdale">Business internet, Fort Lauderdale</a></div><div><b>Company</b><a href="/how-we-get-paid">How we get paid</a><a href="/insights/">Insights</a><a href="/quote">Get a quote</a><a href="https://calendar.app.google/61kEGv56o4iugtFS7">Book a consultation</a></div></div><div><b>Contact</b><a href="tel:+17869573602" style="color:#fff">(786) 957-3602</a><br><a href="mailto:solutions@americanglobalit.com" style="color:#fff">solutions@americanglobalit.com</a><p style="margin-top:12px">Serving South Florida (Miami, Fort Lauderdale, Boca Raton and West Palm Beach), the Northeast and Southern California, with multi-site clients worldwide.</p><p style="margin-top:16px;font-size:13px">© 2026 American Global IT Consultants · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/accessibility">Accessibility</a></p></div></div></footer>
 
 <script src="/js/site-chat.js" defer></script>
 <script>
@@ -393,7 +386,7 @@ if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3'});
 const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;
 const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
-hv.poster=hp?'/media/hero-phone_end.jpg':((heroCalm||heroSave)?'/media/hero-chat_16x9.jpg':'/media/hero-chat_16x9_start.jpg');
+hv.poster=hp?'/media/hero-phone_room.jpg':((heroCalm||heroSave)?'/media/hero-chat_16x9.jpg':'/media/hero-chat_16x9_start.jpg');
 if(!hp){const fit=()=>{const W=innerWidth,H=hv.clientHeight||innerHeight,sc=Math.max(W/1920,H/1080),ex=1920*sc-W;if(ex<1){hv.style.objectPosition='50% 50%';return}const c=Math.min(ex,Math.max(0,1776*sc-(W-Math.max(24,W*.03))));hv.style.objectPosition=(100*c/ex).toFixed(1)+'% 50%'};fit();addEventListener('resize',fit,{passive:true})}
 if(!hp&&!heroSave){const hb=document.getElementById('heroPause');
 const hgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{})};
@@ -402,7 +395,7 @@ hv.addEventListener('pause',()=>{if(!hv.ended){hb.textContent='Play';hb.setAttri
 hv.addEventListener('ended',()=>{hb.textContent='↻ Replay';hb.setAttribute('aria-label','Replay background video')});
 hb.onclick=()=>{if(!hv.getAttribute('src'))hv.src='/media/hero-chat_16x9.mp4';if(hv.paused||hv.ended)hgo();else hv.pause()};
 if(heroCalm){hb.hidden=false;hb.textContent='▶ Play';hb.setAttribute('aria-label','Play background video')}else{hv.src='/media/hero-chat_16x9.mp4';hgo()}}
-if(hp){const hb=document.getElementById('heroPause'),hero=document.querySelector('.hero'),pcv=document.getElementById('pcv'),CV='/media/hero-card.mp4',CP='/media/hero-card_start.jpg';
+if(hp){const hb=document.getElementById('heroPause'),hero=document.querySelector('.hero'),pcv=document.getElementById('pcv'),CV='/media/hero-chat-card.mp4',CP='/media/hero-chat-card_start.jpg';
 const done=()=>{hb.hidden=false;hb.textContent='\u21bb Replay';hb.setAttribute('aria-label','Replay the chat example')};
 const finish=()=>{if(!hero.classList.contains('intro'))return;hero.classList.remove('intro');try{pcv.pause()}catch(e){}done()};
 const run=()=>{hb.hidden=true;if(!pcv.getAttribute('src')){pcv.poster=CP;pcv.src=CV}pcv.currentTime=0;const p=pcv.play();if(p)p.catch(finish)};
@@ -411,7 +404,7 @@ const arm=()=>{const skip=()=>{finish();['pointerdown','keydown','scroll'].forEa
 hb.onclick=()=>{hero.classList.add('intro');run();setTimeout(arm,300)};
 if(hero.classList.contains('intro')){
 const im=new Image();im.onload=im.onerror=()=>requestAnimationFrame(()=>setTimeout(run,0));im.src=CP;
-setTimeout(finish,Math.max(0,3000-performance.now()));arm()}
+setTimeout(finish,Math.max(0,11500-performance.now()));arm()}
 else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','Play the chat example')}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
