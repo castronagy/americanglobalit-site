@@ -139,9 +139,9 @@ Independent technology decisions, supported end to end, from assessment through 
 
 Under a minute. An advisor replies by email. No cost to you, ever.
 
-Carrier reps come and go. When yours leaves, your account restarts. We are a long-term partner, well beyond any one contract.
+Carrier reps come and go. We stay with you, contract after contract.
 
-[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How the comparison works](https://www.americanglobalit.com/business-internet-quotes) · [Spend & renewal review](https://www.americanglobalit.com/bill-review)
+[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How quotes work](https://www.americanglobalit.com/business-internet-quotes) · [Spend review](https://www.americanglobalit.com/bill-review)
 
 Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
 
@@ -157,9 +157,9 @@ Get a Managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.c
 
 ## Local roots, global reach.
 
-Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), Boca Raton and West Palm Beach. Local roots in the Northeast and Southern California, with clients across the US, Latin America, Europe and Asia.
+Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), Boca Raton and West Palm Beach. Clients across the US and worldwide.
 
-For hospitality, healthcare, multi-site retail, professional services, property management and finance, from one site to 100+ locations.
+Hospitality, healthcare, retail, finance and more, from one site to 100+ locations.
 
 ## Insights
 
