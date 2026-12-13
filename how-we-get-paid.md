@@ -40,7 +40,7 @@ Every carrier and technology provider pays someone to bring in business: a direc
 
 ## Who is behind the advice
 
-A Florida-based advisory practice with nearly 100 years of combined experience across our advisors and engineers, most of it inside the largest carriers and enterprise IT organizations. We know how providers price, where the margin lives and where corners get cut, because we used to be on that side.
+A Florida-based advisory practice whose advisors and engineers bring decades of enterprise technology experience. We know how providers price, where the margin lives and where corners get cut.
 
 Related: [how the quote comparison works](https://www.americanglobalit.com/business-internet-quotes), [the free bill review](https://www.americanglobalit.com/bill-review), and [AI cybersecurity for business](https://www.americanglobalit.com/ai-cybersecurity).
 

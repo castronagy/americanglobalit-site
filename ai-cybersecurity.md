@@ -3,7 +3,7 @@
 [Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 9, 2026
 
 
-**AI cybersecurity has two sides, and most businesses have bought neither properly.** One is AI that catches attacks faster than people can: behavioral endpoint detection and a 24/7 SOC. The other is securing the AI your team already uses: finding shadow AI, stopping company data leaving in a prompt, setting access rules. We are independent advisors who source and manage both from 500+ providers, and the provider you choose pays us.
+**AI cybersecurity has two sides, and most businesses have bought neither properly.** One is AI that catches attacks faster than people can: behavioral endpoint detection and a 24/7 SOC. The other is securing the AI your team already uses: finding shadow AI, stopping company data leaving in a prompt, setting access rules. We are independent advisors who source and manage both from across the market, and the provider you choose pays us.
 
 ## Why it matters
 

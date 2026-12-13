@@ -1,18 +1,18 @@
-# American Global IT Consultants: Carrier-Agnostic IT Advisor
+# American Global IT Consultants: Carrier-Agnostic AI & IT Consulting
 
-South Florida · Northeast · SoCal · Worldwide
+Carrier agnostic · Client first
 
-## Carrier agnostic. Client first.
+## Secure AI and IT consulting for South Florida businesses.
 
-AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice. One advisor across 500+ providers.
+Private AI workspaces and custom AI builds, plus the cybersecurity, cloud and connectivity your business runs on.
 
-Engineer-led advice, zero fees. The provider you choose pays us. [How we get paid](https://www.americanglobalit.com/how-we-get-paid)
-
-**500+** Technology providers
+$0 to you. The provider you choose pays us. [How we get paid](https://www.americanglobalit.com/how-we-get-paid)
 
 **$0** Cost to you for advisory
 
-**~100 yrs** Combined carrier and IT experience
+**Independent** Carrier agnostic
+
+**Decades** Advisor experience
 
 **One** Point of contact
 
@@ -155,13 +155,13 @@ Get competing quotes
 
 ## Why work with us instead of going direct?
 
-Carrier reps come and go. When yours leaves, your account restarts: new relationship, new learning curve, same contract. Our advisors spent careers inside the largest carriers. We know how they price, where margins live and where corners get cut. Our loyalty is to you, not the carrier.
+Carrier reps come and go. When yours leaves, your account restarts: new relationship, new learning curve, same contract. Our advisors bring decades of experience. We know how providers price, where margins live and where corners get cut. Our loyalty is to you, not the carrier.
 
-- Nearly 100 years of combined carrier and enterprise IT experience across our advisors and engineers.
+- Advisors with decades of experience.
 - The provider you choose pays us. You never get an invoice from us.
-- No carrier quotas. No hidden incentives.
-- Access to every provider in the market.
-- A long-term advisor, not a revolving door of reps.
+- No hidden incentives.
+- The right fit, sourced from across the market.
+- A long-term partner to your business, well beyond any one contract.
 
 [How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [See an example engagement](https://www.americanglobalit.com/bill-review#example)
 
@@ -219,9 +219,9 @@ Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugt
 
 Call: [(786) 957-3602](tel:+17869573602)
 
-## Straight answers, every other week.
+## Insights
 
-Short, sourced guides on the internet, phone, security and AI decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
+Short, sourced guides on the AI, security, internet and phone decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
 
 December 9, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
@@ -237,11 +237,11 @@ Nothing. Advisory, engineering and project support are free to you. The provider
 
 ### If providers pay you, how do you stay unbiased?
 
-We carry no quotas and no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.
+We have no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.
 
 ### Who do you work for?
 
-You. We are carrier agnostic with no quotas, and our loyalty is to you, the customer.
+You. We are carrier agnostic, so our loyalty is to you, the customer, not to any provider.
 
 ### What is managed LEO satellite internet?
 
@@ -253,7 +253,7 @@ Your service contract is with the provider you choose, so refunds, credits and c
 
 ### What does carrier agnostic mean?
 
-We are not tied to any provider. We compare options across 500+ technology providers and recommend what fits your sites, budget and risk.
+We are not tied to any provider. We compare options from across the market and recommend what fits your sites, budget and risk.
 
 ### What does an AI readiness review cover?
 
@@ -269,6 +269,6 @@ Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Be
 
 ## About
 
-American Global IT Consultants is an independent, carrier-agnostic technology advisor headquartered in South Florida. We compare 500+ providers for AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice, at no cost to you.
+American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, managed LEO satellite and voice from across the market, at no cost to you.
 
 Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote)
