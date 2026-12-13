@@ -3,7 +3,7 @@
 [Home](https://www.americanglobalit.com/) · Get a Quote
 
 
-**Two minutes here, an advisor replies by email within one business day.** Competing bids across hundreds of providers, a contract second opinion, or an AI readiness review. No fee to you, ever: the provider you choose pays us.
+**Under a minute here, an advisor replies by email within one business day.** Competing bids across hundreds of providers, a contract second opinion, or an AI readiness review. No fee to you, ever: the provider you choose pays us.
 
 ## Tell us what you need
 

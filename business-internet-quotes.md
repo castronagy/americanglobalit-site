@@ -24,7 +24,7 @@ Most offices sign one carrier's renewal because getting three real quotes takes 
 
 ## How it works
 
-1. **Send the basics.** Address, what you have now, when the contract ends. Two minutes on the form below.
+1. **Send the basics.** Address, what you have now, when the contract ends. Under a minute on the form below.
 2. **We pull availability and bids.** We check which networks reach your building and get competing quotes from the providers that fit, typically three to five.
 3. **You get one comparison.** Price, term, service level and backup, side by side, with our recommendation and the trade-offs.
 4. **You choose, we manage the order.** Install, number ports, failover setup and support after go-live. The provider you pick pays us.
@@ -63,6 +63,6 @@ Sometimes. We read the termination terms, check whether the provider has missed 
 
 ## Get competing business internet quotes
 
-Two minutes. An advisor replies by email with availability and next steps.
+Under a minute. An advisor replies by email with availability and next steps.
 
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.

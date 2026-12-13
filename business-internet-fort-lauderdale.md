@@ -78,7 +78,7 @@ Get my quotes
 
 ## Get competing business internet quotes in Fort Lauderdale
 
-Two minutes. An advisor replies by email with availability and next steps.
+Under a minute. An advisor replies by email with availability and next steps.
 
 Looking for satellite instead? See [managed LEO satellite internet in Miami](https://www.americanglobalit.com/managed-leo-miami), or the [main business internet quotes page](https://www.americanglobalit.com/business-internet-quotes) for every market we serve.
 

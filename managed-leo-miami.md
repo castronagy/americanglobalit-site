@@ -69,7 +69,7 @@ Get a managed LEO quote
 
 ## Get a managed LEO satellite quote in Miami
 
-Two minutes. An advisor replies by email with availability and next steps.
+Under a minute. An advisor replies by email with availability and next steps.
 
 Comparing options first? Read [which satellite backup fits a South Florida office](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office), or see [business internet quotes in Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale).
 

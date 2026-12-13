@@ -137,7 +137,7 @@ Independent technology decisions, supported end to end, from assessment through 
 
 ## Quotes, a spend review or an AI plan.
 
-Two minutes. An advisor replies by email. No cost to you, ever.
+Under a minute. An advisor replies by email. No cost to you, ever.
 
 Carrier reps come and go. When yours leaves, your account restarts. We are a long-term partner, well beyond any one contract.
 
