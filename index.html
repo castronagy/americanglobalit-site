@@ -403,22 +403,19 @@ if(hero.classList.contains('intro')){setTimeout(run,650);setTimeout(finish,14000
 else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','See the example chat')}}
 const lr=document.getElementById('leoReplay'),lv=document.getElementById('leoVid'),lpic=lv.parentElement;
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches,ldbg=/leodebug/.test(location.search);
-const lsrc=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';const lload=()=>{if(!lv.getAttribute('src'))lv.src=lsrc};new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lload();o.disconnect()}},{rootMargin:'600px 0px'}).observe(lpic);
-let lwd=0,ltry=0,ldone=false;const llog=[];const lnote=m=>{if(ldbg){llog.push(m);if(llog.length>4)llog.shift()}};
+const lfile=phone?'/video/leo-flow-9x16.mp4':'/video/leo-flow-16x9.mp4';lv.poster=phone?'/media/leo-flow-9x16.jpg':'/media/leo-flow-16x9.jpg';
+const lload=()=>{if(!lv.getAttribute('src'))lv.src=lfile};new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lload();o.disconnect()}},{rootMargin:'600px 0px'}).observe(lpic);
+const llog=[];const lnote=m=>{if(ldbg){llog.push(m);if(llog.length>5)llog.shift()}};
 const lshow=t=>{lr.textContent=t+(ldbg&&llog.length?' ('+llog.join(', ')+')':'');lr.hidden=false};
-const lnear=()=>lv.duration>1&&lv.currentTime>=lv.duration-.25;
-const lfin=()=>{ldone=true;clearTimeout(lwd);lshow('↻ Replay the dive')};
-let lskip=false;lv.addEventListener('timeupdate',()=>{if(lskip){if(lv.currentTime<lv.duration-1)lskip=false;return}if(!lv.paused&&!lv.seeking&&lnear())lv.pause()});
-lv.addEventListener('ended',lfin);
-lv.addEventListener('pause',()=>{if(ldone||lv.ended||lnear())lfin();else{clearTimeout(lwd);lshow('▶ Play the dive')}});
-lv.addEventListener('playing',()=>{clearTimeout(lwd);ldone=false;lr.hidden=true;lnote('playing')});
-lv.addEventListener('error',()=>lnote('err'+(lv.error?lv.error.code:'')));
-const lplay=(step,guard)=>{const id=++ltry,v=lv;lr.hidden=true;clearTimeout(lwd);let p;try{p=v.play()}catch(e){p=Promise.reject(e)}
-const fail=w=>{if(id!==ltry)return;lnote(step+':'+w);if(step==='a'&&guard)lreload();else lshow(ldone?'↻ Replay the dive':'▶ Play the dive')};
-if(p&&p.catch)p.catch(e=>fail(e&&e.name||'error'));const t0=v.currentTime;
-if(guard)lwd=setTimeout(()=>{if(id===ltry&&(v.paused||v.currentTime<t0+.1))fail('stalled')},2000)};
-const lreload=()=>{ltry++;lskip=true;try{lv.load()}catch(e){}lplay('b',true)};
-const lgo=()=>{lload();const again=ldone||lv.ended||lnear();ldone=false;if(again){lskip=true;try{lv.currentTime=0}catch(e){}}lplay('a',again)};
+let lwd=0,lid=0,lfresh=false;
+lv.addEventListener('playing',()=>{clearTimeout(lwd);lfresh=false;lr.hidden=true;lnote('playing')});
+lv.addEventListener('ended',()=>{clearTimeout(lwd);lshow('↻ Replay the dive')});
+lv.addEventListener('error',()=>{lnote('error'+(lv.error?lv.error.code:''))});
+/* If the video will not restart, load it again from a fresh address once; after that, Safari's own controls take over. */
+const lfail=(id,w)=>{if(id!==lid)return;lnote(w);if(!lfresh){lfresh=true;lid++;lv.src=lfile+'?r='+Date.now();lgo();return}lv.controls=true;lshow('▶ Play the dive')};
+function lgo(){lload();lr.hidden=true;if(lv.ended||(lv.duration&&lv.currentTime>=lv.duration-.05))lv.currentTime=0;
+const id=++lid;let p;try{p=lv.play()}catch(e){p=Promise.reject(e)}if(p&&p.catch)p.catch(e=>lfail(id,e&&e.name||'refused'));
+const t0=lv.currentTime;clearTimeout(lwd);lwd=setTimeout(()=>{if(lv.paused||lv.currentTime<t0+.1)lfail(id,'stalled')},3000)}
 lr.onclick=e=>{e.stopPropagation();lgo()};lpic.addEventListener('click',()=>{if(lv.paused)lgo()});
 if(still){lshow('▶ Play the dive')}
 else{let played=false;new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!played){played=true;lgo();o.disconnect()}})},{threshold:.45}).observe(lpic)}
