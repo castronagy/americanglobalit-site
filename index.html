@@ -242,6 +242,8 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .leo .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 18%);pointer-events:none}
 .leo .replay,.hero .replay,.aimedia .replay{position:absolute;right:14px;bottom:14px;z-index:2;padding:9px 15px;border-radius:999px;font-family:inherit;font-weight:500;font-size:14px;line-height:1;color:#fff;cursor:pointer;background:rgb(255 255 255 / .12);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgb(255 255 255/.18);box-shadow:inset 0 1px 0 rgb(255 255 255/.25),0 10px 40px rgb(0 0 0/.35)}
 .leo .replay[hidden],.hero .replay[hidden],.aimedia .replay[hidden]{display:none}
+.leo .replay{right:auto;left:14px;min-height:44px;padding:0 18px;display:inline-flex;align-items:center}
+.leo .pic{cursor:pointer}
 .hero .replay{top:84px;bottom:auto}@media(min-width:900px){.hero .replay{top:92px;right:max(14px,calc(50% - 600px));min-width:92px;text-align:center}}
 @media(max-width:899px){.hero .in{padding-bottom:92px}}
 .aimedia .replay{right:16px;bottom:16px;z-index:3}
@@ -398,14 +400,27 @@ const arm=()=>{const y0=scrollY;const skip=e=>{if(e&&e.type==='scroll'&&Math.abs
 hb.onclick=()=>{hb.hidden=true;pcStop();hero.classList.remove('intro');void hero.offsetWidth;hero.classList.add('intro');pcRender(0);pcScale();setTimeout(run,650);setTimeout(arm,300)};
 if(hero.classList.contains('intro')){setTimeout(run,650);setTimeout(finish,14000);setTimeout(arm,120)}
 else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','See the example chat')}}
-const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
-const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const lsrc=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';const lload=()=>{if(!lv.getAttribute('src'))lv.src=lsrc};new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lload();o.disconnect()}},{rootMargin:'600px 0px'}).observe(lv);
-const dive=()=>{lload();lr.hidden=true;lv.currentTime=0;const p=lv.play();if(p)p.catch(()=>{lr.hidden=false})};
-lv.addEventListener('ended',()=>{lr.hidden=false});
-lr.onclick=dive;
-if(still){lr.textContent='▶ Play the dive';lr.hidden=false}
-else{let played=false;new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!played){played=true;dive();o.disconnect()}})},{threshold:.45}).observe(lv)}
+const lr=document.getElementById('leoReplay'),lv=document.getElementById('leoVid'),lpic=lv.parentElement;
+const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches,ldbg=/leodebug/.test(location.search);
+const lsrc=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';const lload=()=>{if(!lv.getAttribute('src'))lv.src=lsrc};new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lload();o.disconnect()}},{rootMargin:'600px 0px'}).observe(lpic);
+let lwd=0,ltry=0,ldone=false;const llog=[];const lnote=m=>{if(ldbg){llog.push(m);if(llog.length>4)llog.shift()}};
+const lshow=t=>{lr.textContent=t+(ldbg&&llog.length?' ('+llog.join(', ')+')':'');lr.hidden=false};
+const lnear=()=>lv.duration>1&&lv.currentTime>=lv.duration-.25;
+const lfin=()=>{ldone=true;clearTimeout(lwd);lshow('↻ Replay the dive')};
+let lskip=false;lv.addEventListener('timeupdate',()=>{if(lskip){if(lv.currentTime<lv.duration-1)lskip=false;return}if(!lv.paused&&!lv.seeking&&lnear())lv.pause()});
+lv.addEventListener('ended',lfin);
+lv.addEventListener('pause',()=>{if(ldone||lv.ended||lnear())lfin();else{clearTimeout(lwd);lshow('▶ Play the dive')}});
+lv.addEventListener('playing',()=>{clearTimeout(lwd);ldone=false;lr.hidden=true;lnote('playing')});
+lv.addEventListener('error',()=>lnote('err'+(lv.error?lv.error.code:'')));
+const lplay=(step,guard)=>{const id=++ltry,v=lv;lr.hidden=true;clearTimeout(lwd);let p;try{p=v.play()}catch(e){p=Promise.reject(e)}
+const fail=w=>{if(id!==ltry)return;lnote(step+':'+w);if(step==='a'&&guard)lreload();else lshow(ldone?'↻ Replay the dive':'▶ Play the dive')};
+if(p&&p.catch)p.catch(e=>fail(e&&e.name||'error'));const t0=v.currentTime;
+if(guard)lwd=setTimeout(()=>{if(id===ltry&&(v.paused||v.currentTime<t0+.1))fail('stalled')},2000)};
+const lreload=()=>{ltry++;lskip=true;try{lv.load()}catch(e){}lplay('b',true)};
+const lgo=()=>{lload();const again=ldone||lv.ended||lnear();ldone=false;if(again){lskip=true;try{lv.currentTime=0}catch(e){}}lplay('a',again)};
+lr.onclick=e=>{e.stopPropagation();lgo()};lpic.addEventListener('click',()=>{if(lv.paused)lgo()});
+if(still){lshow('▶ Play the dive')}
+else{let played=false;new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!played){played=true;lgo();o.disconnect()}})},{threshold:.45}).observe(lpic)}
 }
 </script>
 <script>(()=>{const open=()=>{if(!location.hash)return;let t;try{t=document.querySelector(location.hash)}catch(e){return}if(!t)return;const d=t.matches("details")?t:(t.closest("details")||t.querySelector("details.fold"));if(d&&!d.open)d.open=true};addEventListener("hashchange",open);open();document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(open,0)})})()</script>
