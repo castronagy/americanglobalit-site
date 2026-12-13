@@ -412,7 +412,7 @@ hb.onclick=()=>{hero.classList.add('intro');run();setTimeout(arm,300)};
 if(hero.classList.contains('intro')){
 const im=new Image();im.onload=im.onerror=()=>requestAnimationFrame(()=>setTimeout(run,0));im.src=CP;
 setTimeout(finish,Math.max(0,3000-performance.now()));arm()}
-else if(heroCalm){hb.hidden=false;hb.textContent='\u25b6 Play';hb.setAttribute('aria-label','Play the chat example')}}
+else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','Play the chat example')}}
 const lv=document.getElementById('leoVid'),lr=document.getElementById('leoReplay');
 const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 lv.poster=phone?'/media/leo-dive_9x16.jpg':'/media/leo-dive_16x9.jpg';lv.src=phone?'/media/leo-dive_9x16.mp4':'/media/leo-dive_16x9.mp4';
