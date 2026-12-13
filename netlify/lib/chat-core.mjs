@@ -53,17 +53,21 @@ export function redact(text) {
 
 /** Pulls the assistant's text out of a Responses API payload. */
 export function extractText(data) {
-  if (data && typeof data.output_text === 'string' && data.output_text.trim()) return data.output_text;
-  const parts = [];
+  // Use the last assistant message only. Earlier messages can be the model
+  // narrating a search ("I'll check what AGIT offers...") before the answer.
   const output = data && Array.isArray(data.output) ? data.output : [];
-  for (const item of output) {
+  for (let i = output.length - 1; i >= 0; i--) {
+    const item = output[i];
     if (item && item.type === 'message' && Array.isArray(item.content)) {
+      const parts = [];
       for (const c of item.content) {
         if (c && (c.type === 'output_text' || c.type === 'text') && typeof c.text === 'string') parts.push(c.text);
       }
+      const text = parts.join('\n').trim();
+      if (text) return text;
     }
   }
-  return parts.join('\n').trim();
+  return data && typeof data.output_text === 'string' ? data.output_text.trim() : '';
 }
 
 /** Plain text only: no citation markers, internal URIs, markdown or em dashes. */

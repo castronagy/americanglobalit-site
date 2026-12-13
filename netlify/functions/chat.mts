@@ -12,6 +12,8 @@ import { validateBody, redact, extractText, cleanReply } from '../lib/chat-core.
 
 const XAI_RESPONSES_URL = 'https://api.x.ai/v1/responses';
 const UPSTREAM_TIMEOUT_MS = 25000;
+const SCOPE_REPLY =
+  "I'm the AGIT site assistant. I can help with business technology questions and quotes. What are you working on: internet, phones, security, AI or a bill review?";
 const FALLBACK =
   "Sorry, I can't answer right now. The quickest path is a quick quote at /quote, or call (786) 957-3602.";
 
@@ -48,8 +50,9 @@ export default async (req: Request, context: Context) => {
       body: JSON.stringify({
         model,
         input: [{ role: 'system', content: SYSTEM_PROMPT }, ...messages],
-        tools: [{ type: 'file_search', vector_store_ids: [collectionId], max_num_results: 6 }],
-        max_output_tokens: 450,
+        tools: [{ type: 'file_search', vector_store_ids: [collectionId], max_num_results: 4 }],
+        reasoning: { effort: 'low' },
+        max_output_tokens: 900,
       }),
       signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
     });
@@ -68,6 +71,10 @@ export default async (req: Request, context: Context) => {
       reason = String((e && (e.error?.message || e.error || e.message || e.code)) || raw).slice(0, 300);
     } catch {}
     console.log(JSON.stringify({ fn: 'chat', status: upstream.status, ms: Date.now() - started, reason }));
+    // The provider's own safety filter refused (for example a prompt-injection attempt): answer in scope.
+    if (upstream.status === 403 && /can't help with that/i.test(reason)) {
+      return json({ reply: SCOPE_REPLY });
+    }
     return json({ reply: FALLBACK, fallback: true }, 502);
   }
 
