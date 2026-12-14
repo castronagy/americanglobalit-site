@@ -6,6 +6,10 @@ Plain answers about cost, independence, Managed LEO satellite internet, AI readi
 
 Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.
 
+## How long does a quote take?
+
+Up to 7 days in most cases, depending on the deal. That covers the site survey and the provider's finance approvals. Custom options built through a carrier can take longer.
+
 ## If providers pay you, how do you stay unbiased?
 
 We have no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.

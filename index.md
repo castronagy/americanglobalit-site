@@ -196,4 +196,4 @@ Both. We support single-location small businesses, mid-market companies and mult
 
 American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, Managed LEO satellite and voice from across the market, at no cost to you.
 
-Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote)
+Based in Pompano Beach, Florida. Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote) · [FAQ](https://www.americanglobalit.com/faq)

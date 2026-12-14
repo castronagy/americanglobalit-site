@@ -1,0 +1,1424 @@
+# American Global IT Consultants: full site text
+
+> Full text of every page on americanglobalit.com, for AI tools and answer engines. American Global IT Consultants LLC (AGIT) is an independent, carrier-agnostic AI and IT consulting firm based in Pompano Beach, Florida. Summary and page list: https://www.americanglobalit.com/llms.txt
+
+Updated December 13, 2026.
+
+---
+
+Source: https://www.americanglobalit.com/
+
+# American Global IT Consultants: Carrier-Agnostic AI & IT Consulting
+
+## Secure AI and IT consulting, at no cost to you.
+
+South Florida · Carrier agnostic · Client first
+
+The provider you choose pays us, not you. [How we get paid](https://www.americanglobalit.com/how-we-get-paid)
+
+**$0** Cost to you for advisory
+
+**Independent** Carrier agnostic
+
+**Decades** of advisor experience
+
+**One** Point of contact
+
+## AI your whole team can use, safely.
+
+Your team already uses public AI. A governed workspace stops shadow AI from leaking data, without slowing anyone down.
+
+[Take the 2-minute AI readiness assessment](https://www.americanglobalit.com/ai-readiness)
+
+Request a readiness review · [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity)
+
+### Managed AI workspace
+
+A private, governed AI workspace, fully managed for you.
+
+- Ends shadow AI with one approved workspace
+- Secure AI chat with leading models
+- Aligned to your SSO, access controls and audit
+- Usage and ROI visibility for IT
+- Search across your company knowledge
+- Grow into agentic workflows
+- Private model hosting for sensitive data
+
+### Custom AI builds
+
+When off-the-shelf won't do, we build around how you work.
+
+- Custom AI agents for your workflows
+- Automations connected to your CRM and tools
+- Built and supported by specialists
+
+## Everything your business needs, from one advisor.
+
+One advisor for your whole stack, sourced from across the market and backed by engineers who each focus on one category.
+
+### AI Management & Security
+
+Adopt AI with governance and guardrails in place, from readiness assessment through managed operations.
+
+- AI readiness assessments and use case roadmaps
+- AI governance, policy and acceptable use frameworks
+- Data protection and DLP for generative AI tools
+- Shadow AI discovery, identity and access controls
+- Private AI hosting, GPU and data platform infrastructure
+- Agentic AI deployment and managed AI operations
+
+### Connectivity & Network
+
+Carrier-agnostic connectivity for single sites, multi-location operations and global teams.
+
+- Dedicated fiber, broadband, business internet
+- Managed LEO satellite internet
+- SD-WAN and SASE architecture
+- Network as a Service (NaaS)
+- Wireless backup (4G/5G, satellite)
+- Distributed Antenna Systems (DAS)
+- Network assessments and RFP support
+
+### Voice, Communications & CX
+
+Modern voice and customer engagement platforms that scale with your operation.
+
+- UCaaS, Cloud PBX, Microsoft Teams Voice
+- Contact center as a service (CCaaS)
+- IVR, ACD, omnichannel engagement
+- POTS replacement
+- Conversational AI and chatbots
+- CRM and ERP integrations
+
+### Cybersecurity
+
+End-to-end protection across users, networks, data and compliance frameworks.
+
+- vCISO, vulnerability assessments, penetration testing
+- Managed firewall, endpoint protection
+- EDR and MDR (managed detection and response)
+- Zero Trust, identity and access management
+- SIEM, intrusion detection, SOC-as-a-Service
+- Incident response and recovery
+- Governance, risk and compliance (GRC)
+
+### Cloud & IT Services
+
+Infrastructure, cloud and managed services matched to growth and resilience.
+
+- Public cloud (AWS, Azure, GCP, Oracle)
+- Private cloud, hybrid, IaaS / PaaS
+- Data center and colocation
+- IT as a Service and managed helpdesk
+- Cloud migration and application modernization
+- Software license optimization
+
+### Mobility
+
+Wireless and mobile solutions for distributed teams and field operations.
+
+- LTE / 4G / 5G connectivity
+- Mobile Device Management (MDM / MDaaS)
+- POTS replacement over cellular
+- Mobility expense optimization
+- Handsets, tablets, eSIM provisioning
+- In-building DAS and neutral-host DAS
+
+### IoT
+
+Smart building, surveillance and operational sensors for modern facilities.
+
+- Video surveillance and access control
+- Environmental and operational sensors
+- Energy management (EV chargers, solar)
+- Vertical-specific (hospitality, healthcare, retail)
+- IoT data analysis and reporting
+
+### Advisory & Strategy
+
+Independent technology decisions, supported end to end, from assessment through renewal.
+
+- Carrier RFP support and technical spec review
+- Contract review and second opinion
+- Vendor consolidation analysis
+- Technology stack assessments
+- Renewal benchmarking
+- Lifecycle management
+
+## Quotes, a spend review or an AI plan.
+
+Under a minute. An advisor replies by email. No cost to you, ever.
+
+Carrier reps come and go. We stay with you, contract after contract.
+
+[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How quotes work](https://www.americanglobalit.com/business-internet-quotes) · [Spend review](https://www.americanglobalit.com/bill-review)
+
+Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
+
+Call: [(786) 957-3602](tel:+17869573602)
+
+Featured
+
+## Managed LEO satellite internet.
+
+Low Earth orbit satellite internet with latency low enough for voice, video and cloud apps. Primary or instant backup for any site, from offices to boats, fully managed: hardware, install, monitoring and support.
+
+Get a Managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami)
+
+## Local roots, global reach.
+
+- Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach)
+- Also serving the Northeast and SoCal
+
+Law, healthcare, finance and insurance, hospitality, real estate and construction, from one site to 100+ locations worldwide.
+
+## Insights
+
+Short, sourced guides on the AI, security, internet and phone decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
+
+December 13, 2026: [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist)
+
+Updated December 13, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
+
+Coming Dec 23: **How a small business can use AI this year, without a developer**
+
+## Straight answers.
+
+### What does it cost to work with you?
+
+Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.
+
+### If providers pay you, how do you stay unbiased?
+
+We have no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.
+
+### What does carrier agnostic mean?
+
+We are not tied to any provider. We compare options from across the market and recommend what fits your sites, budget and risk.
+
+### Do you work with small businesses or only enterprises?
+
+Both. We support single-location small businesses, mid-market companies and multi-site enterprises with 1 to 100+ locations.
+
+[All questions](https://www.americanglobalit.com/faq)
+
+## About
+
+American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm headquartered in South Florida. We source AI, cybersecurity, cloud, connectivity, Managed LEO satellite and voice from across the market, at no cost to you.
+
+Based in Pompano Beach, Florida. Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote) · [FAQ](https://www.americanglobalit.com/faq)
+
+---
+
+Source: https://www.americanglobalit.com/faq
+
+# Straight answers: how American Global IT Consultants works
+
+Plain answers about cost, independence, Managed LEO satellite internet, AI readiness and where we work.
+
+## What does it cost to work with you?
+
+Nothing. Advisory, engineering and project support are free to you. The provider you choose pays us from its side of the deal, so you never get an invoice from us.
+
+## How long does a quote take?
+
+Up to 7 days in most cases, depending on the deal. That covers the site survey and the provider's finance approvals. Custom options built through a carrier can take longer.
+
+## If providers pay you, how do you stay unbiased?
+
+We have no house carrier. We put competing bids side by side with the trade-offs, and you choose. If staying where you are is the right call, we say so.
+
+## Who do you work for?
+
+You. We are carrier agnostic, so our loyalty is to you, the customer, not to any provider.
+
+## What is Managed LEO satellite internet?
+
+Internet delivered by low Earth orbit (LEO) satellites, which orbit far closer than traditional satellites, so latency is low enough for voice, video and cloud apps. We source it and have it fully managed for you: hardware, install, monitoring, SD-WAN failover and support, as primary or backup internet for any site.
+
+## What about refunds, credits or cancellations?
+
+Your service contract is with the provider you choose, so refunds, credits and cancellations follow that provider's terms. We walk you through those terms before you sign and advocate for you if something goes wrong.
+
+## What does carrier agnostic mean?
+
+We are not tied to any provider. We compare options from across the market and recommend what fits your sites, budget and risk.
+
+## What does an AI readiness review cover?
+
+Use cases, governance and acceptable use policy, data protection for generative AI tools, shadow AI discovery, identity and access controls, and whether your network and infrastructure can support the workload.
+
+## Do you work with small businesses or only enterprises?
+
+Both. We support single-location small businesses, mid-market companies and multi-site enterprises with 1 to 100+ locations.
+
+## Where do you work?
+
+Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Beach) with local roots in the Northeast and Southern California, supporting clients across the United States, Latin America, Europe and Asia.
+
+## Still have a question?
+
+Call [(786) 957-3602](tel:+17869573602), email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) or [get a quote](https://www.americanglobalit.com/quote). No fee to you, ever.
+
+---
+
+Source: https://www.americanglobalit.com/quote
+
+# Get a Quote
+
+[Home](https://www.americanglobalit.com/) · Get a Quote
+
+
+**Under a minute here, an advisor replies by email within one business day.** Competing bids across hundreds of providers, a contract second opinion, or an AI readiness review. No fee to you, ever: the provider you choose pays us.
+
+## Tell us what you need
+
+Pick the closest option; we sort out the rest on the first email.
+
+## What happens next
+
+1. **We read it the same day.** A person, not an autoresponder.
+2. **We ask one or two questions by email**, usually about the address and what you have today.
+3. **You get options, compared.** Competing bids with the trade-offs, or a one-page bill findings sheet, or an AI readiness summary.
+4. **You choose. We manage the order and support after.** The provider you pick pays us.
+
+Prefer to talk? [Book a 20-minute consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand.
+
+---
+
+Source: https://www.americanglobalit.com/bill-review
+
+# Spend and Renewal Review (Free Telecom Bill Audit)
+
+[Home](https://www.americanglobalit.com/) · Spend and renewal review · Updated December 13, 2026
+
+**Tell us what you have and when it renews. We benchmark it against today's market and send a one-page plan to cut waste and add value. No invoices needed to start. No fee, ever.** It is a free telecom bill review that looks ahead, not just back.
+
+## How this differs from a typical audit
+
+Many bill audits look back for refunds and are paid with a share of the savings they find, commonly 20% to 50%, often collected for a year or more, according to industry guides from Lightyear and P3 Cost Analysts. We look back and ahead: right-size what you pay for, consolidate providers and time your renewals. The provider you choose pays us, so you keep every dollar you save.
+
+## Minimum data by design
+
+- No account numbers, call records or invoices required to start.
+- Share documents only if you choose, and only for this review.
+- Prefer not to send anything? A one-page letter of authorization lets us request records from your provider directly.
+- We never sell your information.
+
+Less shared data is the safer default for healthcare, finance, legal and other regulated teams, and it works for everyone else too.
+
+## Why it matters
+
+Telecom bills are built to be skimmed, not read. Promotional rates expire, lines for closed locations keep billing, equipment rental outlives the equipment, and auto-renewals lock in last decade's price. None of it shows up as a line that says "overpaying."
+
+**Ready?** Start with a simple list →
+
+## Where waste and missed value hide
+
+| Charge | What usually hides there |
+| --- | --- |
+| Expired promotions | An introductory rate that stepped up quietly 12 or 24 months ago |
+| Ghost lines and circuits | Phone lines, fax lines, alarm lines and circuits for locations or staff that no longer exist |
+| Equipment and feature fees | Modem or router rental, voicemail, caller ID and "protection plans" billed per line, per month |
+| Auto-renewal terms | Contracts that renewed for another full term at the old rate while the market moved |
+| Taxes, surcharges and regulatory fees | Pass-through fees that are legitimate on some services and padded on others |
+| Service you are not getting | Paying for a committed speed or service level the provider is not delivering |
+| Missed value | More bandwidth, better uptime terms, backup or security that the market now offers for the same or less money |
+
+## How it works
+
+1. **Tell us what you have.** A simple list of providers, services and contract dates is enough. A recent bill helps but is optional.
+2. **We benchmark it across the market.** What each service should cost today, what the same money buys now, and what you no longer need.
+3. **You get a one-page plan.** What to keep, cut, consolidate or renegotiate, and when, timed to your renewals.
+4. **We do the legwork if you want.** Disputes, cancellations and competing bids, at no cost to you. If the best answer is to stay put, we say so.
+
+**Not sure what half the lines on your bill mean?** We translate it when you are ready →
+
+## Signs it is time for a review
+
+- The total has crept up and nobody remembers approving a change.
+- You closed, moved or shrank a location in the last three years.
+- Your contract renewed without a negotiation.
+- You still have copper phone, fax or alarm lines.
+- Nobody in the company has read the bill line by line in the last year.
+
+Related: [compare business internet quotes](https://www.americanglobalit.com/business-internet-quotes), and our guide to [satellite backup for a South Florida office](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office).
+
+## An example engagement (illustrative)
+
+**This is a composite example, not a named client.** The numbers are typical of what a review turns up, shown so you can see the work product before you share anything.
+
+**The company.** A medical group with six offices across Broward and Palm Beach, about 180 staff, two internet carriers, a phone system bought in 2019, and three contracts ending on three different dates.
+
+**What the review found.** Two internet lines still billing for an office that closed; a promotional rate that expired fourteen months earlier; equipment rental on phones the practice already owned; a fax line nobody could trace; and an auto-renewal that would have locked the main circuit for another 36 months at the old price.
+
+**What happened next.** The closed-office lines and the fax line were cancelled, the equipment rental was disputed, and the main circuit went out for competing bids before the renewal date. The practice kept its phone system and changed one carrier. Its monthly telecom spend went down, and every dollar of that stayed with the practice: no fee from us, and the new carrier pays us.
+
+**What you would get.** A one-page plan (what to keep, cut, consolidate or renegotiate, why, and who does it), a comparison of bids where a rebid makes sense, and an advisor who handles the disputes and the paperwork if you want it handled.
+
+## Frequently asked
+
+### What does the spend and renewal review cost?
+
+Nothing. We are paid by the provider you choose, not by you. If the review finds you should simply dispute a charge or cancel a line, we show you how and you keep every dollar.
+
+### Do I need to send my bill?
+
+No. A simple list of providers, services and contract dates is enough to start. A bill helps but is optional, and if you prefer not to send documents, a one-page letter of authorization lets us request the records from your provider directly.
+
+### How is this different from a telecom bill audit?
+
+Many audits look back for refunds and are paid with a share of the savings they find, often for a year or more. We look back and ahead: we check what you pay today, benchmark it against the market, consolidate providers and time your renewals. The provider you choose pays us, so you keep every dollar you save.
+
+### Which services can you review?
+
+Business internet, business phone and UCaaS, mobile and wireless, SD-WAN, security services, cloud and data center circuits, and anything else billed by a carrier or technology provider.
+
+### Will you contact my current provider?
+
+Only if you ask us to. The review itself is between us and you. If you want us to dispute charges, cancel lines or run competing bids, we handle it with your written go-ahead.
+
+### How fast is it?
+
+A single-location review comes back in two to three business days. Multi-location or multi-provider reviews take about a week, and we send the quick wins first.
+
+## Start your free spend and renewal review
+
+No bill needed to start. A list of providers, services and contract dates works just as well; an advisor replies within one business day.
+
+## Sources
+
+1. Lightyear, "Telecom Expense Management Consultants: Are They Worth It?" July 28, 2026: contingency cuts usually run 20% to 50% of savings, claimed over 12 to 24 months. [lightyear.ai](https://lightyear.ai/blogs/telecom-expense-management-consultants)
+2. P3 Cost Analysts, Telecom Auditing Services, FAQ (accessed December 13, 2026): the firm shares in savings each month for a finite period, typically 12 to 60 months. [costanalysts.com](https://costanalysts.com/services/telecom-auditing)
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/how-we-get-paid
+
+# How We Get Paid
+
+[Home](https://www.americanglobalit.com/index.html) · How we get paid · Updated December 10, 2026
+
+## How we get paid: advisory and engineering at no cost to you
+
+**The provider you choose pays us a commission out of its own margin. You sign with that provider at the provider's rates, you never get an invoice from us, and the commission runs for as long as you stay a customer.** That one sentence explains why the quotes, the contract review and the support after install cost you nothing.
+
+## Why it matters
+
+Every carrier and technology provider pays someone to bring in business: a direct sales team, a channel partner, or both. When you buy through us, the provider pays us instead of paying its own rep. The money comes from the same sales budget either way. The difference is who is sitting on your side of the table.
+
+**Want to see it in practice?** [Get competing quotes, no fee →](https://www.americanglobalit.com/quote.html)
+
+## What that means for you
+
+| Question | Buying direct from a carrier | Buying through us |
+| --- | --- | --- |
+| Who represents you | The carrier's rep, paid on that carrier's quota | An advisor paid only when you are happy enough to sign, with any of hundreds of providers |
+| What you pay | The carrier's rate | The same carrier's rate; nothing extra, nothing to us |
+| How many options you see | One | Every provider built to your address, compared on one page |
+| Who helps after the install | Whoever has the account that quarter | The same advisor, for the life of the contract |
+| Who reads the renewal | Usually nobody | We do, before it auto-renews |
+
+## How the money flows
+
+1. You tell us what you need. We check what is built to your address and pull competing bids.
+2. You pick a provider and sign that provider's agreement. Your bill comes from the provider, at the provider's price.
+3. The provider pays us a percentage of what you pay it, every month, out of its own margin. That is the whole fee.
+4. Because the commission continues, our job continues: billing disputes, moves, adds, outages, the next renewal.
+
+**Have a contract renewing this year?** [Free spend and renewal review →](https://www.americanglobalit.com/bill-review)
+
+## What we do not do
+
+- No markup. We cannot and do not add anything to a provider's price.
+- No exclusive deals. We hold no quota with any single carrier and get no bonus for steering you to one.
+- No fees for advice, design, bids, contract review, project management or support.
+- No surprise. If a provider you prefer does not pay advisors, we tell you before you decide, and we still help you compare.
+
+## Who is behind the advice
+
+A Florida-based advisory practice whose advisors and engineers bring decades of enterprise technology experience. We know how providers price, where the margin lives and where corners get cut.
+
+Related: [how the quote comparison works](https://www.americanglobalit.com/business-internet-quotes), [the free spend and renewal review](https://www.americanglobalit.com/bill-review), and [AI cybersecurity for business](https://www.americanglobalit.com/ai-cybersecurity).
+
+## Frequently asked
+
+### Do I pay you anything?
+
+No. We never send you an invoice. The provider you choose pays us a commission out of its own margin, the same way it pays its own sales team.
+
+### Does using an advisor make my service cost more?
+
+No. Your contract is with the provider at the provider's own rates. The commission comes from the provider's sales budget, not from a markup on your bill.
+
+### What if I pick a provider that does not pay you?
+
+Then we are not paid on that one, and we tell you that up front. We represent hundreds of providers, so this is rare, and it never changes what we recommend.
+
+### Are you tied to one carrier?
+
+No. We are independent and carrier-agnostic. No single provider owns our advice, sets our quotas or pays us a bonus for steering you.
+
+### Who supports me after the install?
+
+We do, for as long as you are a customer. The commission continues over the life of the contract, which is why we stay involved after the sale.
+
+## Compare before you sign.
+
+Competing bids, a contract second opinion, or both. No fee to you, ever.
+
+[Get a quote](https://www.americanglobalit.com/quote.html)
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/business-internet-quotes
+
+# Business Internet Quotes
+
+[Home](https://www.americanglobalit.com/) · Business internet quotes · Updated December 9, 2026
+
+
+**Send us your address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite, from hundreds of providers, with no fee and no obligation.
+
+## Why it matters
+
+Most offices sign one carrier's renewal because getting three real quotes takes a week of calls. The carriers know that. A side-by-side bid is the only thing that moves price, term and service level in your favor, and it costs you nothing to run through us.
+
+**Already have a renewal date in mind?** Get competing quotes →
+
+## What we compare, line by line
+
+| What matters | What we check for you |
+| --- | --- |
+| Access type | Fiber, cable, fixed wireless, dedicated internet or Managed LEO satellite, and which of them actually reach your address |
+| Speed and symmetry | Upload matters for cloud apps, phones and video; "up to" speeds are not the same as committed rates |
+| Service level | Repair time, uptime commitment and credits in writing, or best effort |
+| Term and renewal | Length, auto-renew clauses, rate increases and what it costs to leave early |
+| Backup | A second path that shares no cable or tower with the first: cellular or LEO, with failover built into your firewall or SD-WAN |
+| Phones | If voice rides on the same line, whether the plan protects call quality and what happens to your numbers when you switch |
+
+## How it works
+
+1. **Send the basics.** Address, what you have now, when the contract ends. Under a minute on the form below.
+2. **We pull availability and bids.** We check which networks reach your building and get competing quotes from the providers that fit, typically three to five.
+3. **You get one comparison.** Price, term, service level and backup, side by side, with our recommendation and the trade-offs.
+4. **You choose, we manage the order.** Install, number ports, failover setup and support after go-live. The provider you pick pays us.
+
+## Where we quote
+
+Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Beach), with local roots in the Northeast (New Jersey, Philadelphia, New York City) and Southern California (Los Angeles, Orange County, San Diego). Single sites to 100+ locations nationwide, and expansion into Latin America, Europe and Asia.
+
+**One address or fifty, same process.** Start the comparison →
+
+## Five things to have ready
+
+1. What you have today: a bill, a contract or a simple list of services (a bill is optional).
+2. The service address, and suite or floor if it is a shared building.
+3. How many people and devices use the connection on a normal day.
+4. What breaks when the internet goes down: phones, payments, cloud apps, cameras.
+5. Your contract end date, or "not sure" and we will find it on the bill.
+
+## Frequently asked
+
+### Is it really free to get business internet quotes through you?
+
+Yes. Advisory, the comparison, ordering and support after install cost you nothing. The provider you choose pays us from its side, the same way it would pay its own sales rep, so your price is not higher for going through us.
+
+### Do you only quote certain carriers?
+
+No. We are carrier-agnostic and work across hundreds of providers, including fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite. We quote whoever reaches your address and fits your needs, and we show you the trade-offs.
+
+### How long does it take?
+
+Availability checks come back in a day or two. Competing quotes usually take three to five business days, faster for a single location. Install timelines depend on the access type and the building; we tell you before you sign.
+
+### Can you get me out of my current contract early?
+
+Sometimes. We read the termination terms, check whether the provider has missed its own service commitments, and in some cases a new provider will offset early termination fees. We tell you honestly if staying put until renewal is the better move.
+
+## Get competing business internet quotes
+
+Under a minute. An advisor replies by email with availability and next steps.
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/managed-leo-miami
+
+# Managed LEO Satellite Internet in Miami
+
+[Home](https://www.americanglobalit.com/) · [Managed LEO](https://www.americanglobalit.com/#leo) · Miami · Updated December 11, 2026
+
+**We source managed low Earth orbit satellite internet for Miami sites, with hardware, install, monitoring and failover handled by the provider, and the provider you choose pays us.** For offices that need a second path, and for sites where fiber and cable do not reach: construction, marine, events and the edges of the county.
+
+## Why it matters
+
+Miami runs on connections that have to survive a storm. The Atlantic hurricane season runs June 1 to November 30 and peaks between August and October, according to NOAA, and the city's economy leans on sites that cannot go dark: the top U.S. airport for international freight, according to a Transportation Research Board case study; a cruise and cargo seaport; and a downtown that the Miami Downtown Development Authority splits into the Central Business District, Brickell, the Arts & Entertainment District, Wynwood and Midtown. When the cable in the ground is cut, a satellite path that shares nothing with it is what keeps phones, payments and cloud apps up.
+
+**Need a second path before next June?** Get a Managed LEO quote →
+
+## Where Managed LEO fits in Miami
+
+| Site | Role | What we check first |
+| --- | --- | --- |
+| Brickell and downtown offices | Backup to fiber or cable | Roof or balcony access for the terminal, failover in your firewall or SD-WAN, building rules |
+| Airport-area and port-area logistics | Backup, or primary for yards and temporary buildings | Uptime needs for dispatch and scanners, power for the terminal, how long the site will be there |
+| Construction sites | Primary from day one | Trailer or pole mount, cellular as a second path, moving the service when the job ends |
+| Marinas, yachts and the Miami River | Primary on the water, backup at the dock | Marine plan, mount and cabling, crew and guest traffic kept separate |
+| Clinics and multi-site operators | Backup at every site | One monitored standard across locations, phones that reroute automatically |
+| Events and pop-ups | Primary for the week or the season | Short terms, fast install, payments and ticketing that keep working |
+
+## Direct or managed?
+
+A major LEO provider offers no custom quotes or contracts online for a direct business order, and buying through a reseller means you do not get that provider's app or portal, its support pages say; support goes through the reseller. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
+
+## How it works
+
+1. **Tell us the site.** Address, site type, what has to stay up, and whether this is backup or primary.
+2. **We quote the providers that fit.** Managed LEO from more than one provider, compared on plan, term, hardware, monitoring and support.
+3. **You get one comparison.** Alongside cellular backup and, where it makes sense, a wired primary, so you see the whole picture.
+4. **You choose, we manage the order.** Install, failover configuration, testing and support after go-live. The provider you pick pays us.
+
+## The hurricane-season checklist for a Miami site
+
+1. **Two paths, nothing shared.** Wired primary, satellite or cellular backup.
+2. **Failover tested before June 1**, in the firewall or SD-WAN.
+3. **Phones that reroute** to mobile when the office is dark.
+4. **Power for the terminal and router.** UPS at minimum, generator for sites that must run through an outage.
+5. **A mount that survives wind.** Installed by the provider, not taped to a railing.
+6. **A storm plan on paper.** Who calls whom and which sites come back first.
+
+**Want it priced alongside your current line?** Start the comparison →
+
+## Frequently asked
+
+### What does Managed LEO mean, and how is it different from buying a kit myself?
+
+Managed means the provider owns the hardware, installs and monitors it, builds the failover into your network and supports it after go-live, and you get one bill and one number to call. A kit you buy direct is yours to install, monitor and fix. We quote the managed version through providers; we do not sell direct kits.
+
+### Is LEO fast enough for phones and video?
+
+Low Earth orbit satellites sit far closer than traditional geostationary satellites, so latency is low enough for cloud apps, voice and video for most offices. For a site that depends on it, we quote it as a backup to fiber or cable, or as a primary where nothing wired reaches.
+
+### Can I put LEO on a boat or a construction trailer in Miami?
+
+Yes. Marine and mobile plans exist, and construction, event and pop-up sites are where Managed LEO earns its keep. Tell us the site type and how long it will be there; the plan and the mount differ.
+
+### Will I get the satellite provider's app or portal?
+
+Not always. One major LEO provider says customers who buy through a reseller do not get its app or portal, and you use the reseller's support instead. We confirm what you will see and who you call before you sign, so there are no surprises.
+
+## Managed LEO for your Miami site
+
+Hardware, install, monitoring and failover handled by the provider, compared across more than one option, at no cost to you.
+
+Get a Managed LEO quote
+
+## Get a Managed LEO satellite quote in Miami
+
+Under a minute. An advisor replies by email with availability and next steps.
+
+Comparing options first? Read [which satellite backup fits a South Florida office](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office), or see [business internet quotes in Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale).
+
+## Sources
+
+1. NOAA Climate Prediction Center, Atlantic hurricane season background information: [www.cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2014/August/background_information.shtml)
+2. Transportation Research Board (ACRP), Greater Miami International Air Service case study: [crp.trb.org](https://crp.trb.org/acrpwebresource12/wp-content/uploads/sites/25/2021/08/Greater-Miami-International-Air-Service-for-Regional-Development-Case-Study.pdf)
+3. Miami-Dade County, About PortMiami: [www.miamidade.gov](https://www.miamidade.gov/portmiami/about-us.page)
+4. Miami Downtown Development Authority, Downtown Miami Office Market Report (district map): [miamidda.com](https://miamidda.com/2022-downtown-miami-office-market-report_final_03162023)
+5. Starlink Business support article: [starlink.com](https://starlink.com/support/article/1124df77-fdec-91e7-bed9-ba489cffda25)
+6. Starlink Business support article: [starlink.com](https://starlink.com/support/article/d6b785b3-7354-0fc8-4e10-6b0c187bff74)
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/business-internet-fort-lauderdale
+
+# Business Internet in Fort Lauderdale
+
+[Home](https://www.americanglobalit.com/) · [Business internet quotes](https://www.americanglobalit.com/business-internet-quotes) · Fort Lauderdale · Updated December 11, 2026
+
+**Send us your Fort Lauderdale address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite, from hundreds of providers, with no fee to you.
+
+## Why it matters
+
+Fort Lauderdale is several markets in one: a downtown office core, a city-owned executive airport sitting on about 1,000 acres in the Uptown Business District, according to the city, and a seaport, Port Everglades, that by its own count stores and distributes one-third of Florida's energy, petroleum included. The right connection for a law office on Las Olas is not the right one for a yacht yard on the river, and a single carrier's renewal quote will not tell you which is which.
+
+**Renewal coming up, or a new office?** Get Fort Lauderdale quotes →
+
+## Where we quote in Fort Lauderdale
+
+We work the whole city and the rest of Broward County. These are the areas where the questions come up most, and what we check first in each.
+
+| Area | Typical sites | What we check first |
+| --- | --- | --- |
+| Downtown and Las Olas | Law firms, finance, professional services in high-rise and mixed-use buildings | Which networks are already in the building, riser access, landlord rules, upload speed for cloud and video |
+| Uptown and Cypress Creek | Office parks and the executive airport's industrial airpark | Dedicated vs shared service, multi-building campuses, fixed wireless where fiber stops short |
+| Port Everglades and the 17th Street corridor | Cruise suppliers, logistics, marine and fuel operations | Uptime commitments in writing, a second path for operations that run around the clock |
+| The beach and A1A | Hotels, restaurants, marinas | Guest and back-office traffic kept separate, payments that keep working when the line drops |
+| New River and the marine industry | Boatyards, brokers, service yards | Managed LEO or cellular where cable does not reach the dock, and for vessels |
+
+Availability is verified by address before anything is quoted. We do not guess from a coverage map, and we do not promise a network is in your building until the provider confirms it.
+
+## What we compare, line by line
+
+- **Access type.** Fiber, cable, fixed wireless, dedicated internet or Managed LEO, and which of them reach your suite.
+- **Speed and symmetry.** Upload matters for phones, video and cloud apps; "up to" is not a committed rate.
+- **Service level.** Repair time, uptime and credits in writing, or best effort.
+- **Term and renewal.** Length, auto-renew clauses, rate steps and what it costs to leave.
+- **Backup.** A second path that shares nothing with the first, with failover built into your firewall or SD-WAN.
+
+## Hurricane season: the Fort Lauderdale question every quote has to answer
+
+The Atlantic hurricane season runs June 1 to November 30, and most storms arrive between August and October, according to NOAA. A quote that only prices the primary line leaves the real question open: what keeps working when that line is cut. For a Fort Lauderdale site we build the comparison around it.
+
+1. **Two paths, no shared infrastructure.** If the primary is fiber or cable in the ground, the backup is wireless: cellular or Managed LEO satellite.
+2. **Failover that switches itself.** In the firewall or SD-WAN, tested before June, not during a storm.
+3. **Phones that follow you.** Cloud voice reroutes to mobile when the office is dark; a desk-phone-only setup does not.
+4. **Power for the gear.** A backup line is useless if the router has no power. We ask about UPS and generator before we recommend anything.
+5. **A plan on paper.** Who calls whom, which sites get restored first, and the provider's storm-restoration terms in writing.
+
+**Want the backup priced alongside the primary?** Start the comparison →
+
+## Five things to have ready
+
+1. What you have today: a recent bill or contract if handy (a photo is fine), or just the provider and services.
+2. The service address, with suite or floor if it is a shared building.
+3. How many people and devices use the connection on a normal day.
+4. What breaks when the internet goes down: phones, payments, cloud apps, cameras.
+5. Your contract end date, or "not sure" and we will help you find it.
+
+## Frequently asked
+
+### Which internet providers serve Fort Lauderdale?
+
+More than most businesses expect, and it changes block by block. Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite all serve parts of the city. We verify what reaches your exact address and suite before we quote, so you are comparing real options, not a coverage map.
+
+### How long does install take in a downtown high-rise?
+
+It depends on the building more than the carrier: riser access, the landlord's rules and whether a network is already in the building. We confirm the timeline with the provider in writing before you sign, and we order early when a lease start date is fixed.
+
+### Do I need a backup line if my office is downtown?
+
+If phones, payments or cloud apps stop when the internet drops, yes. A second path that shares no cable or tower with the first (cellular or Managed LEO) with failover in your firewall or SD-WAN is the usual answer. We size it to what actually has to stay up.
+
+### Can you set up a new office on Las Olas before the lease starts?
+
+Yes. Send the address and the move-in date. We check availability, line up quotes and start the order so service is live when you walk in. Use the form below and pick "New location or move" if that is the situation.
+
+## Fort Lauderdale quotes, compared for you
+
+Three to five competing bids on price, term, service level and backup, verified by address, at no cost to you. The provider you choose pays us.
+
+Get my quotes
+
+## Get competing business internet quotes in Fort Lauderdale
+
+Under a minute. An advisor replies by email with availability and next steps.
+
+Looking for satellite instead? See [Managed LEO satellite internet in Miami](https://www.americanglobalit.com/managed-leo-miami), or the [main business internet quotes page](https://www.americanglobalit.com/business-internet-quotes) for every market we serve.
+
+## Sources
+
+1. Fort Lauderdale Executive Airport, General Information (City of Fort Lauderdale): [www.flyfxe.com](https://www.flyfxe.com/about/general-information)
+2. Port Everglades, Broward County, home page and cargo overview: [www.porteverglades.net](https://www.porteverglades.net)
+3. Fort Lauderdale Downtown Development Authority, figures cited by its president in an Invest: interview (Capital Analytics): [capitalanalyticsassociates.com](https://capitalanalyticsassociates.com/jenni-morejon-president-ceo-fort-lauderdale-downtown-development-authority/)
+4. NOAA Climate Prediction Center, Atlantic hurricane season background information: [www.cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2014/August/background_information.shtml)
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/business-internet-boca-raton
+
+# Business Internet in Boca Raton
+
+[Home](https://www.americanglobalit.com/) · [Business internet quotes](https://www.americanglobalit.com/business-internet-quotes) · Boca Raton · Updated December 13, 2026
+
+**Send us your Boca Raton address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, with a hurricane backup line priced alongside, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite, from hundreds of providers, with no fee to you.
+
+## Why does Boca Raton need its own comparison?
+
+Because a large share of Palm Beach County's office growth is landing in Boca. Northwest Boca Raton captured about 36% of the county's 2026 office deal activity, led by Fiserv's 254,000-square-foot lease, according to Cushman & Wakefield, and Savills found that Boca Raton North led the county in office occupancy growth over the past 12 months. New tenants need new circuits, and the building decides what is possible faster than any coverage map.
+
+**New lease, or a renewal coming up?** Get Boca Raton quotes →
+
+## What do we compare, line by line?
+
+Five things, on every quote, so the bids are truly comparable.
+
+- **Access type.** Fiber, cable, fixed wireless, dedicated internet or Managed LEO, and which of them reach your suite.
+- **Speed and symmetry.** Upload matters for phones, video and cloud apps; "up to" is not a committed rate.
+- **Service level.** Repair time, uptime and credits in writing, or best effort.
+- **Term and renewal.** Length, auto-renew clauses, rate steps and what it costs to leave.
+- **Backup.** A second path that shares nothing with the first, with failover built into your firewall or SD-WAN.
+
+## How should a Boca Raton office plan for hurricanes?
+
+Plan for the storm and for what comes with it. The Atlantic season runs June 1 to November 30, with most storms between August and October, according to NOAA. During Hurricane Milton in October 2024, FPL cited at least 38 National Weather Service tornado reports, a preliminary count, and devastating impacts in Palm Beach County. On the morning of October 10, about 76,000 of FPL's 784,000 Palm Beach County accounts were without power, Florida Public Service Commission data show.
+
+1. **Two paths, no shared infrastructure.** If the primary is fiber or cable in the ground, the backup is wireless: cellular or Managed LEO satellite.
+2. **Failover that switches itself.** In the firewall or SD-WAN, tested before June, not during a storm.
+3. **Phones that follow you.** Cloud voice reroutes to mobile when the office is dark; a desk-phone-only setup does not.
+4. **Power for the gear.** A backup line is useless if the router has no power. We ask about UPS and generator before we recommend anything.
+5. **A plan on paper.** Who calls whom, which sites come back first, and the provider's restoration terms in writing.
+
+**Want the backup priced alongside the primary?** Start the comparison →
+
+## Five things to have ready
+
+1. What you have today: a recent bill or contract if handy (a photo is fine), or just the provider and services.
+2. The service address, with suite or floor if it is a shared building.
+3. How many people and devices use the connection on a normal day.
+4. What breaks when the internet goes down: phones, payments, cloud apps, cameras.
+5. Your contract end date, or "not sure" and we will help you find it.
+
+## Frequently asked
+
+### Which internet providers serve Boca Raton?
+
+More than most businesses expect, and it changes building by building. Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite all serve parts of the city. We verify what reaches your exact address and suite before we quote, so you compare real options, not a coverage map.
+
+### Can you quote a campus with several buildings?
+
+Yes. Multi-building sites need more than one quote: how each building is fed, whether two entrances can be used for diversity, and how the buildings connect to each other. We map it with the landlord and the providers, then compare the options side by side.
+
+### Do I need a backup line in Boca Raton?
+
+If phones, payments or cloud apps stop when the internet drops, yes. Hurricane season runs June 1 to November 30. A second path that shares no cable or tower with the first, such as cellular or Managed LEO, with failover in your firewall or SD-WAN, is the usual answer.
+
+### We are moving into a new Boca Raton office. When should we start?
+
+The week you sign the lease. Send the address and move-in date and we check availability, line up quotes and start the order so service is live when you arrive. Pick "New location or move" in the form below.
+
+## Boca Raton quotes, compared for you
+
+Three to five competing bids on price, term, service level and backup, verified by address, at no cost to you. The provider you choose pays us.
+
+Get my quotes
+
+## Get competing business internet quotes in Boca Raton
+
+Under a minute. An advisor replies by email with availability and next steps.
+
+Moving offices? Read [the Palm Beach County office move checklist](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist). Financial or law firm? See [secure AI for West Palm Beach firms](https://www.americanglobalit.com/secure-ai-west-palm-beach), or the [main business internet quotes page](https://www.americanglobalit.com/business-internet-quotes) for every market we serve.
+
+## Sources
+
+1. Cushman & Wakefield, Palm Beach Office MarketBeat, Q3 2026: [www.cushmanwakefield.com](https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/palm-beach-marketbeats/office)
+2. Savills, Palm Beach County Q3 2026 Office Market Report: [www.savills.us](https://www.savills.us/research_articles/256536/396161-0)
+3. NOAA Climate Prediction Center, Atlantic hurricane season background information: [www.cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2014/August/background_information.shtml)
+4. Florida Power & Light newsroom, Hurricane Milton restoration update (October 11, 2024): [newsroom.fpl.com](https://newsroom.fpl.com/FPL-has-restored-power-to-nearly-1-3-million-customers-affected-by-Hurricane-Milton)
+5. Florida Public Service Commission, Hurricane Milton power outage report (October 10, 2024, 6:49 a.m.): [floridapsc.com](https://floridapsc.com/pscfiles/HurricaneReport/Milton_10-10-24_0645_AM.pdf)
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/ai-readiness
+
+# AI Readiness Assessment
+
+[Home](https://www.americanglobalit.com/) · AI Readiness Assessment
+
+
+**Two minutes, scored in your browser, nothing sent until you ask for the report.** Pick your business size and you get ten questions written for it, covering the five things that decide whether AI adoption goes well: an approved tool, access control, data protection, governance and a real use case.
+
+**Already know you have gaps?** [Skip to the readiness review →](https://www.americanglobalit.com/quote?need=AI%20readiness%20review)
+
+## First, which best describes your business?
+
+## Your AI readiness score
+
+0 / 20
+
+## Get the full report
+
+Your answers grouped into the five areas, what each gap usually costs, the order to close them, and two or three specific recommendations from an advisor by email within one business day. No fee, no obligation.
+
+## Your results by area
+
+An advisor will email two or three specific recommendations within one business day. Want to talk sooner? [Book a 20-minute consultation](https://calendar.app.google/61kEGv56o4iugtFS7).
+
+## Frequently asked
+
+### How is the score calculated?
+
+Ten questions, each scored 0, 1 or 2, for a total out of 20. The questions cover the five things that decide whether AI adoption goes well: an approved tool, access control, data protection, governance, and a real use case. The score is computed in your browser; nothing is sent until you ask for the full report.
+
+### What is in the full report?
+
+Your answers grouped into the five areas, what each gap usually costs, and the order to close them in for a business your size. An advisor adds two or three specific recommendations by email within one business day.
+
+### Is this a sales pitch for one AI product?
+
+No. We are an independent advisor and are paid by whichever provider you choose, so the report compares options rather than pushing one. If the right answer is a policy and your existing Microsoft or Google licenses, the report says so.
+
+We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand.
+
+
+The interactive assessment runs on the web page: pick small business, mid-market or enterprise and answer ten questions written for that size. Visit https://www.americanglobalit.com/ai-readiness to take it.
+
+---
+
+Source: https://www.americanglobalit.com/ai-cybersecurity
+
+# AI Cybersecurity for South Florida Businesses
+
+[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 9, 2026
+
+**AI cybersecurity has two sides, and most businesses have bought neither properly.** One is AI that catches attacks faster than people can: behavioral endpoint detection and a 24/7 SOC. The other is securing the AI your team already uses: finding shadow AI, stopping company data leaving in a prompt, setting access rules. We are independent advisors who source and manage both from across the market, and the provider you choose pays us.
+
+## Why it matters
+
+Attackers adopted AI first. The FBI's 2025 Internet Crime Report added an AI section for the first time: 22,364 complaints referenced AI, with $893 million in losses, and business email compromise alone cost over $3 billion. IBM's 2026 study found AI-driven attacks up 56%, shadow AI involved at 43% of breached organizations, and 92% of AI-related breaches at organizations with no AI access controls; the average breach now costs a record $4.99 million.
+
+The losses trace back to people and process gaps, and those have known fixes, most of them managed services a 20 to 500 person business can buy today.
+
+**Want competing bids on the fixes?** [Get a security quote →](https://www.americanglobalit.com/#contact)
+
+## Side one: AI-powered security for your business
+
+Four services where AI changes the result, and what to require in each.
+
+| Service | What AI adds | What to require |
+| --- | --- | --- |
+| Managed EDR with a SOC (MDR) | Flags behavior that signature tools miss: a 3 am login from a new country, a script quietly encrypting files | A human SOC behind the alerts, 24/7, with a written response time and authority to isolate a device |
+| AI email security | Reads tone, context and sender history to catch invoice fraud and executive impersonation that pass spam filters | Finance and executive mailboxes first, plus a callback rule: voice phishing was the second most common way in during 2025, Mandiant found |
+| Identity and zero trust | Risk-based sign-in that steps up verification when something looks off | Phishing-resistant MFA for admins and finance. Adversary-in-the-middle phishing and token theft more than doubled in the first half of 2026, Microsoft reported, and push-notification MFA does not stop it |
+| SOC-as-a-service | Correlates endpoint, email, identity and network so one person sees the whole attack | Coverage for the tools you already own, with any replacement on your schedule |
+
+## Side two: security for the AI your team uses
+
+Verizon's 2026 DBIR found 45% of employees are now regular AI users on company devices, up from 15% a year earlier, 67% of them through personal accounts the company cannot see. Blocking pushes use underground; governing it keeps the data in view. Five controls:
+
+1. **Discovery.** Which AI tools are in use and what data goes into them, from network and browser telemetry, before any policy.
+2. **One approved workspace.** Behind your single sign-on, with audit logs, so the approved path is the easy path.
+3. **Data loss prevention for prompts.** Stops regulated data (PHI, card numbers, client files) leaving in a prompt or upload, with a coaching message that says why.
+4. **Access controls on AI models and agents.** Who can connect which AI to which data, and what an agent may do alone. This is the gap behind most AI-related breaches in the IBM data.
+5. **A one-page policy, reviewed quarterly.** Short enough that people read it.
+
+## Agentic AI cybersecurity: how to buy it without the hype
+
+Many vendors now sell "agentic" features: AI agents that triage alerts, investigate across your logs, isolate a laptop or reset a risky credential without waiting for a person. The case for them is speed. CrowdStrike measured average time from first access to lateral movement at 29 minutes in 2025, fastest case 27 seconds; Mandiant found the hand-off from initial access broker to ransomware crew collapsed to 22 seconds. No human-only SOC answers in that window.
+
+Ask three things of any agentic offer:
+
+- Which actions the agent takes on its own, and which need a human click.
+- How every action is logged and reversed.
+- What data the agent reads to decide, and where that data goes.
+
+The same questions apply to the AI agents your own business deploys for sales, support or operations. Each needs an identity of its own, least-privilege access and monitoring, like any privileged user.
+
+## API security: the layer agents, apps and partners run through
+
+Every AI agent, mobile app, payment integration and partner connection reaches your systems through APIs. API security means knowing which APIs you expose (including forgotten ones), authenticating every call, rate-limiting and watching for abuse such as credential stuffing or scraping, and testing them the way an attacker would. For a mid-market business it usually arrives as a managed service with a web application firewall or API gateway: discovery first, enforcement second. If you are adding AI agents that reach customer data, this is the control that decides what they can touch.
+
+## What fits by business size
+
+**MDR, meaning EDR on every device with a 24/7 team watching the alerts, is the floor at every size, including a five-person office.** Cyber insurers now ask for MFA on external and admin access and EDR on every endpoint before they bind or renew, The Register reported, and some give better terms when the EDR is managed, according to Kaseya. Size cuts against you: in Sophos' 2026 ransomware survey, only 34% of organizations with 100 to 250 people stopped a ransomware attack before encryption or extortion, against 46% at 3,001 to 5,000, and 79% of attacks started with a compromised identity.
+
+| Business | Start here | Add next |
+| --- | --- | --- |
+| 1 to 49 people | MDR (EDR on every device, watched 24/7 by a SOC), AI email security on every mailbox, MFA everywhere | An approved AI workspace and a one-page policy |
+| 50 to 499 people | MDR as above, plus identity with conditional access and DLP covering AI tools | Shadow AI discovery, API security on customer-facing apps, vCISO oversight, incident response retainer |
+| 500+ or regulated | MDR extended across endpoint, identity, email and cloud (often sold as XDR or MXDR), agentic triage and response with approval gates, formal AI governance with access controls on models and agents | API discovery and runtime protection, private AI hosting for sensitive data, compliance mapping (HIPAA, PCI, SOC 2) |
+
+**Know your row? We will bring back bids for it.** [Get a security quote →](https://www.americanglobalit.com/quote?need=Competitive%20quotes%20%2F%20bid)  ·  [Score your AI readiness in 2 minutes →](https://www.americanglobalit.com/ai-readiness)
+
+## Eight questions to answer before you buy anything
+
+1. Which mailboxes can move money, and how is a payment change verified today?
+2. Who watches endpoint alerts after 6 pm and on weekends?
+3. Which AI tools are in use right now, and which data has already gone into them?
+4. Is there one approved AI workspace with single sign-on, or none?
+5. Which data must never leave the building, and what enforces that?
+6. Who can connect an AI agent to company systems, and what can it do unattended?
+7. If a laptop is compromised at 2 am, who has authority to isolate it, a person or an agent?
+8. Which APIs are exposed to the internet, and when were they last tested?
+
+## Frequently asked
+
+### What is agentic AI cybersecurity?
+
+Security services where AI agents investigate alerts and take containment actions on their own, such as isolating a device or revoking a session, with humans approving the higher-risk steps. It also covers securing the AI agents a business deploys itself, which need their own identities, least-privilege access to APIs and data, and monitoring. When buying, ask which actions are autonomous, how each is logged and reversed, and what data the agent reads.
+
+### Is AI cybersecurity different from regular cybersecurity?
+
+It is the same discipline with two new fronts. Attackers now use AI to write convincing phishing, clone voices and probe networks faster, so detection has to be behavioral and automated rather than signature-based. And your own staff now paste company data into AI tools, so data protection has to cover those tools too. Good AI cybersecurity covers both: AI-powered defense, and defense of your AI use.
+
+### Do we need to block ChatGPT and other AI tools?
+
+Usually not, and blocking tends to push use underground. The better pattern is one approved workspace with single sign-on, data loss prevention that stops regulated data leaving, and a short written policy. Then the public tools can be restricted without slowing anyone down.
+
+### What does an AI cybersecurity company do, and why go through an advisor?
+
+Vendors sell one piece each: an endpoint platform, an email filter, a managed SOC, an AI governance tool. An independent advisor maps what you already have, writes the requirements, gets competing bids from the providers that fit your size and industry, and manages the rollout. We are paid by the provider you choose, so there is no fee to you and no reason to steer you to one brand.
+
+## Want competing bids on AI cybersecurity for your business?
+
+We map what you have, write the requirements, and bring back options from the providers that fit your size and industry. The provider you choose pays us, so there is no fee to you.
+
+[Get a security quote](https://www.americanglobalit.com/#contact)   [Request an AI readiness review](https://www.americanglobalit.com/#contact)
+
+## Sources
+
+1. FBI Internet Crime Complaint Center, 2025 Internet Crime Report (April 2026): [www.ic3.gov](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)
+2. IBM and Ponemon Institute, Cost of a Data Breach Report 2026 (July 2026): [newsroom.ibm.com](https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average)
+3. Google Mandiant, M-Trends 2026 executive edition (April 2026): [services.google.com](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf)
+4. Microsoft Digital Defense Report 2026 (October 2026): [cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf)
+5. Verizon, 2026 Data Breach Investigations Report executive summary (May 2026): [www.verizon.com](https://www.verizon.com/business/resources/executivebriefs/2026-dbir-executive-summary.pdf)
+6. CrowdStrike, 2026 Global Threat Report (February 2026): [www.crowdstrike.com](https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/)
+7. Google Mandiant, M-Trends 2026 (hand-off time finding): [services.google.com](https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf)
+8. The Register, cyber insurers now want proof you can recover (November 2026): [theregister.com](https://theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325)
+9. Kaseya, cyber insurance guide (2026): [www.kaseya.com](https://www.kaseya.com/blog/cyber-insurance-guide/)
+10. Sophos, State of Ransomware 2026 press release (July 2026): [www.sophos.com](https://www.sophos.com/en-us/press/press-releases/2026/07/79-percent-ransomware-attacks-originate-from-compromised-identities)
+
+Statistics are as published by the sources linked above and change with each annual report. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/secure-ai-west-palm-beach
+
+# Secure AI for West Palm Beach Financial and Law Firms
+
+[Home](https://www.americanglobalit.com/) · [AI readiness](https://www.americanglobalit.com/ai-readiness) · West Palm Beach · Updated December 13, 2026
+
+**Your team is already using AI; the fix is a private, governed workspace where client data stays under your firm's control. We set one up for West Palm Beach wealth managers, financial firms and law firms, and the provider you choose pays us, so the advice costs you nothing.** Readiness review, workspace, sign-on, logging and staff training, compared across providers.
+
+## Why does this matter in West Palm Beach right now?
+
+Because the money moved here and the rules came with it. More than 300 hedge funds, private equity firms and financial services companies now operate in Palm Beach County, according to the county's Business Development Board, and Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach. Meanwhile, in Intapp's 2026 survey of 800 professionals at law, accounting, consulting and financial services firms, 92% use AI at work and 76% have used an AI tool their firm did not provide or recommend.
+
+**Not sure where your firm stands?** [Take the 2-minute AI readiness assessment →](https://www.americanglobalit.com/ai-readiness)
+
+## Do FINRA, the SEC and the Florida Bar allow AI?
+
+Yes, with the duties you already have. None of them bans AI; each says your existing obligations apply to it.
+
+| Who | What it says | What it means for your AI setup |
+| --- | --- | --- |
+| Broker-dealers (FINRA) | Notice 24-09: its rules are intended to be technology neutral and apply to generative AI like any other tool | Keep prompt and output logs, as FINRA's 2026 oversight report suggests |
+| Advisers, broker-dealers and funds (SEC) | Amended Regulation S-P: an incident response program, customer notice within 30 days of certain breaches, and service provider oversight. Due December 3, 2025 for larger firms, June 3, 2026 for smaller ones | Treat any AI tool that touches customer data as a vendor to oversee |
+| Florida lawyers (The Florida Bar) | Opinion 24-1: AI is allowed if lawyers protect confidentiality, supervise its use, keep fees reasonable and follow advertising rules | Client files go only into tools whose confidentiality controls you can show |
+
+FINRA puts the stakes plainly: depending on how a firm uses it, generative AI "could implicate virtually every area of a member firm's regulatory obligations". This page is general information, not legal or compliance advice. Your compliance officer or counsel decides; we build what they approve.
+
+## What does shadow AI cost when it goes wrong?
+
+More than an ordinary breach. In IBM's 2025 Cost of a Data Breach study, one in five organizations reported a breach due to shadow AI, and only 37% had policies to manage AI or detect it. Organizations with high levels of shadow AI saw about $670,000 more in breach costs than those with little or none. Costs keep climbing: IBM's 2026 edition puts the global average breach at a record $4.99 million.
+
+## What does a governed AI workspace include?
+
+Five controls, in place before anyone uploads a client file.
+
+- **A private workspace.** Staff use AI inside an account your firm controls, from a provider whose terms keep your prompts and files out of model training.
+- **Single sign-on and roles.** Access follows your directory, and people who leave lose it the day they leave.
+- **Masking.** Account numbers, client names and other sensitive fields are masked before a prompt leaves your environment, where the platform supports it.
+- **Logging and retention.** Prompts and answers are kept for supervision and audit, on your retention schedule.
+- **A written policy and training.** Which tools are approved, what may never be uploaded, and a short session so people actually follow it.
+
+## How does it work with us?
+
+1. **Readiness review.** Start with the 2-minute assessment or a call. We map who uses which AI tools today.
+2. **Compare providers.** Several workspace options side by side, measured against your rules: FINRA, SEC, Florida Bar or your own policy.
+3. **Set up and lock down.** Sign-on, masking, logging and policy, configured with your IT team or MSP.
+4. **Train and retire.** A short staff session, then unapproved tools are blocked where your compliance team wants them blocked.
+
+**Want this planned for your firm?** Request a readiness review →
+
+## Signs your firm needs this now
+
+1. Someone has pasted a client document into a public chatbot, or you cannot rule it out.
+2. You have no written AI policy, or nobody checks it.
+3. Your next exam, audit or client due diligence questionnaire will ask how you control AI.
+4. Staff use personal AI accounts on firm devices.
+5. Different teams pay for different AI tools, and nobody owns the list.
+
+## Where do we work?
+
+Downtown West Palm Beach, Palm Beach, Palm Beach Gardens, Jupiter, Boca Raton and the rest of Palm Beach County, plus firms with offices in the Northeast and beyond. Boca Raton office? See [business internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) for connectivity and hurricane backup.
+
+## Frequently asked
+
+### Is it safe to put client data into ChatGPT or Copilot?
+
+Not in a personal account. Business and enterprise versions of AI tools offer controls that personal accounts do not, and the right choice depends on your rules and each provider's terms. We compare the options against your obligations before anyone uploads a client file.
+
+### Does FINRA or the SEC ban AI?
+
+No. FINRA says its rules are intended to be technology neutral and apply when firms use generative AI, just as they apply to any other tool. The SEC's amended Regulation S-P adds incident response, customer notice and service provider oversight duties that reach any vendor with access to customer information.
+
+### How long does setup take?
+
+It depends on how many people use it, your sign-on and the logging your compliance team wants. We give you a written plan with dates before anything is ordered, and we work with your IT team or MSP so nothing is set up twice.
+
+### What does your advice cost?
+
+Nothing. The provider you choose pays us. The AI workspace itself is licensed from that provider, and we put competing options side by side so you can compare them on terms, controls and support.
+
+## Safe AI for your firm, planned for you
+
+A readiness review, competing workspace options and a setup plan your compliance team can sign off on, at no cost to you. The provider you choose pays us.
+
+Request a readiness review
+
+## Request an AI readiness review in West Palm Beach
+
+Under a minute. An advisor replies by email with next steps.
+
+Moving offices? Read [the West Palm Beach office move checklist](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist), or see [AI cybersecurity](https://www.americanglobalit.com/ai-cybersecurity) for the security side.
+
+## Sources
+
+1. Business Development Board of Palm Beach County, "Why the Biggest Names in Business Are Relocating to Palm Beach County" (2026): [bdb.org](https://bdb.org/news/corporate-relocation-palm-beach-county/)
+2. Intapp, 2026 Technology Perceptions Survey report (June 2026): [www.intapp.com](https://www.intapp.com/wp-content/uploads/2026/06/2026-Tech-Perceptions-Survey-report.pdf)
+3. FINRA, Regulatory Notice 24-09 (June 27, 2024): [www.finra.org](https://www.finra.org/rules-guidance/notices/24-09)
+4. FINRA, 2026 Annual Regulatory Oversight Report, generative AI section: [www.finra.org](https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/gen-ai)
+5. U.S. Securities and Exchange Commission, Regulation S-P small entity compliance guide: [www.sec.gov](https://www.sec.gov/files/rules/final/2024/regulation-s-p-small-entity-compliance-guide.pdf)
+6. Sidley Austin, "U.S. SEC Regulation S-P: Compliance Deadline Approaching for Smaller Entities" (April 2026): [www.sidley.com](https://www.sidley.com/en/insights/newsupdates/2026/04/us-sec-regulation-s-p-compliance-deadline-approaching-for-smaller-entities)
+7. The Florida Bar News, "Board of Governors adopts ethics guidelines for generative AI use" (January 2024): [www.floridabar.org](https://www.floridabar.org/the-florida-bar-news/board-of-governors-adopts-ethics-guidelines-for-generative-ai-use/)
+8. IBM newsroom, Cost of a Data Breach Report 2025 (July 30, 2025): [newsroom.ibm.com](https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls)
+9. IBM newsroom, Cost of a Data Breach Report 2026 (July 29, 2026): [newsroom.ibm.com](https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average)
+
+General information, not legal or compliance advice. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/insights/satellite-backup-south-florida-office
+
+# Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?
+
+[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 13, 2026 · 4 minute read · American Global IT Consultants
+
+**If you need a satellite backup line this month, Starlink is the one you can order today; Amazon Leo is not taking orders yet.** OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
+
+## Why add a satellite backup at all?
+
+Because a low Earth orbit (LEO) link is the only backup that shares no cable, conduit or tower with your primary line. Fiber and cable work all year, then one storm or one cut on a construction site takes the building offline. Cellular failover helps until the towers lose power or every phone in the county is on them.
+
+**Want it sized and ordered for your business?** [Get a Managed LEO quote →](https://www.americanglobalit.com/#contact)
+
+## What can you order from Starlink today?
+
+Business service you can order now, sized by a monthly block of priority data. Starlink sells it as Business and Global Business plans, called Local Priority and Global Priority until December 1, 2026, according to RV Mobile Internet, which tracks the plan changes. You pick a monthly block of priority data and can change it as needs change; plans include prioritized network access, a public IP and a monitoring dashboard, according to Starlink support.
+
+- 99.9% network availability service level agreement on the business plans, not valid on the Starlink Mini kit, per Starlink's plan transition notice.
+- After the priority data is used, service continues at up to 1 Mbps down and 0.5 Mbps up until you add data or a new billing cycle starts, under Starlink's service plan terms.
+- Business plans get network priority over Residential plans, Speedcast notes, so a residential line slows first when the local cell is busy, which is exactly when you need the backup.
+
+**The data block is the whole decision.** An office that only fails over during outages can live on a small block. An office that wants a full week on satellite after a hurricane should size for 1 TB and plan for add-ons.
+
+## Should you buy direct or managed?
+
+**Managed, unless you have your own network team.** You can order a satellite kit direct and be your own installer, help desk and failover engineer. Managed LEO is the same satellite capacity delivered through a service provider: they size the plan, ship and mount the terminal, build the failover into your firewall or SD-WAN, monitor it, and put it on one bill with your other circuits. It is what we quote.
+
+## Can you order Amazon Leo yet?
+
+Not yet. Amazon Leo is the new name for Project Kuiper, and after missing a mid-2026 target, Amazon said in November 2026 that it "will begin offering service in the coming weeks," starting in select areas, Fierce Network reported. No date or pricing has been published.
+
+- Amazon began an enterprise preview in November 2025 and said it would roll out more widely in 2026; its FAQ names no launch countries. In November 2025, PCWorld reported plans to start in 26 countries, including the United States, Canada, the United Kingdom, France and Germany, in spring 2026; that timeline slipped.
+- AT&T Business announced on September 8, 2026 that it will offer Amazon Leo to business and public sector customers nationwide through a phased deployment, with no launch date published.
+
+**Our read:** Leo will matter for South Florida in 2027. It is not something you can put in a hurricane plan today.
+
+## Who is OneWeb for?
+
+Multi-site and remote operations that want a contract with a service level, bought through a partner. Eutelsat OneWeb runs a constellation of more than 600 satellites, according to DCD, and sells through distribution partners, with certified providers handling equipment, installation and activation.
+
+- Partners such as Speedcast quote latency as low as about 70 ms and sell committed information rates and committed service levels rather than best-effort speeds. One independent test of a single US terminal, published by APNIC, saw minimum round trips swing between about 50 and 100 ms, depending on the ground station.
+- The partner prices and supports each site, often with 24/7 managed support.
+
+**Fit:** a logistics yard in Medley, a contractor with sites in three counties, or a marine or energy operation that needs a contract with a service level. For one office that wants an insurance line, it is more than you need.
+
+## How do the three compare?
+
+Starlink is the one to order now, Leo is the one to watch, and OneWeb fits multi-site contracts.
+
+| What matters for a backup line | Starlink Business | Amazon Leo | Eutelsat OneWeb |
+| --- | --- | --- | --- |
+| Can you order it today | Yes | Not yet; Amazon says within weeks, in select areas | Yes, through a distribution partner |
+| Data model | Monthly priority block, slows after | Not announced | Committed information rates |
+| Service level | 99.9% availability SLA (not on Mini), public IP | Not announced | Committed service levels |
+| Best fit | Single office or small multi-site backup | Watch for 2027 | Multi-site, remote or regulated operations |
+
+**Not sure which column you are in?** [Get competing quotes →](https://www.americanglobalit.com/#contact)
+
+## What should you settle before you order?
+
+Six things, in this order.
+
+1. **Size the data block to the longest outage.** Daily traffic times the longest outage you want to ride out.
+2. **Decide what fails over.** Phones and payments first, then email and cloud apps, then everything else. Your firewall or SD-WAN edge enforces the order.
+3. **Check the sky, not just the roof.** LEO terminals need a clear view in every direction. A parapet, a neighboring tower or a mature banyan can take the link down.
+4. **Mount for wind.** A rated, through-bolted mount, and a plan to bring the terminal inside before a storm if you can reach it safely.
+5. **Keep it powered.** Terminal, router and the switch your phones sit on all go on the same UPS or generator circuit.
+6. **Test the switchover twice a year.** Pull the primary line on a quiet Friday; confirm calls, card readers and remote desktop come back. Once before June 1, once in the fall.
+
+## Frequently asked
+
+### Can a Starlink Business plan be my only internet connection?
+
+It can, but for an office we recommend it as the second line. Plans include a monthly block of priority data and slow to about 1 Mbps once it is used, so a full-time office on video and cloud apps can burn through it. As a backup that only carries traffic during an outage, a modest block usually covers several days.
+
+### Does satellite internet work during a hurricane?
+
+Heavy rain and wind affect any satellite link, and the dish must stay mounted and powered. LEO earns its keep in the days after the storm, when the ground network is cut and cell sites are congested or dark. Put the terminal on a UPS or generator circuit and mount it where it can be checked safely.
+
+### Why go through an advisor instead of ordering online?
+
+Ordering a terminal takes five minutes. Making it fail over cleanly does not: the firewall or SD-WAN edge has to detect the outage, move traffic, keep phones registered and switch back without dropping calls. We design that, size the plan and order it, and the provider you pick pays us.
+
+## Want a Managed LEO backup quoted for your business?
+
+We size the plan, design the failover and order it for you. The provider you choose pays us, so there is no fee to you.
+
+[Get a Managed LEO quote](https://www.americanglobalit.com/#contact)
+
+## Sources
+
+1. RV Mobile Internet, Starlink business plan changes effective December 1, 2026 (October 30, 2026): [www.rvmobileinternet.com](https://www.rvmobileinternet.com/starlink-tests-dynamic-residential-pricing-announces-50-global-priority-data-price-hike-and-reduces-local-priority-international-use/)
+2. Starlink support, "What are Local Priority and Global Priority service plans?": [starlink.com](https://starlink.com/support/article/1124df77-fdec-91e7-bed9-ba489cffda25)
+3. Starlink, Priority plan transition (PDF): [starlink.com](https://starlink.com/public-files/Priority_Plan_Transition.pdf)
+4. Starlink service plan descriptions (legal): [starlink.com](https://starlink.com/legal/documents/DOC-1469-65206-75)
+5. Speedcast, "Starlink Local and Global Priority plans" (2025): [www.speedcast.com](https://www.speedcast.com/blog-hub/2025/starlink-local-and-global-priority-plans/)
+6. Fierce Network, "Amazon Leo on track for year-end service launch despite Vulcan explosion" (Nov 18, 2026): [www.fierce-network.com](https://www.fierce-network.com/broadband/amazon-leo-track-year-end-service-launch-despite-vulcan-explosion)
+7. Amazon, "What is Amazon Leo" FAQ (November 2025): [aboutamazon.com](https://aboutamazon.com/news/innovation-at-amazon/what-is-amazon-project-kuiper)
+8. PCWorld, Amazon renames Project Kuiper and plans a 26-country launch (November 2025): [www.pcworld.com](https://www.pcworld.com/article/2972886/amazons-starlink-style-satellite-internet-project-just-got-a-new-name.html)
+9. AT&T newsroom, Amazon Leo for business customers (Sept 8, 2026): [about.att.com](https://about.att.com/story/2026/amazon-leo-satellite.html)
+10. DCD, Eutelsat orders 340 more OneWeb satellites from Airbus (January 2026): [www.datacenterdynamics.com](https://www.datacenterdynamics.com/en/news/eutelsat-awards-airbus-new-contract-for-340-oneweb-leo-satellites-to-form-1040-satellite-constellation/)
+11. Eutelsat, OneWeb enterprise services: [www.eutelsat.com](https://www.eutelsat.com/satellite-services/enterprise)
+12. Speedcast, OneWeb service page: [www.speedcast.com](https://www.speedcast.com/oneweb/)
+13. APNIC, "Measuring the OneWeb satellite network" (Sept 2025): [blog.apnic.net](https://blog.apnic.net/2025/09/10/measuring-the-oneweb-satellite-network/)
+
+Availability and plan details are as published by the sources linked above on the dates shown and change often. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist
+
+# Moving your office to West Palm Beach? Order the internet the week you sign
+
+[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · 5 minute read · American Global IT Consultants
+
+**Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days; where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations. Buildings without fiber need construction first.
+
+## Why does timing matter in West Palm Beach now?
+
+Space is tight and much of it is new. Office asking rents in the West Palm Beach-Boca Raton market rose 19.9% in the year to July 2026, the fastest among the largest US office markets, with vacancy at 12.8%, the third lowest among them, according to Yardi Matrix data published by MIAMI REALTORS. About 2.4 million square feet of offices are under construction there for delivery from 2026 to 2028, the same data show, and firms keep arriving: Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach. A new tower may not have every provider's network inside on day one.
+
+**Signing a lease?** [Get competing quotes for the new address →](https://www.americanglobalit.com/business-internet-quotes)
+
+## What should happen 90 days before move-in?
+
+Find out what is already in the building, then order.
+
+1. **Ask the landlord which providers serve the building** and where the main telecom room is. Riser access and landlord approval often set the timeline.
+2. **Get three to five quotes for the new address**, verified by address, not by coverage map.
+3. **Order the primary line and a backup that shares nothing with it**, such as cellular or Managed LEO satellite.
+4. **List every number you will keep.** Main lines, fax, alarm and elevator lines all need a plan.
+
+## What should happen 60 days out?
+
+Build the inside of the office around the new lines.
+
+1. **Cabling and Wi-Fi.** Low-voltage cabling, a Wi-Fi survey and access point placement for the new floor plan.
+2. **Network gear.** Firewall or SD-WAN set up for the new circuits, with automatic failover between them.
+3. **Phones.** Cloud phone accounts and handsets ordered; alarm and elevator lines confirmed.
+4. **Security.** Cameras and door access on their own network segment.
+
+## What should happen 30 days out?
+
+Lock the dates and test everything that is already live.
+
+1. **Confirm install dates in writing** for both lines.
+2. **Test each circuit** the day it goes live, before the furniture arrives.
+3. **Schedule the number port.** The FCC says your old company cannot refuse to port your number, and simple ports must be processed in one business day. A port with many lines may not count as simple, so book it early and for a quiet weekday.
+4. **Test failover.** Unplug the primary and confirm calls, card readers and cloud apps keep working.
+
+| When | Internet | Phones | Who drives it |
+| --- | --- | --- | --- |
+| 90 days out | Building check, quotes, primary and backup ordered | Numbers to keep listed | You and your advisor |
+| 60 days out | Firewall or SD-WAN and failover set up | Cloud phone accounts and handsets | Your IT team or MSP |
+| 30 days out | Install dates in writing, circuits tested | Port scheduled | Provider, checked by your advisor |
+| Move week | Failover tested; old service cancelled only after the new one works | Port completed | Everyone |
+
+## What if the building is not ready on move-in day?
+
+Bridge it with wireless, then switch when the fiber lands. A cellular business router or fixed wireless link can carry a small office for a while, and Managed LEO satellite works where neither reaches. Whatever bridges the gap can stay on afterward as your backup line.
+
+## What about hurricane season?
+
+If move-in falls between June 1 and November 30, have the backup line live before your first day in the new space. Most Atlantic storms arrive between August and October, according to NOAA.
+
+**Want the move planned for you?** [Start with a free quote comparison →](https://www.americanglobalit.com/business-internet-quotes)
+
+## Frequently asked
+
+### How early should I order internet for a new office?
+
+The week you sign the lease, ideally about 90 days before move-in. Installs only happen fast where the provider already has fiber in the building; anywhere else, construction sets the date.
+
+### Can I keep my phone numbers when I move?
+
+Usually, yes, if you stay in the same area. The FCC says your old company cannot refuse to port your number, and simple ports must be processed in one business day. Schedule larger ports early and for a quiet weekday.
+
+### What if the internet is not ready on move-in day?
+
+Bridge it with wireless. A cellular business router, fixed wireless or Managed LEO satellite can carry the office until the fiber is live, and it stays on afterward as your backup line.
+
+### Do you charge for planning the move?
+
+No. We check the building, compare providers, order the lines and track the dates. The provider you choose pays us, so there is no fee to you.
+
+## Moving to West Palm Beach? We run the connectivity side.
+
+We check the building, compare providers, order the primary and backup lines and track the dates, at no cost to you. The provider you choose pays us.
+
+[Get my quotes](https://www.americanglobalit.com/business-internet-quotes)
+
+Financial or law firm? See [secure AI for West Palm Beach firms](https://www.americanglobalit.com/secure-ai-west-palm-beach). Opening in Boca Raton? See [business internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton).
+
+## Sources
+
+1. AT&T Business, AT&T Dedicated Internet product page: [www.business.att.com](https://www.business.att.com/products/att-dedicated-internet.html)
+2. MIAMI REALTORS and RWorld, South Florida Office Insights, August 2026 (Yardi Matrix data): [www.miamirealtors.com](https://www.miamirealtors.com/wp-content/uploads/bsk-pdf-manager/2026/08/South-Florida-Office-Insights-August-2026_Issue2.pdf)
+3. Business Development Board of Palm Beach County, "Why the Biggest Names in Business Are Relocating to Palm Beach County" (2026): [bdb.org](https://bdb.org/news/corporate-relocation-palm-beach-county/)
+4. Federal Communications Commission, "Porting: Keeping Your Phone Number When You Change Providers": [www.fcc.gov](https://www.fcc.gov/consumers/guides/porting-keeping-your-phone-number-when-you-change-providers)
+5. NOAA Climate Prediction Center, Atlantic hurricane season background information: [www.cpc.ncep.noaa.gov](https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2014/August/background_information.shtml)
+
+Availability, install times and market figures are as published by the sources linked above on the dates shown and change often. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+
+---
+
+Source: https://www.americanglobalit.com/privacy
+
+# Privacy Policy
+
+Effective date: December 12, 2026.
+
+American Global IT Consultants ("AGIT," "we," "us") runs americanglobalit.com. This policy explains what we collect, why, and the choices you have.
+
+## What we collect
+
+**Information you give us.** When you request a quote, review or consultation, we collect your name, work email, company, and, if you choose, your phone number. We also collect what you tell us about your needs: services of interest, company size, number of locations, contract timing and any notes.
+
+**Information collected automatically.** Our hosting provider records standard server data such as IP address, browser type and pages requested, for security and reliability. We also use Google Analytics to count visits and see which pages are read; it sets first-party analytics cookies, and we have turned off its advertising features (Google Signals and ad personalization). This site does not use advertising cookies or cross-site tracking. You can opt out of Google Analytics with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
+
+**Site assistant.** If you type a question into the "What do you need?" box on our homepage, your messages are sent to an AI service provider that writes the replies. Please do not share account numbers, passwords or ID numbers there; long card-style and Social Security-style numbers are removed before a message is sent. We do not store chat transcripts on our website, and the conversation clears when you close the tab. The provider may keep messages for a limited time under its own terms. To reach a person, use the quote form, the booking link or the phone number.
+
+## How we use it
+
+- To respond to your request and prepare quotes, reviews and recommendations.
+- To contact you about your request by email, and by phone or text only if you gave us a number and, for texts, opted in.
+- To run, secure and improve the website.
+
+## How we share it
+
+We share your information only as needed to do what you asked: with technology providers and our technology services distributor when you request quotes, and with service providers that help us run the site (such as website hosting, form processing and the site assistant). We do not sell your personal information.
+
+## Cookies and Do Not Track
+
+We group cookies and similar technologies into three kinds, and this section states which are in use. We update it before any kind is added.
+
+- **Strictly necessary.** Used to run the site: remembering your cookie choice, protecting the quote form from spam, and basic security on our hosting platform. These are always on and do not identify you.
+- **Analytics.** Google Analytics, used only to count visits and see which pages are read. Advertising features (Google Signals and ad personalization) are turned off. In use now.
+- **Marketing and advertising.** Tags from advertising platforms that measure ad results or build audiences. **Not in use.** If we add any, this section will list them, and they will stay off until you allow them.
+
+**Your choice.** Visitors in the European Economic Area, the United Kingdom and Switzerland see a choice before analytics or marketing cookies load, and they stay off until allowed. Visitors elsewhere can decline at any time. Either way, you can change your choice with the "reset your cookie choice" link on https://www.americanglobalit.com/privacy#cookies, or by blocking cookies in your browser; the site works without them.
+
+**Do Not Track and Global Privacy Control.** We do not sell personal information and do not track visitors across other websites. Because of that, the site does not change its behavior in response to a browser Do Not Track signal. If we ever add marketing cookies that share data with advertising platforms, we will treat a Global Privacy Control signal as a request to opt out of that sharing.
+
+## Third-party services
+
+Booking links open Google Calendar, which is governed by Google's own privacy policy. Pages may load fonts and code libraries from public content delivery networks.
+
+## Retention and security
+
+We keep request information only as long as needed to serve you and meet legal obligations, and we protect it with reasonable safeguards. No system is perfectly secure.
+
+## Your choices
+
+You can ask us to access, correct or delete your information, or to stop contacting you, at any time by emailing [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com). Reply STOP to any text to opt out of texts.
+
+## California residents
+
+This policy is intended to meet the California Online Privacy Protection Act. You may request a description of the personal information we hold about you using the email above.
+
+## Children
+
+This site is for businesses and is not directed to children under 13. We do not knowingly collect their information.
+
+## Changes and contact
+
+If we change this policy, we will post the update here with a new effective date. Questions: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
+
+---
+
+Source: https://www.americanglobalit.com/terms
+
+# Terms of Use
+
+Effective date: December 8, 2026.
+
+By using americanglobalit.com, you agree to these terms.
+
+## Our advisory services
+
+AGIT is an independent technology advisor. Our advisory and engineering support are provided at no cost to you. When you buy a service from a provider we help you select, that provider pays us a commission or fee. We disclose this so you always know how we are paid.
+
+## Your contracts are with providers
+
+Services are contracted directly between you and the provider you choose. Pricing, service levels, installation dates, billing, refunds, credits and cancellations are governed by that provider's terms. We help you understand those terms before you sign and advocate for you afterward, but we are not a party to your provider contract.
+
+## No guarantees
+
+Website content is general information, not legal, financial or engineering advice for your situation. Quotes, savings, availability and timelines depend on providers and your locations and are not guaranteed until confirmed in writing.
+
+## Trademarks and content
+
+Site content, design and graphics belong to AGIT or are used under license. Provider and product names are trademarks of their owners and are used only to describe services. Their use does not imply endorsement.
+
+## Links
+
+Links to third-party sites are for convenience. We are not responsible for their content or practices.
+
+## Limitation of liability
+
+To the fullest extent the law allows, AGIT is not liable for indirect or consequential damages arising from use of this website.
+
+## Governing law
+
+These terms are governed by the laws of the State of Florida.
+
+## Contact
+
+[solutions@americanglobalit.com](mailto:solutions@americanglobalit.com)
+
+---
+
+Source: https://www.americanglobalit.com/accessibility
+
+# Accessibility
+
+We want americanglobalit.com to work for everyone, and we aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1, level AA.
+
+## What we do
+
+- Every form field has a visible label, and the quote form works with a keyboard alone.
+- A skip link jumps past the navigation.
+- Animations and 3D scenes respect your device's reduced-motion setting and are decorative, so no information is lost without them.
+- Images that carry meaning have alt text.
+- Text and buttons are designed for readable color contrast.
+
+## Tell us about a barrier
+
+If something doesn't work for you, email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) with the page and the problem. We'll respond and help you get what you need another way in the meantime.
