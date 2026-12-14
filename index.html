@@ -247,11 +247,10 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <style>
 .leo{display:grid}
 .leo .pic{position:relative;height:min(68vh,560px);overflow:hidden}
-.leo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.leo video,.leo .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
 .leo .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 18%);pointer-events:none}
 .leo .replay,.hero .replay,.aimedia .replay{position:absolute;right:14px;bottom:14px;z-index:2;padding:9px 15px;border-radius:999px;font-family:inherit;font-weight:500;font-size:14px;line-height:1;color:#fff;cursor:pointer;background:rgb(255 255 255 / .12);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgb(255 255 255/.18);box-shadow:inset 0 1px 0 rgb(255 255 255/.25),0 10px 40px rgb(0 0 0/.35)}
 .leo .replay[hidden],.hero .replay[hidden],.aimedia .replay[hidden]{display:none}
-.leo .pic{cursor:pointer}
 .hero .replay{top:84px;bottom:auto}@media(min-width:900px){.hero .replay{top:92px;right:max(14px,calc(50% - 600px));min-width:92px;text-align:center}}
 @media(max-width:899px){.hero .in{padding-bottom:92px}}
 .aimedia .replay{right:16px;bottom:16px;z-index:3}
@@ -259,7 +258,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){#leo .leo.wrap{padding-right:clamp(20px,5vw,48px)!important}.leo{grid-template-columns:1fr 1fr;align-items:center}.leo .pic{height:620px;border-radius:20px;order:2}.leo .pic::after{background:none}.leo .tx{padding:0 56px 0 0}}
 </style>
 <section id="leo" style="border-top:1px solid rgba(255,255,255,.08)"><div class="leo wrap" style="padding-left:0;padding-right:0">
-<div class="pic"><video id="leoVid" muted playsinline loop autoplay preload="none" aria-label="A satellite constellation over Florida beams connectivity down to a yacht in open ocean"><track kind="captions" src="/media/no-audio.vtt" srclang="en" label="No audio"></video></div>
+<div class="pic"><picture><source media="(max-width:899px)" type="image/webp" srcset="/media/leo-still-9x16.webp"><source media="(max-width:899px)" srcset="/media/leo-still-9x16.jpg"><source type="image/webp" srcset="/media/leo-still-16x9.webp"><img src="/media/leo-still-16x9.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A constellation of low Earth orbit satellites over Florida, one beaming connectivity down to South Florida"></picture></div>
 <div class="tx" style="padding-left:clamp(20px,5vw,48px);padding-right:clamp(20px,5vw,48px);padding-top:28px"><p style="color:var(--mut);font-size:14px">Featured</p><h2>Managed LEO satellite internet.</h2><p style="color:var(--soft);font-size:17px">Low Earth orbit satellite internet with latency low enough for voice, video and cloud apps. Primary or instant backup for any site, from offices to boats, fully managed: hardware, install, monitoring and support.</p><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="btn" href="#contact" data-need="Managed LEO satellite">Get a Managed LEO quote</a><a href="/managed-leo-miami" style="font-size:15px">Managed LEO in Miami</a></div></div>
 </div></section>
 
@@ -410,12 +409,6 @@ const arm=()=>{const y0=scrollY;const skip=e=>{if(e&&e.type==='scroll'&&Math.abs
 hb.onclick=()=>{hb.hidden=true;pcStop();hero.classList.remove('intro');void hero.offsetWidth;hero.classList.add('intro');pcRender(0);pcScale();setTimeout(run,650);setTimeout(arm,300)};
 if(hero.classList.contains('intro')){setTimeout(run,650);setTimeout(finish,14000);setTimeout(arm,120)}
 else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','See the example chat')}}
-const lv=document.getElementById('leoVid'),lpic=lv.parentElement;
-const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-lv.poster=phone?'/media/leo-flow-9x16.jpg':'/media/leo-flow-16x9.jpg';
-if(still){lv.removeAttribute('autoplay');lv.controls=true}
-new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lv.src=phone?'/media/leo-loop-9x16.mp4':'/media/leo-loop-16x9.mp4';o.disconnect()}},{rootMargin:'600px 0px'}).observe(lpic);
-lpic.addEventListener('click',()=>{if(lv.paused&&!still){const p=lv.play();if(p&&p.catch)p.catch(()=>{lv.controls=true})}});
 }
 </script>
 <script>(()=>{const open=()=>{if(!location.hash)return;let t;try{t=document.querySelector(location.hash)}catch(e){return}if(!t)return;const d=t.matches("details")?t:(t.closest("details")||t.querySelector("details.fold"));if(d&&!d.open)d.open=true};addEventListener("hashchange",open);open();document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(open,0)})})()</script>
