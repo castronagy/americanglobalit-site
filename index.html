@@ -251,7 +251,6 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .leo .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0F17 0%,rgba(11,15,23,0) 18%);pointer-events:none}
 .leo .replay,.hero .replay,.aimedia .replay{position:absolute;right:14px;bottom:14px;z-index:2;padding:9px 15px;border-radius:999px;font-family:inherit;font-weight:500;font-size:14px;line-height:1;color:#fff;cursor:pointer;background:rgb(255 255 255 / .12);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgb(255 255 255/.18);box-shadow:inset 0 1px 0 rgb(255 255 255/.25),0 10px 40px rgb(0 0 0/.35)}
 .leo .replay[hidden],.hero .replay[hidden],.aimedia .replay[hidden]{display:none}
-.leo .replay{right:auto;left:14px;min-height:44px;padding:0 18px;display:inline-flex;align-items:center}
 .leo .pic{cursor:pointer}
 .hero .replay{top:84px;bottom:auto}@media(min-width:900px){.hero .replay{top:92px;right:max(14px,calc(50% - 600px));min-width:92px;text-align:center}}
 @media(max-width:899px){.hero .in{padding-bottom:92px}}
@@ -260,7 +259,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 @media(min-width:900px){#leo .leo.wrap{padding-right:clamp(20px,5vw,48px)!important}.leo{grid-template-columns:1fr 1fr;align-items:center}.leo .pic{height:620px;border-radius:20px;order:2}.leo .pic::after{background:none}.leo .tx{padding:0 56px 0 0}}
 </style>
 <section id="leo" style="border-top:1px solid rgba(255,255,255,.08)"><div class="leo wrap" style="padding-left:0;padding-right:0">
-<div class="pic"><video id="leoVid" muted playsinline preload="metadata" aria-label="A satellite constellation over Florida beams connectivity down to a yacht in open ocean"><track kind="captions" src="/media/no-audio.vtt" srclang="en" label="No audio"></video><button class="replay" id="leoReplay" type="button" hidden>↻ Replay the dive</button></div>
+<div class="pic"><video id="leoVid" muted playsinline loop autoplay preload="none" aria-label="A satellite constellation over Florida beams connectivity down to a yacht in open ocean"><track kind="captions" src="/media/no-audio.vtt" srclang="en" label="No audio"></video></div>
 <div class="tx" style="padding-left:clamp(20px,5vw,48px);padding-right:clamp(20px,5vw,48px);padding-top:28px"><p style="color:var(--mut);font-size:14px">Featured</p><h2>Managed LEO satellite internet.</h2><p style="color:var(--soft);font-size:17px">Low Earth orbit satellite internet with latency low enough for voice, video and cloud apps. Primary or instant backup for any site, from offices to boats, fully managed: hardware, install, monitoring and support.</p><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="btn" href="#contact" data-need="Managed LEO satellite">Get a Managed LEO quote</a><a href="/managed-leo-miami" style="font-size:15px">Managed LEO in Miami</a></div></div>
 </div></section>
 
@@ -411,24 +410,12 @@ const arm=()=>{const y0=scrollY;const skip=e=>{if(e&&e.type==='scroll'&&Math.abs
 hb.onclick=()=>{hb.hidden=true;pcStop();hero.classList.remove('intro');void hero.offsetWidth;hero.classList.add('intro');pcRender(0);pcScale();setTimeout(run,650);setTimeout(arm,300)};
 if(hero.classList.contains('intro')){setTimeout(run,650);setTimeout(finish,14000);setTimeout(arm,120)}
 else{hb.hidden=false;hb.textContent='\u25b6 See the example';hb.setAttribute('aria-label','See the example chat')}}
-const lr=document.getElementById('leoReplay'),lv=document.getElementById('leoVid'),lpic=lv.parentElement;
-const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches,ldbg=/leodebug/.test(location.search);
-const lfile=phone?'/video/leo-flow-9x16.mp4':'/video/leo-flow-16x9.mp4';lv.poster=phone?'/media/leo-flow-9x16.jpg':'/media/leo-flow-16x9.jpg';
-const lload=()=>{if(!lv.getAttribute('src'))lv.src=lfile};new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lload();o.disconnect()}},{rootMargin:'600px 0px'}).observe(lpic);
-const llog=[];const lnote=m=>{if(ldbg){llog.push(m);if(llog.length>5)llog.shift()}};
-const lshow=t=>{lr.textContent=t+(ldbg&&llog.length?' ('+llog.join(', ')+')':'');lr.hidden=false};
-let lwd=0,lid=0,lfresh=false;
-lv.addEventListener('playing',()=>{clearTimeout(lwd);lfresh=false;lr.hidden=true;lnote('playing')});
-lv.addEventListener('ended',()=>{clearTimeout(lwd);lshow('↻ Replay the dive')});
-lv.addEventListener('error',()=>{lnote('error'+(lv.error?lv.error.code:''))});
-/* If the video will not restart, load it again from a fresh address once; after that, Safari's own controls take over. */
-const lfail=(id,w)=>{if(id!==lid)return;lnote(w);if(!lfresh){lfresh=true;lid++;lv.src=lfile+'?r='+Date.now();lgo();return}lv.controls=true;lshow('▶ Play the dive')};
-function lgo(){lload();lr.hidden=true;if(lv.ended||(lv.duration&&lv.currentTime>=lv.duration-.05))lv.currentTime=0;
-const id=++lid;let p;try{p=lv.play()}catch(e){p=Promise.reject(e)}if(p&&p.catch)p.catch(e=>lfail(id,e&&e.name||'refused'));
-const t0=lv.currentTime;clearTimeout(lwd);lwd=setTimeout(()=>{if(lv.paused||lv.currentTime<t0+.1)lfail(id,'stalled')},3000)}
-lr.onclick=e=>{e.stopPropagation();lgo()};lpic.addEventListener('click',()=>{if(lv.paused)lgo()});
-if(still){lshow('▶ Play the dive')}
-else{let played=false;new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!played){played=true;lgo();o.disconnect()}})},{threshold:.45}).observe(lpic)}
+const lv=document.getElementById('leoVid'),lpic=lv.parentElement;
+const phone=matchMedia('(max-width:899px)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+lv.poster=phone?'/media/leo-flow-9x16.jpg':'/media/leo-flow-16x9.jpg';
+if(still){lv.removeAttribute('autoplay');lv.controls=true}
+new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){lv.src=phone?'/media/leo-loop-9x16.mp4':'/media/leo-loop-16x9.mp4';o.disconnect()}},{rootMargin:'600px 0px'}).observe(lpic);
+lpic.addEventListener('click',()=>{if(lv.paused&&!still){const p=lv.play();if(p&&p.catch)p.catch(()=>{lv.controls=true})}});
 }
 </script>
 <script>(()=>{const open=()=>{if(!location.hash)return;let t;try{t=document.querySelector(location.hash)}catch(e){return}if(!t)return;const d=t.matches("details")?t:(t.closest("details")||t.querySelector("details.fold"));if(d&&!d.open)d.open=true};addEventListener("hashchange",open);open();document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(open,0)})})()</script>
