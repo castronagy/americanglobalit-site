@@ -169,7 +169,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .two{display:grid;gap:28px}
 @media(min-width:900px){.two{grid-template-columns:5fr 7fr;gap:72px;align-items:start}}
 .ai .list .row>button{font-size:17px}
-.ai p.l{color:var(--soft);font-size:17px}.aibody{margin:0 0 8px}.aicta{display:grid;gap:16px;margin-top:12px}@media(min-width:900px){.aicta{grid-template-columns:auto 1fr;align-items:center;gap:28px}}
+.ai p.l{color:var(--soft);font-size:17px}.aibody{margin:0 0 8px}#ai .aicta .btn{height:42px;padding:0 18px;font-size:15px;justify-self:start}@media(max-width:899px){#contact.band,#where.band{padding:32px 0}#leo .pic{height:min(48vh,400px)}#leo .tx{padding-bottom:32px}#where .where{font-size:16px}}.aicta{display:grid;gap:16px;margin-top:12px}@media(min-width:900px){.aicta{grid-template-columns:auto 1fr;align-items:center;gap:28px}}
 .links{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:15px}
 .aimedia{position:relative;margin:clamp(36px,5vw,56px) 0 0;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#11151c;border:1px solid rgba(255,255,255,.08)}
 .aimedia img,.aimedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -201,7 +201,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 .form fieldset{margin:0;padding:0;border:0}
 .form legend{margin-bottom:10px;font-size:14px;color:var(--mut)}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}.opts.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .opts button{min-height:50px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:none;color:var(--ink);font-size:14px;line-height:1.25;text-align:center;cursor:pointer}
 .opts button[aria-pressed=true]{background:#fff;color:#0B0F17;border-color:#fff}
 .form input[type=text],.form input[type=email],.form input[type=tel]{width:100%;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:none;color:#fff;font-size:16px;outline:none}
@@ -221,7 +221,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <input type="hidden" name="form-name" value="quote-request">
 <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <input type="hidden" name="need" id="needV" value="Competitive quotes / bid">
-<input type="hidden" name="size" id="sizeV" value="Small business (1-99 employees)">
+<input type="hidden" name="size" id="sizeV" value="Small business (1-99 employees)"> <input type="hidden" name="locations" id="locV" value="1">
 <input type="hidden" name="source" value="homepage">
 <p class="matched" id="matched" role="status" hidden></p>
 <div class="step1">
@@ -234,7 +234,7 @@ nav .cta .btn{height:42px;padding:0 16px;font-size:14px}
 <label class="f">Name<input type="text" id="fn" name="name" autocomplete="name" required></label>
 <label class="f">Work email<input type="email" id="fe" name="email" autocomplete="email" required></label>
 <label class="f">Company<input type="text" id="fc" name="company" autocomplete="organization" required></label>
-<fieldset class="fsize"><legend>Company size</legend><div class="opts three" id="sizes"><button type="button" aria-pressed="true" data-v="Small business (1-99 employees)">1 to 99</button><button type="button" aria-pressed="false" data-v="Mid-market (100-999 employees)">100 to 999</button><button type="button" aria-pressed="false" data-v="Enterprise (1,000+ employees)">1,000+</button></div></fieldset>
+<fieldset class="fsize"><legend>Company size</legend><div class="opts three" id="sizes"><button type="button" aria-pressed="true" data-v="Small business (1-99 employees)">1 to 99</button><button type="button" aria-pressed="false" data-v="Mid-market (100-999 employees)">100 to 999</button><button type="button" aria-pressed="false" data-v="Enterprise (1,000+ employees)">1,000+</button></div></fieldset> <fieldset class="fsize"><legend>Locations</legend><div class="opts four" id="locs"><button type="button" aria-pressed="true" data-v="1">1</button><button type="button" aria-pressed="false" data-v="2 to 10">2 to 10</button><button type="button" aria-pressed="false" data-v="11 to 50">11 to 50</button><button type="button" aria-pressed="false" data-v="51+">51+</button></div></fieldset>
 <label class="f">Phone (optional)<input type="tel" id="fp" name="phone" autocomplete="tel"></label>
 <details class="fnote"><summary>Add a note (optional)</summary><label class="f">Anything we should know?<textarea id="fnote" name="message" rows="3"></textarea></label></details>
 <button class="btn" type="submit">Send request</button>
@@ -337,7 +337,7 @@ routeToForm(t)});
 const press=id=>document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>document.querySelectorAll('#'+id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b)));
 press('needs');press('sizes');
 needs.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{needV.value=b.dataset.v||b.textContent}));
-document.querySelectorAll('#sizes button').forEach(b=>b.addEventListener('click',()=>{sizeV.value=b.dataset.v}));
+document.querySelectorAll('#sizes button').forEach(b=>b.addEventListener('click',()=>{sizeV.value=b.dataset.v}));press('locs');const locV=document.getElementById('locV');document.querySelectorAll('#locs button').forEach(b=>b.addEventListener('click',()=>{locV.value=b.dataset.v}));
 document.querySelectorAll('a[data-need]').forEach(a=>a.addEventListener('click',()=>{if(pickNeed(a.dataset.need))qf.dataset.step='2'}));
 const qf=document.getElementById('qf');
 const pickL=document.getElementById('pickL');
@@ -355,9 +355,9 @@ if(live){location.href='/thanks';return}
 btn.disabled=false;qf.dataset.step='3';matched.hidden=true});
 const hv=document.getElementById('heroV'),hp=matchMedia('(max-width:899px)').matches;
 const HV=['general','health','legal','finance','insurance'];let hvLast=null;try{hvLast=localStorage.getItem('agit-hv')}catch(e){}const hvPool=HV.filter(x=>x!==hvLast),HVK=hvPool[Math.floor(Math.random()*hvPool.length)];try{localStorage.setItem('agit-hv',HVK)}catch(e){}
-const DV='/media/hero-desk-'+HVK+'.mp4';
+const DV='/media/hero-desk-sharp-'+HVK+'.mp4';
 const heroCalm=matchMedia('(prefers-reduced-motion:reduce)').matches,heroSave=!!(navigator.connection&&navigator.connection.saveData);
-hv.poster=hp?'/media/hero-phone_room-hq.webp':((heroCalm||heroSave)?'/media/hero-desk-'+HVK+'.jpg':'/media/hero-desk_16x9_start.jpg');
+hv.poster=hp?'/media/hero-phone_room-hq.webp':((heroCalm||heroSave)?'/media/hero-desk-sharp-'+HVK+'.jpg':'/media/hero-desk-sharp_16x9_start.jpg');
 if(!hp){const fit=()=>{const W=innerWidth,H=hv.clientHeight||innerHeight,sc=Math.max(W/1920,H/1080),ex=1920*sc-W;if(ex<1){hv.style.objectPosition='50% 50%';return}const c=Math.min(ex,Math.max(0,1776*sc-(W-Math.max(24,W*.03))));hv.style.objectPosition=(100*c/ex).toFixed(1)+'% 50%'};requestAnimationFrame(fit);addEventListener('resize',fit,{passive:true})}
 if(!hp&&!heroSave){const hb=document.getElementById('heroPause');
 const hgo=()=>{if(hv.ended)hv.currentTime=0;const p=hv.play();if(p)p.catch(()=>{})};
