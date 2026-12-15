@@ -405,7 +405,7 @@ Source: https://www.americanglobalit.com/telecom-broker-south-florida
 
 ## Business telecom broker in South Florida: one advisor, hundreds of providers, no fee to you
 
-**We are an independent telecom broker for South Florida businesses. Tell us the address and what you need; we bring back competing quotes for internet, voice, network, security and satellite from hundreds of providers, compared side by side, and the provider you choose pays us.** You sign at the provider's own rates and never get an invoice from us.
+**We are an independent telecom broker for South Florida businesses. Tell us the address and what you need; we bring back competing quotes for internet, voice, network, security, satellite and AI solutions from hundreds of providers, compared side by side, and the provider you choose pays us.** You sign at the provider's own rates and never get an invoice from us.
 
 ## What a telecom broker does
 
@@ -423,7 +423,7 @@ Buying technology through an independent partner is the normal route, not a work
 | --- | --- | --- | --- |
 | Who they represent | One carrier | Their own managed service | You, across hundreds of providers |
 | Options you see | One | Usually the few they resell | Every provider that reaches your address |
-| What they run day to day | Nothing after the sale | Computers, users, help desk | Carrier services: orders, billing disputes, moves, renewals |
+| What they run day to day | Nothing after the sale | Computers, users, help desk | Carrier and AI services: orders, billing disputes, moves, renewals |
 | How they are paid | Salary and quota from the carrier | A monthly fee from you | A commission from the provider you choose |
 
 These are not either-or. If you already have an IT provider, we work alongside it: they keep running your systems, we source and manage the circuits and services underneath.
@@ -434,6 +434,7 @@ These are not either-or. If you already have an IT provider, we work alongside i
 - **Voice and collaboration.** Cloud phone systems, contact center and the lines that are still on copper.
 - **Network.** SD-WAN, private connections between sites, and links into cloud and data centers.
 - **Security.** Managed firewall, secure access and [AI cybersecurity](https://www.americanglobalit.com/ai-cybersecurity).
+- **AI solutions.** Private AI workspaces your whole team can use safely, custom AI builds, and the controls that keep company data out of public tools. Start with the [2-minute AI readiness assessment](https://www.americanglobalit.com/ai-readiness).
 - **Satellite and backup.** [Managed LEO satellite](https://www.americanglobalit.com/managed-leo-miami) and cellular as a second path that shares nothing with the first.
 - **Spend you already have.** A [free spend and renewal review](https://www.americanglobalit.com/bill-review) of current contracts. A bill helps but is optional.
 
@@ -476,6 +477,10 @@ Not with us. The provider you choose pays us a commission out of its own margin.
 ### What is the difference between a telecom broker and an IT provider?
 
 An IT provider (often called an MSP) runs your computers, users and help desk day to day. A telecom broker sources and manages the carrier services underneath: internet, voice, network, security and backup. Many businesses use both, and we work alongside your IT provider.
+
+### Do you broker AI solutions too?
+
+Yes. We source private AI workspaces, custom AI builds and AI security the same way we source internet and voice: competing options from across the market, compared side by side, with the provider you choose paying us.
 
 ### How long does it take to get quotes?
 
