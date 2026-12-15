@@ -514,7 +514,7 @@ Source: https://www.americanglobalit.com/how-we-get-paid
 
 # How We Get Paid
 
-[Home](https://www.americanglobalit.com/index.html) · How we get paid · Updated December 10, 2026
+[Home](https://www.americanglobalit.com/) · How we get paid · Updated December 10, 2026
 
 ## How we get paid: advisory and engineering at no cost to you
 
@@ -524,7 +524,7 @@ Source: https://www.americanglobalit.com/how-we-get-paid
 
 Every carrier and technology provider pays someone to bring in business: a direct sales team, a channel partner, or both. When you buy through us, the provider pays us instead of paying its own rep. The money comes from the same sales budget either way. The difference is who is sitting on your side of the table.
 
-**Want to see it in practice?** [Get competing quotes, no fee →](https://www.americanglobalit.com/quote.html)
+**Want to see it in practice?** [Get competing quotes, no fee →](https://www.americanglobalit.com/quote)
 
 ## What that means for you
 
@@ -584,7 +584,7 @@ We do, for as long as you are a customer. The commission continues over the life
 
 Competing bids, a contract second opinion, or both. No fee to you, ever.
 
-[Get a quote](https://www.americanglobalit.com/quote.html)
+[Get a quote](https://www.americanglobalit.com/quote)
 
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
 
@@ -667,17 +667,17 @@ Source: https://www.americanglobalit.com/managed-leo-miami
 
 # Managed LEO Satellite Internet in Miami
 
-[Home](https://www.americanglobalit.com/) · [Managed LEO](https://www.americanglobalit.com/#leo) · Miami · Updated December 11, 2026
+[Home](https://www.americanglobalit.com/) · [Managed LEO](https://www.americanglobalit.com/#leo) · Miami · Updated December 14, 2026
 
 **We source managed low Earth orbit satellite internet for Miami sites, with hardware, install, monitoring and failover handled by the provider, and the provider you choose pays us.** For offices that need a second path, and for sites where fiber and cable do not reach: construction, marine, events and the edges of the county.
 
-## Why it matters
+## Why does a Miami site need satellite internet?
 
 Miami runs on connections that have to survive a storm. The Atlantic hurricane season runs June 1 to November 30 and peaks between August and October, according to NOAA, and the city's economy leans on sites that cannot go dark: the top U.S. airport for international freight, according to a Transportation Research Board case study; a cruise and cargo seaport; and a downtown that the Miami Downtown Development Authority splits into the Central Business District, Brickell, the Arts & Entertainment District, Wynwood and Midtown. When the cable in the ground is cut, a satellite path that shares nothing with it is what keeps phones, payments and cloud apps up.
 
 **Need a second path before next June?** Get a Managed LEO quote →
 
-## Where Managed LEO fits in Miami
+## Where does Managed LEO fit in Miami?
 
 | Site | Role | What we check first |
 | --- | --- | --- |
@@ -688,18 +688,18 @@ Miami runs on connections that have to survive a storm. The Atlantic hurricane s
 | Clinics and multi-site operators | Backup at every site | One monitored standard across locations, phones that reroute automatically |
 | Events and pop-ups | Primary for the week or the season | Short terms, fast install, payments and ticketing that keep working |
 
-## Direct or managed?
+## Should you buy Starlink direct or managed?
 
-A major LEO provider offers no custom quotes or contracts online for a direct business order, and buying through a reseller means you do not get that provider's app or portal, its support pages say; support goes through the reseller. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
+Starlink offers no custom quotes or contracts online for a direct business order, and buying through a reseller means you do not get the Starlink app or portal, its support pages say; support goes through the reseller. Managed LEO through a provider adds install, monitoring, failover and support, and one bill. We quote the managed version; we do not sell direct kits.
 
-## How it works
+## How does it work?
 
 1. **Tell us the site.** Address, site type, what has to stay up, and whether this is backup or primary.
 2. **We quote the providers that fit.** Managed LEO from more than one provider, compared on plan, term, hardware, monitoring and support.
 3. **You get one comparison.** Alongside cellular backup and, where it makes sense, a wired primary, so you see the whole picture.
 4. **You choose, we manage the order.** Install, failover configuration, testing and support after go-live. The provider you pick pays us.
 
-## The hurricane-season checklist for a Miami site
+## What should a Miami site have ready before hurricane season?
 
 1. **Two paths, nothing shared.** Wired primary, satellite or cellular backup.
 2. **Failover tested before June 1**, in the firewall or SD-WAN.
@@ -724,9 +724,13 @@ Low Earth orbit satellites sit far closer than traditional geostationary satelli
 
 Yes. Marine and mobile plans exist, and construction, event and pop-up sites are where Managed LEO earns its keep. Tell us the site type and how long it will be there; the plan and the mount differ.
 
+### Is Managed LEO the same as Starlink for business?
+
+Starlink is one of the low Earth orbit networks we quote. Managed LEO means a service provider delivers that satellite capacity with the hardware, install, monitoring, failover and support included, on one bill. We compare managed options from more than one provider.
+
 ### Will I get the satellite provider's app or portal?
 
-Not always. One major LEO provider says customers who buy through a reseller do not get its app or portal, and you use the reseller's support instead. We confirm what you will see and who you call before you sign, so there are no surprises.
+Not always. Starlink says customers who buy through a reseller do not get its app or portal, and you use the reseller's support instead. We confirm what you will see and who you call before you sign, so there are no surprises.
 
 ## Managed LEO for your Miami site
 

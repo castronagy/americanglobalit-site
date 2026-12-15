@@ -1,6 +1,6 @@
 # How We Get Paid
 
-[Home](https://www.americanglobalit.com/index.html) · How we get paid · Updated December 10, 2026
+[Home](https://www.americanglobalit.com/) · How we get paid · Updated December 10, 2026
 
 ## How we get paid: advisory and engineering at no cost to you
 
@@ -10,7 +10,7 @@
 
 Every carrier and technology provider pays someone to bring in business: a direct sales team, a channel partner, or both. When you buy through us, the provider pays us instead of paying its own rep. The money comes from the same sales budget either way. The difference is who is sitting on your side of the table.
 
-**Want to see it in practice?** [Get competing quotes, no fee →](https://www.americanglobalit.com/quote.html)
+**Want to see it in practice?** [Get competing quotes, no fee →](https://www.americanglobalit.com/quote)
 
 ## What that means for you
 
@@ -70,6 +70,6 @@ We do, for as long as you are a customer. The commission continues over the life
 
 Competing bids, a contract second opinion, or both. No fee to you, ever.
 
-[Get a quote](https://www.americanglobalit.com/quote.html)
+[Get a quote](https://www.americanglobalit.com/quote)
 
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
