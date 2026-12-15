@@ -8,7 +8,7 @@
 
 Because a low Earth orbit (LEO) link is the only backup that shares no cable, conduit or tower with your primary line. Fiber and cable work all year, then one storm or one cut on a construction site takes the building offline. Cellular failover helps until the towers lose power or every phone in the county is on them.
 
-**Want it sized and ordered for your business?** [Get a Managed LEO quote →](https://www.americanglobalit.com/#contact)
+**Want it sized and ordered for your business?** [See Managed LEO in Miami →](https://www.americanglobalit.com/managed-leo-miami)
 
 ## What can you order from Starlink today?
 
@@ -85,6 +85,8 @@ Ordering a terminal takes five minutes. Making it fail over cleanly does not: th
 We size the plan, design the failover and order it for you. The provider you choose pays us, so there is no fee to you.
 
 [Get a Managed LEO quote](https://www.americanglobalit.com/#contact)
+
+In Miami? See [Managed LEO satellite internet in Miami](https://www.americanglobalit.com/managed-leo-miami). New to buying through an advisor? See [what a telecom broker does](https://www.americanglobalit.com/telecom-broker-south-florida).
 
 ## Sources
 

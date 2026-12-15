@@ -78,7 +78,7 @@ We check the building, compare providers, order the primary and backup lines and
 
 [Get my quotes](https://www.americanglobalit.com/business-internet-quotes)
 
-Financial or law firm? See [secure AI for West Palm Beach firms](https://www.americanglobalit.com/secure-ai-west-palm-beach). Opening in Boca Raton? See [business internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton).
+Financial or law firm? See [secure AI for West Palm Beach firms](https://www.americanglobalit.com/secure-ai-west-palm-beach). Opening in Boca Raton? See [business internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton). Not sure how an advisor fits in? See [what a telecom broker does](https://www.americanglobalit.com/telecom-broker-south-florida).
 
 ## Sources
 
