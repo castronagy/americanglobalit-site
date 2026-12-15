@@ -141,7 +141,7 @@ Under a minute. An advisor replies by email. No cost to you, ever.
 
 Carrier reps come and go. We stay with you, contract after contract.
 
-[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How quotes work](https://www.americanglobalit.com/business-internet-quotes) · [Spend review](https://www.americanglobalit.com/bill-review)
+[How we get paid](https://www.americanglobalit.com/how-we-get-paid) · [How quotes work](https://www.americanglobalit.com/business-internet-quotes) · [Spend review](https://www.americanglobalit.com/bill-review) · [Telecom broker](https://www.americanglobalit.com/telecom-broker-south-florida)
 
 Prefer to talk? [Book a consultation](https://calendar.app.google/61kEGv56o4iugtFS7) or email [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com).
 

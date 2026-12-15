@@ -51,6 +51,7 @@ for path, title, dest in [
     ('business-internet-quotes.html', 'Business Internet Quotes', 'business-internet-quotes.md'),
     ('bill-review.html', 'Spend and Renewal Review (Free Telecom Bill Audit)', 'bill-review.md'),
     ('how-we-get-paid.html', 'How We Get Paid', 'how-we-get-paid.md'),
+    ('telecom-broker-south-florida.html', 'Business Telecom Broker in South Florida', 'telecom-broker-south-florida.md'),
     ('ai-cybersecurity.html', 'AI Cybersecurity for South Florida Businesses', 'ai-cybersecurity.md'),
     ('business-internet-fort-lauderdale.html', 'Business Internet in Fort Lauderdale', 'business-internet-fort-lauderdale.md'),
     ('managed-leo-miami.html', 'Managed LEO Satellite Internet in Miami', 'managed-leo-miami.md'),
