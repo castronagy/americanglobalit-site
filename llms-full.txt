@@ -2,7 +2,7 @@
 
 > Full text of every page on americanglobalit.com, for AI tools and answer engines. American Global IT Consultants LLC (AGIT) is an independent, carrier-agnostic AI and IT consulting firm based in Pompano Beach, Florida. Summary and page list: https://www.americanglobalit.com/llms.txt
 
-Updated December 13, 2026.
+Updated December 15, 2026.
 
 ---
 
@@ -176,9 +176,9 @@ Law, healthcare, finance and insurance, hospitality, real estate and constructio
 
 Short, sourced guides on the AI, security, internet and phone decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
 
-December 13, 2026: [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist)
+Updated December 14, 2026: [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist)
 
-Updated December 13, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
+Updated December 14, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
 Coming Dec 23: **How a small business can use AI this year, without a developer**
 
@@ -1214,7 +1214,7 @@ Source: https://www.americanglobalit.com/insights/satellite-backup-south-florida
 
 # Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?
 
-[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 13, 2026 · 4 minute read · American Global IT Consultants
+[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 14, 2026 · 4 minute read · American Global IT Consultants
 
 **If you need a satellite backup line this month, Starlink is the one you can order today; Amazon Leo is not taking orders yet.** OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
 
@@ -1326,7 +1326,7 @@ Source: https://www.americanglobalit.com/insights/moving-office-west-palm-beach-
 
 # Moving your office to West Palm Beach? Order the internet the week you sign
 
-[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · 5 minute read · American Global IT Consultants
+[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · Updated December 14, 2026 · 5 minute read · American Global IT Consultants
 
 **Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days; where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations. Buildings without fiber need construction first.
 

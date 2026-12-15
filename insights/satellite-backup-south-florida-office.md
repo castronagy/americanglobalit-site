@@ -1,6 +1,6 @@
 # Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?
 
-[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 13, 2026 · 4 minute read · American Global IT Consultants
+[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 14, 2026 · 4 minute read · American Global IT Consultants
 
 **If you need a satellite backup line this month, Starlink is the one you can order today; Amazon Leo is not taking orders yet.** OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
 

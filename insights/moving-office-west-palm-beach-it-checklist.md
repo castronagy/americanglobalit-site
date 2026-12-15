@@ -1,6 +1,6 @@
 # Moving your office to West Palm Beach? Order the internet the week you sign
 
-[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · 5 minute read · American Global IT Consultants
+[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · Updated December 14, 2026 · 5 minute read · American Global IT Consultants
 
 **Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days; where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations. Buildings without fiber need construction first.
 
