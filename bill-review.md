@@ -1,6 +1,6 @@
 # Spend and Renewal Review (Free Telecom Bill Audit)
 
-[Home](https://www.americanglobalit.com/) · Spend and renewal review · Updated December 13, 2026
+[Home](https://www.americanglobalit.com/) · Spend and renewal review · Updated December 22, 2026
 
 **Tell us what you have and when it renews. We benchmark it against today's market and send a one-page plan to cut waste and add value. No invoices needed to start. No fee, ever.** It is a free telecom bill review that looks ahead, not just back.
 
@@ -12,7 +12,6 @@ Many bill audits look back for refunds and are paid with a share of the savings 
 
 - No account numbers, call records or invoices required to start.
 - Share documents only if you choose, and only for this review.
-- Prefer not to send anything? A one-page letter of authorization lets us request records from your provider directly.
 - We never sell your information.
 
 Less shared data is the safer default for healthcare, finance, legal and other regulated teams, and it works for everyone else too.
@@ -74,7 +73,7 @@ Nothing. We are paid by the provider you choose, not by you. If the review finds
 
 ### Do I need to send my bill?
 
-No. A simple list of providers, services and contract dates is enough to start. A bill helps but is optional, and if you prefer not to send documents, a one-page letter of authorization lets us request the records from your provider directly.
+No. A simple list of providers, services and contract dates is enough to start. A bill helps but is optional.
 
 ### How is this different from a telecom bill audit?
 
