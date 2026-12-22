@@ -979,6 +979,8 @@ Your answers grouped into the five areas, what each gap usually costs, and the o
 
 No. We are an independent advisor and are paid by whichever provider you choose, so the report compares options rather than pushing one. If the right answer is a policy and your existing Microsoft or Google licenses, the report says so.
 
+Next steps: [private AI for business](https://www.americanglobalit.com/private-ai-for-business) and the [free AI policy template](https://www.americanglobalit.com/ai-policy-template).
+
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand.
 
 
@@ -990,7 +992,7 @@ Source: https://www.americanglobalit.com/ai-cybersecurity
 
 # AI Cybersecurity for South Florida Businesses
 
-[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 9, 2026
+[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 21, 2026
 
 **AI cybersecurity has two sides, and most businesses have bought neither properly.** One is AI that catches attacks faster than people can: behavioral endpoint detection and a 24/7 SOC. The other is securing the AI your team already uses: finding shadow AI, stopping company data leaving in a prompt, setting access rules. We are independent advisors who source and manage both from across the market, and the provider you choose pays us.
 
@@ -1051,6 +1053,8 @@ Every AI agent, mobile app, payment integration and partner connection reaches y
 
 **Know your row? We will bring back bids for it.** [Get a security quote →](https://www.americanglobalit.com/quote?need=Competitive%20quotes%20%2F%20bid)  ·  [Score your AI readiness in 2 minutes →](https://www.americanglobalit.com/ai-readiness)
 
+Putting AI to work safely? See [private AI for business](https://www.americanglobalit.com/private-ai-for-business) and the [free AI policy template](https://www.americanglobalit.com/ai-policy-template).
+
 ## Eight questions to answer before you buy anything
 
 1. Which mailboxes can move money, and how is a payment change verified today?
@@ -1107,7 +1111,7 @@ Source: https://www.americanglobalit.com/secure-ai-west-palm-beach
 
 # Secure AI for West Palm Beach Financial and Law Firms
 
-[Home](https://www.americanglobalit.com/) · [AI readiness](https://www.americanglobalit.com/ai-readiness) · West Palm Beach · Updated December 13, 2026
+[Home](https://www.americanglobalit.com/) · [AI readiness](https://www.americanglobalit.com/ai-readiness) · West Palm Beach · Updated December 21, 2026
 
 **Your team is already using AI; the fix is a private, governed workspace where client data stays under your firm's control. We set one up for West Palm Beach wealth managers, financial firms and law firms, and the provider you choose pays us, so the advice costs you nothing.** Readiness review, workspace, sign-on, logging and staff training, compared across providers.
 
@@ -1192,7 +1196,7 @@ Request a readiness review
 
 Under a minute. An advisor replies by email with next steps.
 
-Moving offices? Read [the West Palm Beach office move checklist](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist), or see [AI cybersecurity](https://www.americanglobalit.com/ai-cybersecurity) for the security side.
+Moving offices? Read [the West Palm Beach office move checklist](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist), or see [AI cybersecurity](https://www.americanglobalit.com/ai-cybersecurity) for the security side. Outside Palm Beach County? See [private AI for business](https://www.americanglobalit.com/private-ai-for-business), and start your rules with the [free AI policy template](https://www.americanglobalit.com/ai-policy-template).
 
 ## Sources
 

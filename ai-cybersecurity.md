@@ -1,6 +1,6 @@
 # AI Cybersecurity for South Florida Businesses
 
-[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 9, 2026
+[Home](https://www.americanglobalit.com/) · AI Cybersecurity · Updated December 21, 2026
 
 **AI cybersecurity has two sides, and most businesses have bought neither properly.** One is AI that catches attacks faster than people can: behavioral endpoint detection and a 24/7 SOC. The other is securing the AI your team already uses: finding shadow AI, stopping company data leaving in a prompt, setting access rules. We are independent advisors who source and manage both from across the market, and the provider you choose pays us.
 
@@ -60,6 +60,8 @@ Every AI agent, mobile app, payment integration and partner connection reaches y
 | 500+ or regulated | MDR extended across endpoint, identity, email and cloud (often sold as XDR or MXDR), agentic triage and response with approval gates, formal AI governance with access controls on models and agents | API discovery and runtime protection, private AI hosting for sensitive data, compliance mapping (HIPAA, PCI, SOC 2) |
 
 **Know your row? We will bring back bids for it.** [Get a security quote →](https://www.americanglobalit.com/quote?need=Competitive%20quotes%20%2F%20bid)  ·  [Score your AI readiness in 2 minutes →](https://www.americanglobalit.com/ai-readiness)
+
+Putting AI to work safely? See [private AI for business](https://www.americanglobalit.com/private-ai-for-business) and the [free AI policy template](https://www.americanglobalit.com/ai-policy-template).
 
 ## Eight questions to answer before you buy anything
 

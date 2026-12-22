@@ -35,6 +35,8 @@ Your answers grouped into the five areas, what each gap usually costs, and the o
 
 No. We are an independent advisor and are paid by whichever provider you choose, so the report compares options rather than pushing one. If the right answer is a policy and your existing Microsoft or Google licenses, the report says so.
 
+Next steps: [private AI for business](https://www.americanglobalit.com/private-ai-for-business) and the [free AI policy template](https://www.americanglobalit.com/ai-policy-template).
+
 We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand.
 
 
