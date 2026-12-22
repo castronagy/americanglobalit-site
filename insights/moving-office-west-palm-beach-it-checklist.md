@@ -1,36 +1,36 @@
 # Moving your office to West Palm Beach? Order the internet the week you sign
 
-[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · Updated December 14, 2026 · 5 minute read · American Global IT Consultants
+[Insights](https://www.americanglobalit.com/insights/) · Published December 13, 2026 · Updated December 21, 2026 · 5 minute read · American Global IT Consultants
 
-**Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days; where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations. Buildings without fiber need construction first.
+**Order internet and phones the week you sign the lease, about 90 days before move-in. Where a provider already has fiber in the building, install can take days. Where it has to build in, the provider sets the date, not you.** AT&T, for example, advertises installs in as little as ten days at its fiber-ready business locations. Buildings without fiber need construction first.
 
 ## Why does timing matter in West Palm Beach now?
 
-Space is tight and much of it is new. Office asking rents in the West Palm Beach-Boca Raton market rose 19.9% in the year to July 2026, the fastest among the largest US office markets, with vacancy at 12.8%, the third lowest among them, according to Yardi Matrix data published by MIAMI REALTORS. About 2.4 million square feet of offices are under construction there for delivery from 2026 to 2028, the same data show, and firms keep arriving: Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach. A new tower may not have every provider's network inside on day one.
+Space is tight and much of it is new. Office asking rents in the West Palm Beach-Boca Raton market rose 19.9% in the year to July 2026, the fastest among the largest US office markets, with vacancy at 12.8%, the third lowest among them, according to Yardi Matrix data published by MIAMI REALTORS. About 2.4 million square feet of offices are under construction there for delivery from 2026 to 2028, the same data show, and firms keep arriving: Wells Fargo announced in January 2026 that it would move its wealth management headquarters to West Palm Beach. And a brand-new tower won't always have every provider's network inside on day one.
 
 **Signing a lease?** [Get competing quotes for the new address →](https://www.americanglobalit.com/business-internet-quotes)
 
-## What should happen 90 days before move-in?
+## 90 days out: check the building, then order
 
-Find out what is already in the building, then order.
+Start here, because what's already in the building drives the timeline.
 
 1. **Ask the landlord which providers serve the building** and where the main telecom room is. Riser access and landlord approval often set the timeline.
 2. **Get three to five quotes for the new address**, verified by address, not by coverage map.
 3. **Order the primary line and a backup that shares nothing with it**, such as cellular or Managed LEO satellite.
 4. **List every number you will keep.** Main lines, fax, alarm and elevator lines all need a plan.
 
-## What should happen 60 days out?
+## 60 days out: build the inside around the new lines
 
-Build the inside of the office around the new lines.
+With the circuits on order, the work moves inside the office.
 
 1. **Cabling and Wi-Fi.** Low-voltage cabling, a Wi-Fi survey and access point placement for the new floor plan.
 2. **Network gear.** Firewall or SD-WAN set up for the new circuits, with automatic failover between them.
 3. **Phones.** Cloud phone accounts and handsets ordered; alarm and elevator lines confirmed.
 4. **Security.** Cameras and door access on their own network segment.
 
-## What should happen 30 days out?
+## 30 days out: lock the dates and test
 
-Lock the dates and test everything that is already live.
+Get the dates in writing, then test whatever is already live.
 
 1. **Confirm install dates in writing** for both lines.
 2. **Test each circuit** the day it goes live, before the furniture arrives.
@@ -44,9 +44,9 @@ Lock the dates and test everything that is already live.
 | 30 days out | Install dates in writing, circuits tested | Port scheduled | Provider, checked by your advisor |
 | Move week | Failover tested; old service cancelled only after the new one works | Port completed | Everyone |
 
-## What if the building is not ready on move-in day?
+## What if the building isn't ready on move-in day?
 
-Bridge it with wireless, then switch when the fiber lands. A cellular business router or fixed wireless link can carry a small office for a while, and Managed LEO satellite works where neither reaches. Whatever bridges the gap can stay on afterward as your backup line.
+Bridge it with wireless, then switch when the fiber lands. A cellular business router or fixed wireless link can carry a small office for a while, and Managed LEO satellite works where neither reaches. And whatever bridges the gap can stay on afterward as your backup line.
 
 ## What about hurricane season?
 

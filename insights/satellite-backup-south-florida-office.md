@@ -1,50 +1,50 @@
 # Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?
 
-[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 14, 2026 · 4 minute read · American Global IT Consultants
+[Insights](https://www.americanglobalit.com/insights/) · Published December 9, 2026 · Updated December 21, 2026 · 4 minute read · American Global IT Consultants
 
-**If you need a satellite backup line this month, Starlink is the one you can order today; Amazon Leo is not taking orders yet.** OneWeb is a managed enterprise product for multi-site or remote operations; a single office in Doral has lighter needs.
+**If you need a satellite backup line this month, order Starlink. It's the only one of the three you can buy today.** Amazon Leo still isn't taking orders, and OneWeb is built for multi-site and remote operations, which is more than a single office in Doral needs.
 
 ## Why add a satellite backup at all?
 
-Because a low Earth orbit (LEO) link is the only backup that shares no cable, conduit or tower with your primary line. Fiber and cable work all year, then one storm or one cut on a construction site takes the building offline. Cellular failover helps until the towers lose power or every phone in the county is on them.
+Because it's the one backup that doesn't ride the same cable, conduit or tower as your main line. That's the whole appeal of a low Earth orbit (LEO) link. Fiber and cable work fine all year, then one storm or one bad cut on a construction site takes the building offline. Cellular failover buys you time, right up until the towers lose power or every phone in the county is on them at once.
 
 **Want it sized and ordered for your business?** [See Managed LEO in Miami →](https://www.americanglobalit.com/managed-leo-miami)
 
 ## What can you order from Starlink today?
 
-Business service you can order now, sized by a monthly block of priority data. Starlink sells it as Business and Global Business plans, called Local Priority and Global Priority until December 1, 2026, according to RV Mobile Internet, which tracks the plan changes. You pick a monthly block of priority data and can change it as needs change; plans include prioritized network access, a public IP and a monitoring dashboard, according to Starlink support.
+Business service, sold by the monthly block of priority data. Starlink now calls the plans Business and Global Business; until December 1, 2026 they were Local Priority and Global Priority, according to RV Mobile Internet, which tracks the plan changes. You pick a data block and can move it up or down as your needs change. The plans include prioritized network access, a public IP and a monitoring dashboard, according to Starlink support.
 
 - 99.9% network availability service level agreement on the business plans, not valid on the Starlink Mini kit, per Starlink's plan transition notice.
 - After the priority data is used, service continues at up to 1 Mbps down and 0.5 Mbps up until you add data or a new billing cycle starts, under Starlink's service plan terms.
 - Business plans get network priority over Residential plans, Speedcast notes, so a residential line slows first when the local cell is busy, which is exactly when you need the backup.
 
-**The data block is the whole decision.** An office that only fails over during outages can live on a small block. An office that wants a full week on satellite after a hurricane should size for 1 TB and plan for add-ons.
+The data block is where we'd spend the thinking. An office that only fails over during outages can live on a small block. If you want a full week on satellite after a hurricane, size for 1 TB and plan on add-ons.
 
 ## Should you buy direct or managed?
 
-**Managed, unless you have your own network team.** You can order a satellite kit direct and be your own installer, help desk and failover engineer. Managed LEO is the same satellite capacity delivered through a service provider: they size the plan, ship and mount the terminal, build the failover into your firewall or SD-WAN, monitor it, and put it on one bill with your other circuits. It is what we quote.
+Go managed, unless you have your own network team. You can order a satellite kit direct and be your own installer, help desk and failover engineer. Managed LEO is the same satellite capacity delivered through a service provider. They size the plan, ship and mount the terminal, build the failover into your firewall or SD-WAN, monitor it, and put it on one bill with your other circuits. That's the version we quote.
 
-## Can you order Amazon Leo yet?
+## Amazon Leo: close, but you can't order it yet
 
-Not yet. Amazon Leo is the new name for Project Kuiper, and after missing a mid-2026 target, Amazon said in November 2026 that it "will begin offering service in the coming weeks," starting in select areas, Fierce Network reported. No date or pricing has been published.
+Amazon Leo is the new name for Project Kuiper. After missing a mid-2026 target, Amazon said in November 2026 that it "will begin offering service in the coming weeks," starting in select areas, Fierce Network reported. There's still no published date and no pricing.
 
 - Amazon began an enterprise preview in November 2025 and said it would roll out more widely in 2026; its FAQ names no launch countries. In November 2025, PCWorld reported plans to start in 26 countries, including the United States, Canada, the United Kingdom, France and Germany, in spring 2026; that timeline slipped.
 - AT&T Business announced on September 8, 2026 that it will offer Amazon Leo to business and public sector customers nationwide through a phased deployment, with no launch date published.
 
-**Our read:** Leo will matter for South Florida in 2027. It is not something you can put in a hurricane plan today.
+**Our read:** Leo will matter for South Florida in 2027. It's not something you can put in a hurricane plan today.
 
 ## Who is OneWeb for?
 
-Multi-site and remote operations that want a contract with a service level, bought through a partner. Eutelsat OneWeb runs a constellation of more than 600 satellites, according to DCD, and sells through distribution partners, with certified providers handling equipment, installation and activation.
+Multi-site and remote operations that want a contract with a service level, bought through a partner. Eutelsat OneWeb runs a constellation of more than 600 satellites, according to DCD. It sells through distribution partners, and certified providers handle the equipment, installation and activation.
 
 - Partners such as Speedcast quote latency as low as about 70 ms and sell committed information rates and committed service levels rather than best-effort speeds. One independent test of a single US terminal, published by APNIC, saw minimum round trips swing between about 50 and 100 ms, depending on the ground station.
 - The partner prices and supports each site, often with 24/7 managed support.
 
-**Fit:** a logistics yard in Medley, a contractor with sites in three counties, or a marine or energy operation that needs a contract with a service level. For one office that wants an insurance line, it is more than you need.
+Think of a logistics yard in Medley, a contractor with sites in three counties, or a marine or energy operation that needs a contract with a service level. For one office that just wants an insurance line, it's more than you need.
 
-## How do the three compare?
+## The three, side by side
 
-Starlink is the one to order now, Leo is the one to watch, and OneWeb fits multi-site contracts.
+Order Starlink now, keep an eye on Leo, and look at OneWeb if you're signing a multi-site contract.
 
 | What matters for a backup line | Starlink Business | Amazon Leo | Eutelsat OneWeb |
 | --- | --- | --- | --- |
@@ -53,11 +53,11 @@ Starlink is the one to order now, Leo is the one to watch, and OneWeb fits multi
 | Service level | 99.9% availability SLA (not on Mini), public IP | Not announced | Committed service levels |
 | Best fit | Single office or small multi-site backup | Watch for 2027 | Multi-site, remote or regulated operations |
 
-**Not sure which column you are in?** [Get competing quotes →](https://www.americanglobalit.com/#contact)
+**Not sure which column you're in?** [Get competing quotes →](https://www.americanglobalit.com/#contact)
 
-## What should you settle before you order?
+## Six things to settle before you order
 
-Six things, in this order.
+Work through them in this order.
 
 1. **Size the data block to the longest outage.** Daily traffic times the longest outage you want to ride out.
 2. **Decide what fails over.** Phones and payments first, then email and cloud apps, then everything else. Your firewall or SD-WAN edge enforces the order.
@@ -82,7 +82,7 @@ Ordering a terminal takes five minutes. Making it fail over cleanly does not: th
 
 ## Want a Managed LEO backup quoted for your business?
 
-We size the plan, design the failover and order it for you. The provider you choose pays us, so there is no fee to you.
+We size the plan, design the failover and order it for you. The provider you choose pays us, so there's no fee to you.
 
 [Get a Managed LEO quote](https://www.americanglobalit.com/#contact)
 

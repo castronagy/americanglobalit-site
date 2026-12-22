@@ -35,7 +35,7 @@ Advisory and engineering support cost the customer nothing: whichever provider w
 
 - [All articles](https://www.americanglobalit.com/insights/)
 
-- [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office): December 2026 comparison of the three LEO options for a business backup line, with a comparison table and a checklist (updated December 14, 2026).
+- [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office): December 2026 comparison of the three LEO options for a business backup line, with a comparison table and a checklist (updated December 21, 2026).
 - [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist): a 90, 60 and 30 day internet and phone checklist for an office move, with West Palm Beach office market data, number porting rules and hurricane-season advice.
 
 ## Optional

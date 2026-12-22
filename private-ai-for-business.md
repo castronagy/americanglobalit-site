@@ -8,15 +8,15 @@
 
 ## What is private AI for business?
 
-It is an AI workspace set up for one company, in place of the personal accounts employees open on their own. Staff sign in with their work login. The company decides which tools and which data each role can use. Usage is logged, so compliance can review it. The assistants can be the same well-known models your team already likes; what changes is where your data goes and who can see it.
+It's an AI workspace set up for one company, in place of the personal accounts employees open on their own. Staff sign in with their work login. The company decides which tools and which data each role can use. Usage is logged, so compliance can review it. The assistants can be the same well-known models your team already likes; what changes is where your data goes and who can see it.
 
 ## Why are companies moving to it?
 
 Because staff are already using AI, with or without approval. In IBM's 2025 Cost of a Data Breach Report, 13% of organizations reported a breach of an AI model or application, and 97% of those said they had no AI access controls in place. One in five reported a breach tied to shadow AI, meaning AI tools used without approval, and organizations with high levels of it paid an average of $670,000 more in breach costs than those with little or none. The study was conducted by the Ponemon Institute across 600 organizations.
 
-## What should a private AI workspace include?
+## Seven things a private AI workspace should include
 
-These are the seven things we check in every option. How each one works varies by provider, which is why we compare them side by side.
+We check these in every option. How each one works varies by provider, which is why we compare them side by side.
 
 - **Private workspace.** An environment set up for your company, not a shared consumer app.
 - **Single sign-on.** Staff use their work login, and access ends when they leave.
@@ -35,13 +35,13 @@ These are the seven things we check in every option. How each one works varies b
 | Models | That vendor's models | Often several, behind one sign-on | Whatever you deploy |
 | Best fit | Teams standardized on one vendor | Regulated firms without an AI engineering team | Companies with AI engineers on staff |
 
-Most mid-size firms land on the first or second route, and some use both. We lay the routes out against your data rules before you commit to one.
+If you don't have AI engineers on staff, the real choice is between the first two routes, and some firms use both. We lay the routes out against your data rules before you commit to one.
 
 ## Who is it for?
 
 Firms where confidential data meets daily AI use: law firms, healthcare groups, financial and insurance firms, and most companies of 50 to 500 people that have no AI engineering team. In Palm Beach County? See [Secure AI in West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach). Not sure where you stand? Take the [2-minute AI readiness assessment](https://www.americanglobalit.com/ai-readiness).
 
-## How does it work with us?
+## How we work
 
 1. **Readiness review.** A short conversation about the AI tools your team uses today and the data they touch.
 2. **Options side by side.** Providers compared on controls, terms and support.

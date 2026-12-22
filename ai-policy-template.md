@@ -12,7 +12,7 @@ Ten things, in plain language your whole team can follow: approved tools, data t
 
 ## Why write one now?
 
-Because most companies that get breached still do not have one. In IBM's 2025 Cost of a Data Breach Report, 63% of breached organizations either had no AI governance policy or were still developing one. Among those that had policies, only 34% ran regular audits for unsanctioned AI. Writing the policy is step one. Checking that it is followed is step two.
+Because most breached organizations still don't have a finished one. In IBM's 2025 Cost of a Data Breach Report, 63% of breached organizations either had no AI governance policy or were still developing one. Among those that had policies, only 34% ran regular audits for unsanctioned AI. A written policy is the start. The harder part is checking that people follow it.
 
 ## The template: copy and adapt
 
@@ -81,7 +81,7 @@ This template is general information, not legal advice. Have your attorney revie
 
 ## How do you make the policy stick?
 
-A policy states the rule; your tools have to enforce it. Single sign-on makes "work accounts only" real. Access rules by role make section 5 real. Logging makes section 7 real. That is the job of a [private AI workspace](https://www.americanglobalit.com/private-ai-for-business).
+A policy only says what should happen. Your tools are what make it stick: single sign-on is how "work accounts only" gets enforced, access rules by role back up section 5, and logging backs up section 7. That's the job of a [private AI workspace](https://www.americanglobalit.com/private-ai-for-business).
 
 Mapping to a framework? The AI Risk Management Framework from the National Institute of Standards and Technology, released on January 26, 2023, is voluntary and organizes the work into four functions: govern, map, measure and manage. An acceptable use policy belongs to the first one.
 
