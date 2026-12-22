@@ -1673,7 +1673,7 @@ Two thirds of U.S. small businesses now use AI: 66%, up from 58% in 2025, accord
 
 ## What can AI do for you this year?
 
-Five jobs, all sold today by phone companies you already know. We checked each one against what six providers publish, and they're listed in the sources.
+Five jobs, all sold today by phone companies you already know. We checked each one against what six business phone providers publish on their own sites.
 
 1. **Answer the calls you miss.** An AI answering service picks up when nobody else does, takes the caller's details and sends you a summary by text or email. You choose when it answers: business hours, after hours or only the calls you miss.
 2. **Book and confirm appointments.** The receptionist tier checks a live calendar, books the appointment and confirms it, often by text.
@@ -1695,7 +1695,7 @@ What matters most is what the AI plugs into.
 
 Pick by the problem, not the brand.
 
-- **Missing calls, no front desk, under 10 people.** Start with an add-on answering service that forwards from your current number. Four of the six we reviewed work that way, so you don't have to touch your phone system.
+- **Missing calls, no front desk, under 10 people.** Start with an add-on answering service that forwards from your current number. Four of the six providers we reviewed offer it that way, so you don't have to touch your phone system.
 - **Appointment-driven: a salon, clinic, law intake desk or service trade.** You want the receptionist tier, with calendar booking and confirmation texts.
 - **A team that lives on the phone.** Sales and support crews get the most hours back from call recaps, follow-up drafts and coaching tools.
 - **Bilingual customers.** Get the language list in writing before you sign, then test it with a Spanish-speaking caller on day one.
@@ -1746,19 +1746,10 @@ Worried about what staff paste into AI tools? See [AI cybersecurity for your bus
 1. U.S. Chamber of Commerce, "The Impact of Technology on U.S. Small Business," 2026 small business report (October 2, 2026): [www.uschamber.com](https://www.uschamber.com/technology/2026-empowering-small-business-report)
 2. U.S. Chamber of Commerce, "The Impact of Technology on U.S. Small Business," 2026 small business report, full report PDF (October 2026): [www.uschamber.com](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)
 3. U.S. Census Bureau, "Large Firms With at Least 20 Employees Biggest AI Users" (May 2026): [www.census.gov](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html)
-4. Ooma, AI Answering Service and AI Receptionist product page: [www.ooma.com](https://www.ooma.com/small-business-phone-systems/ai-receptionist/)
-5. Zoom, Zoom Virtual Agent Receptionist product page: [www.zoom.com](https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/)
-6. RingCentral, AI Receptionist product page: [www.ringcentral.com](https://www.ringcentral.com/us/en/ai-receptionist)
-7. Nextiva, XBert AI Receptionist product page: [www.nextiva.com](https://www.nextiva.com/products/ai-receptionist)
-8. net2phone, AI Agent product page: [net2phone.com](https://net2phone.com/products/ai-agent)
-9. Dialpad Help Center, "AI Recap" (updated October 9, 2026): [help.dialpad.com](https://help.dialpad.com/docs/ai-recap)
-10. Zoom newsroom, "New Zoom Phone AI turns conversations into automated action" (March 10, 2026): [news.zoom.com](https://news.zoom.com/ec26-zoom-phone/)
-11. net2phone, AI Phone Agent page: [www.net2phone.com](https://www.net2phone.com/landing/ai-phone-agent)
-12. Miami-Dade County, FY 2026-27 Proposed Budget, "Our County": [www.miamidade.gov](https://www.miamidade.gov/resources/budget/fy-26-27/proposed/our-county.pdf)
-13. Nextiva, XBert AI Receptionist sign-up page: [www.nextiva.com](https://www.nextiva.com/x/xbert-ai-signup)
-14. Ooma, "Ooma Introduces Ooma AI" press release on Business Wire (May 12, 2026): [www.businesswire.com](https://www.businesswire.com/news/home/20260512573106/en/)
+4. Miami-Dade County, FY 2026-27 Proposed Budget, "Our County": [www.miamidade.gov](https://www.miamidade.gov/resources/budget/fy-26-27/proposed/our-county.pdf)
+5. Product pages, help documents and announcements published by six business phone providers, checked December 22, 2026. Which of them fits depends on your calls, calendar and contract, so we go through the names with you.
 
-Features, plan names and language support are as the vendors published them on the pages above, checked December 22, 2026, and they change often. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand. Naming a company here is not an endorsement by that company.
+Product features and language support are as the providers published them on their own sites, checked December 22, 2026, and they change often. We are an independent advisory firm. We represent hundreds of carriers and technology providers and are paid by the one you choose, so our advice is not tied to any single brand.
 
 ---
 
