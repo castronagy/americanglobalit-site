@@ -166,11 +166,13 @@ Law, healthcare, finance and insurance, hospitality, real estate and constructio
 
 Short, sourced guides on the AI, security, internet and phone decisions South Florida businesses make. [All articles](https://www.americanglobalit.com/insights/)
 
+December 22, 2026: [Small business AI: start with the phones, not a chatbot](https://www.americanglobalit.com/insights/small-business-ai-without-a-developer)
+
 Updated December 21, 2026: [Moving your office to West Palm Beach? Order the internet the week you sign](https://www.americanglobalit.com/insights/moving-office-west-palm-beach-it-checklist)
 
 Updated December 21, 2026: [Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office)
 
-Coming Dec 23: **How a small business can use AI this year, without a developer**
+Coming Jan 6: **Before you auto-renew: 7 things to check in your internet and phone contract**
 
 ## Straight answers.
 

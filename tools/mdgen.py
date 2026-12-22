@@ -61,6 +61,7 @@ for path, title, dest in [
     ('private-ai-for-business.html', 'Private AI for Business: Your Options Compared', 'private-ai-for-business.md'),
     ('ai-policy-template.html', 'Free AI Acceptable Use Policy Template for Business', 'ai-policy-template.md'),
     ('insights/moving-office-west-palm-beach-it-checklist.html', 'Moving your office to West Palm Beach? Order the internet the week you sign', 'insights/moving-office-west-palm-beach-it-checklist.md'),
+    ('insights/small-business-ai-without-a-developer.html', 'Small business AI: start with the phones, not a chatbot', 'insights/small-business-ai-without-a-developer.md'),
 ]:
     txt = convert(path, title)
     open(OUT + dest, 'w').write(txt)
