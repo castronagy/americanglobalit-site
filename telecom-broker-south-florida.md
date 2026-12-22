@@ -1,6 +1,6 @@
 # Business Telecom Broker in South Florida
 
-[Home](https://www.americanglobalit.com/) · Telecom broker, South Florida · Updated December 14, 2026
+[Home](https://www.americanglobalit.com/) · Telecom broker, South Florida · Updated December 22, 2026
 
 ## Business telecom broker in South Florida: one advisor, hundreds of providers, no fee to you
 
@@ -14,7 +14,7 @@ A telecom broker shops the market for you. Instead of calling each carrier and g
 
 Buying technology through an independent partner is the normal route, not a workaround. The analyst firm Omdia estimates that about 65% of global technology spending flows through channel partners in 2026, Channel Dive reports. Carriers budget for it. The only question is whether the person across the table works for one carrier or for you.
 
-**Renewal coming up, or a new office?** [Get competing quotes, no fee →](https://www.americanglobalit.com/quote)
+**Renewal coming up, or a new office?** Get competing quotes, no fee →
 
 ## Broker, carrier rep or IT provider: what is the difference?
 
@@ -39,7 +39,7 @@ These are not either-or. If you already have an IT provider, we work alongside i
 
 ## How does it work?
 
-1. **You tell us the need.** Address, what you have today, what has to stay up. Under a minute on the [quote form](https://www.americanglobalit.com/quote).
+1. **You tell us the need.** Address, what you have today, what has to stay up. Under a minute on the quote form.
 2. **We verify by address.** The FCC's National Broadband Map lists the providers that report service at a location, and it is a fair first look. We confirm with each provider directly before anything is quoted, because a map is not a commitment.
 3. **We collect and compare the bids.** Access type, speed, service level, term, renewal terms and backup, on one page. Most quotes come back within 7 days; custom builds through a carrier can take longer.
 4. **You choose and sign with the provider.** Your contract and your bill are with the provider, at the provider's rates.
@@ -97,7 +97,11 @@ South Florida is home: Miami-Dade, Broward and Palm Beach counties. We also serv
 
 Competing bids compared on one page, at no cost to you. The provider you choose pays us.
 
-[Get a quote](https://www.americanglobalit.com/quote)
+Get a quote
+
+## Get competing quotes
+
+Under a minute. An advisor replies by email with availability and next steps.
 
 ## Sources
 
