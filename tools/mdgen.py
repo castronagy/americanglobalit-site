@@ -58,6 +58,8 @@ for path, title, dest in [
     ('insights/satellite-backup-south-florida-office.html', 'Starlink, Amazon Leo or OneWeb: which satellite backup fits a South Florida office?', 'insights/satellite-backup-south-florida-office.md'),
     ('business-internet-boca-raton.html', 'Business Internet in Boca Raton', 'business-internet-boca-raton.md'),
     ('secure-ai-west-palm-beach.html', 'Secure AI for West Palm Beach Financial and Law Firms', 'secure-ai-west-palm-beach.md'),
+    ('private-ai-for-business.html', 'Private AI for Business: Your Options Compared', 'private-ai-for-business.md'),
+    ('ai-policy-template.html', 'Free AI Acceptable Use Policy Template for Business', 'ai-policy-template.md'),
     ('insights/moving-office-west-palm-beach-it-checklist.html', 'Moving your office to West Palm Beach? Order the internet the week you sign', 'insights/moving-office-west-palm-beach-it-checklist.md'),
 ]:
     txt = convert(path, title)

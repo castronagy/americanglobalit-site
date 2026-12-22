@@ -20,7 +20,7 @@ Your team already uses public AI. A governed workspace stops shadow AI from leak
 
 [Take the 2-minute AI readiness assessment](https://www.americanglobalit.com/ai-readiness)
 
-Request a readiness review · [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity)
+Request a readiness review · [AI Cybersecurity](https://www.americanglobalit.com/ai-cybersecurity) · [Private AI for business](https://www.americanglobalit.com/private-ai-for-business) · [Free AI policy template](https://www.americanglobalit.com/ai-policy-template)
 
 ### Managed AI workspace
 
