@@ -1,6 +1,6 @@
 # Business Telecom Broker in South Florida
 
-[Home](https://www.americanglobalit.com/) · Telecom broker, South Florida · Updated December 22, 2026
+[Home](https://www.americanglobalit.com/) · Telecom broker, South Florida · Updated December 30, 2026
 
 ## Business telecom broker in South Florida: one advisor, hundreds of providers, no fee to you
 
@@ -59,7 +59,7 @@ Our answers: the provider you choose pays us; hundreds, and no quota; by address
 
 ## Where do we work in South Florida?
 
-Miami-Dade, Broward and Palm Beach counties, from single offices to multi-site operations. City pages with local detail: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach). We also serve the Northeast and Southern California.
+Miami-Dade, Broward and Palm Beach counties, from single offices to multi-site operations. City pages with local detail: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach). We also serve the Northeast.
 
 One local point shapes every quote here. The Atlantic hurricane season runs June 1 to November 30, according to NOAA, so we price a backup path alongside the primary line instead of leaving it for later. More in [satellite backup for a South Florida office](https://www.americanglobalit.com/insights/satellite-backup-south-florida-office).
 
@@ -91,7 +91,7 @@ Yes. We read the contract, find the end date and the auto-renew terms, and line 
 
 ### Do you only work in South Florida?
 
-South Florida is home: Miami-Dade, Broward and Palm Beach counties. We also serve the Northeast and Southern California, and we can quote any business address in the United States.
+South Florida is home: Miami-Dade, Broward and Palm Beach counties. We also serve the Northeast, and we can quote any business address in the United States.
 
 ## One advisor. Every provider that reaches you.
 

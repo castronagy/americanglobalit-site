@@ -40,7 +40,7 @@ Both. We support single-location small businesses, mid-market companies and mult
 
 ## Where do you work?
 
-Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Beach) with local roots in the Northeast and Southern California, supporting clients across the United States, Latin America, Europe and Asia.
+Headquartered in South Florida (Miami, Fort Lauderdale, Boca Raton, West Palm Beach) with local roots in the Northeast, supporting clients across the United States, Latin America, Europe and Asia.
 
 ## Still have a question?
 

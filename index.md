@@ -158,7 +158,7 @@ Get a Managed LEO quote · [Managed LEO in Miami](https://www.americanglobalit.c
 ## Local roots, global reach.
 
 - Headquartered in South Florida: [Miami](https://www.americanglobalit.com/managed-leo-miami), [Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [West Palm Beach](https://www.americanglobalit.com/secure-ai-west-palm-beach)
-- Also serving the Northeast and SoCal
+- Also serving the Northeast
 
 Law, healthcare, finance and insurance, hospitality, real estate and construction, from one site to 100+ locations worldwide.
 
@@ -196,6 +196,6 @@ Both. We support single-location small businesses, mid-market companies and mult
 
 ## About
 
-American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm in South Florida, also serving the Northeast and Southern California. We source AI, cybersecurity, cloud, connectivity, Managed LEO satellite and voice from across the market, at no cost to you.
+American Global IT Consultants is an independent, carrier-agnostic AI and IT consulting firm in South Florida, also serving the Northeast. We source AI, cybersecurity, cloud, connectivity, Managed LEO satellite and voice from across the market, at no cost to you.
 
 Based in Pompano Beach, Florida. Phone: [(786) 957-3602](tel:+17869573602) · Email: [solutions@americanglobalit.com](mailto:solutions@americanglobalit.com) · [Get a quote](https://www.americanglobalit.com/quote) · [FAQ](https://www.americanglobalit.com/faq)

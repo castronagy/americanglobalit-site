@@ -1,6 +1,6 @@
 # Business Internet Quotes
 
-[Home](https://www.americanglobalit.com/) · Business internet quotes · Updated December 9, 2026
+[Home](https://www.americanglobalit.com/) · Business internet quotes · Updated December 30, 2026
 
 
 **Send us your address and what you have today (a bill helps but is optional); we bring back three to five competing business internet quotes, compared on price, term, service level and backup, and the provider you choose pays us.** Fiber, cable, fixed wireless, dedicated internet and Managed LEO satellite, from hundreds of providers, with no fee and no obligation.
@@ -31,7 +31,7 @@ Most offices sign one carrier's renewal because getting three real quotes takes 
 
 ## Where we quote
 
-Headquartered in South Florida, with local roots in the Northeast and Southern California. Single sites to 100+ locations nationwide, and expansion into Latin America, Europe and Asia. Local guides: [business internet in Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [business internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami).
+Headquartered in South Florida, with local roots in the Northeast. Single sites to 100+ locations nationwide, and expansion into Latin America, Europe and Asia. Local guides: [business internet in Fort Lauderdale](https://www.americanglobalit.com/business-internet-fort-lauderdale), [business internet in Boca Raton](https://www.americanglobalit.com/business-internet-boca-raton) and [Managed LEO in Miami](https://www.americanglobalit.com/managed-leo-miami).
 
 **One address or fifty, same process.** Start the comparison →
 
